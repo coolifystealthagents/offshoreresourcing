@@ -10,7 +10,7 @@ export function GET() {
   const alternatives = getDocuments('alternatives');
   const paths = [
     ...aug19Paths,
-    '', '/about', '/services', '/blog', '/blog/top-30-offshore-staffing-companies', '/research', '/alternatives', '/contact-us', '/privacy', '/terms', '/cancellation-policy',
+    '', '/about', '/services', '/blog',  '/research', '/alternatives', '/contact-us', '/privacy', '/terms', '/cancellation-policy',
     ...services.map((service) => `/services/${service.slug}`),
     ...blogPosts.map((post) => `/blog/${post.slug}`),
     ...research.map((document) => `/research/${document.slug}`),
