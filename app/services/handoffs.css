@@ -1,0 +1,7 @@
+.or-categories { display: flex; flex-wrap: wrap; gap: .8rem 1.4rem; padding: 1rem 0; }
+.or-categories a { text-decoration: underline; text-underline-offset: .2em; }
+.or-directory-group { padding-block: clamp(2.5rem, 5vw, 5rem); scroll-margin-top: 9rem; }
+.or-directory-group > h2 { margin-bottom: 1.4rem; }
+.or-handoff-example p { max-width: 73ch; }
+.or-handoff-example h3 { margin-top: 1.7rem; }
+.service-guide .faq-section h2, .service-guide .faq-section .section-kicker { text-align: center; }

@@ -26,10 +26,10 @@ const images = {
   onboarding: '/images/photos/onboarding.jpg',
   training: '/images/photos/training.jpg',
   reporting: '/images/photos/reporting.jpg',
-  schedule: '/images/photos/interview-scheduling.jpg',
+  schedule: '/service-photography/schedule-coordination.webp',
   people: '/images/photos/people-ops.jpg',
-  compliance: '/images/photos/compliance.jpg',
-  retention: '/images/photos/people-ops.jpg',
+  compliance: '/service-photography/compliance-checklist.webp',
+  retention: '/service-photography/retention-review.webp',
 } as const;
 
 export const commercialServices: ServiceDetail[] = [
