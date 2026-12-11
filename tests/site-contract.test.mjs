@@ -205,9 +205,9 @@ test('commercial service guides are substantial and exactly match app data slugs
   const commercialSlugs = slugsFrom(commercialData, 'export const commercialServices', 'export const serviceBySlug');
   const dataSlugs = slugsFrom(data, 'export const services', 'export const serviceDetails');
   const servicesSection = commercialData.slice(commercialData.indexOf('export const commercialServices'), commercialData.indexOf('export const serviceBySlug'));
-  assert.equal(commercialSlugs.length, 12);
+  assert.equal(commercialSlugs.length, 17);
   assert.deepEqual(commercialSlugs, dataSlugs);
-  for (const key of ['scope:', 'inputs:', 'workflow:', 'deliverables:', 'boundaries:', 'qualityControls:', 'scenarios:', 'faqs:', 'related:']) assert.equal((servicesSection.match(new RegExp(key, 'g')) || []).length, 12, `${key} must exist for every service`);
+  for (const key of ['scope:', 'inputs:', 'workflow:', 'deliverables:', 'boundaries:', 'qualityControls:', 'scenarios:', 'faqs:', 'related:']) assert.equal((servicesSection.match(new RegExp(key, 'g')) || []).length, commercialSlugs.length, `${key} must exist for every service`);
   const detail = read('app/services/[slug]/page.tsx');
   for (const field of ['scope', 'inputs', 'workflow', 'deliverables', 'boundaries', 'qualityControls', 'scenarios', 'faqs', 'related']) assert.match(detail, new RegExp(`service\\.${field}`));
 });

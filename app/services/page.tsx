@@ -13,15 +13,16 @@ export const metadata: Metadata = { title: 'Services', description, alternates: 
 const serviceGroups = [
   { id: 'find-and-interview', title: 'Find and interview candidates', slugs: ['talent-sourcing-support', 'candidate-screening-coordination', 'interview-scheduling', 'recruitment-administration'] },
   { id: 'plan-and-report', title: 'Plan coverage and report headcount', slugs: ['workforce-planning-support', 'performance-reporting', 'schedule-coordination'] },
-  { id: 'onboard-and-support', title: 'Onboard and support employees', slugs: ['onboarding-coordination', 'training-administration', 'people-operations-support', 'compliance-document-administration', 'retention-program-support'] },
+  { id: 'onboard-and-support', title: 'Onboard and support employees', slugs: ['onboarding-coordination', 'training-administration', 'people-operations-support', 'compliance-document-administration', 'retention-program-support','outsourced-employee-grievance-handling'] },
+  { id: 'coordinate-vendors-and-records', title: 'Coordinate vendors, events, and records', slugs: ['outsourced-vendor-coordination-services','outsourced-event-coordination-agency','document-processing-outsourcing','managed-contract-administration-service'] },
 ];
 
 export default function Services() { return <><Header/><main className="commercial-page services-page">
   <section className="directory-hero"><div className="commercial-shell directory-hero-grid">
     <div>
-      <p className="signal-label hero-badge"><span aria-hidden="true">★</span> 12 service operating guides</p>
+      <p className="signal-label hero-badge"><span aria-hidden="true">★</span> Service operating guides</p>
       <h1>Match recurring work<br/><span>to a documented lane.</span></h1>
-      <p className="hero-lead">Compare the task inputs, finished deliverables, reviewer handoffs, access limits, and stop points for twelve Philippines based support lanes.</p>
+      <p className="hero-lead">Compare the task inputs, finished deliverables, reviewer handoffs, access limits, and stop points for Philippines-based support roles.</p>
       <ul className="hero-checklist"><li>Required files, records, and systems</li><li>Finished outputs and quality checks</li><li>Queue owners and escalation points</li><li>Decisions that stay with your team</li></ul>
       <div className="hero-actions"><a className="signal-button" href="#service-directory">Compare Service Lanes <span aria-hidden="true">→</span></a><a className="text-link" href="/contact-us">Plan a role</a></div>
     </div>
