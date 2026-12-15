@@ -1,0 +1,104 @@
+{
+  "candidate-screening-coordination": {
+    "heading": "Mark missing evidence without scoring the candidate",
+    "example": "An application is complete except for a requested work sample. Record the missing item under the approved checklist, use the recruiter’s follow-up template, and pass the updated file back for review with the receipt date.",
+    "question": "Who evaluates the candidate’s evidence?",
+    "answer": "The hiring team evaluates suitability and decides next steps. Coordination handles completeness and records."
+  },
+  "compliance-document-administration": {
+    "heading": "Track an expired attachment through a renewal",
+    "example": "A document register shows a current reference number but the underlying file has expired. Preserve the older evidence, identify the owner who can request the current version, and record the renewal date and status for review.",
+    "question": "Can the register certify that a requirement is met?",
+    "answer": "The authorized compliance owner confirms that. The register shows the document, version, status, and supporting trail."
+  },
+  "document-processing-outsourcing": {
+    "heading": "Keep a misfiled scan connected to the intake batch",
+    "example": "A scan is clear but carries a cover page intended for a different folder. Hold the affected file, keep its original batch identifier, and route the classification question with a copy of both identifiers for review.",
+    "question": "What should a completed document batch show?",
+    "answer": "Include the file count, indexing status, affected exception IDs, and approved storage location."
+  },
+  "interview-scheduling": {
+    "heading": "Protect confirmed interviews during a time-zone change",
+    "example": "A panel member travels and the displayed time changes on their calendar. Recheck the candidate’s invitation against the approved time zone, issue a revised invite where needed, and record who confirmed the change.",
+    "question": "How are backup interview slots handled?",
+    "answer": "Hold alternatives only under the recruiter’s calendar rules. Release unused holds after the new time has been accepted."
+  },
+  "managed-contract-administration-service": {
+    "heading": "Keep an unsigned amendment out of the operative record",
+    "example": "A draft amendment suggests a revised milestone while the signed contract still lists the original date. Record both references, show the amendment as pending, and route the conflict to the client’s contract owner.",
+    "question": "Which date appears in the milestone tracker?",
+    "answer": "Use the approved operative source and label proposed changes separately until the authorized owner confirms them."
+  },
+  "onboarding-coordination": {
+    "heading": "Distinguish readiness from a waiting access request",
+    "example": "A new starter completes orientation while a workspace request still awaits approval. Keep the training step complete, mark access as pending, and include the intended start task and system owner in the handoff.",
+    "question": "Who approves new starter access?",
+    "answer": "The client’s designated system or security owner authorizes permissions. Onboarding support coordinates and records progress."
+  },
+  "outsourced-employee-grievance-handling": {
+    "heading": "Keep confidential intake and follow-up with designated staff",
+    "example": "An employee sends a message that falls under the company’s grievance intake process. Record only approved fields in the restricted log, alert the designated owner, and track acknowledgment without circulating the underlying statement.",
+    "question": "Who assesses allegations and decides a response?",
+    "answer": "The employer’s authorized HR or legal owner handles assessment and decisions. Administrative support follows the approved intake and privacy rules."
+  },
+  "outsourced-event-coordination-agency": {
+    "heading": "Log supplier changes before attendee materials go out",
+    "example": "An event supplier changes the room layout after a draft agenda has been prepared. Update the working schedule and identify which attendee instructions may be affected. Have the event lead approve the revised distribution copy.",
+    "question": "How do last-minute changes reach the right people?",
+    "answer": "Use the approved escalation list and track which supplier or audience group has received the updated instructions."
+  },
+  "outsourced-vendor-coordination-services": {
+    "heading": "Keep a changed delivery date tied to its request",
+    "example": "A vendor offers an early partial shipment and a later balance. Record both dates and quantities against the original request, then send the proposing delivery schedule to the requester for acceptance.",
+    "question": "Can coordination approve a different delivery commitment?",
+    "answer": "The client’s authorized owner approves changed dates or terms. Coordination preserves the evidence and updates confirmed instructions."
+  },
+  "people-operations-support": {
+    "heading": "Route a personal-data correction with limited access",
+    "example": "An employee reports an error in a directory field also used by another system. Record the affected field and systems in the restricted queue and let authorized owners confirm the correction before it is mirrored elsewhere.",
+    "question": "What belongs in the general status view?",
+    "answer": "Put only the request identifier, status, and next owner in the general view. Keep personal details in the approved restricted system."
+  },
+  "performance-reporting": {
+    "heading": "Explain a changed denominator before comparing periods",
+    "example": "A measure jumped after a team changed which cases count as eligible. Keep the old and new definitions dated, show the effect on the comparison, and send it to the reporting owner for approval.",
+    "question": "Who approves metric definitions?",
+    "answer": "The named reporting or operational owner confirms definitions. Support records versions, source cutoffs, and exceptions."
+  },
+  "recruitment-administration": {
+    "heading": "Close the loop when a vacancy is put on hold",
+    "example": "A vacancy pauses after several interviews have been booked. Preserve candidate stages, prepare the approved status update for each affected group, and send the recruiter a list of interviews or invitations that need action.",
+    "question": "Who decides what candidates are told about the hold?",
+    "answer": "The recruiter or hiring owner approves the message. The coordinator tracks which approved updates were sent."
+  },
+  "retention-program-support": {
+    "heading": "Keep feedback themes separate from individual concerns",
+    "example": "A feedback summary identifies recurring schedule issues, while a single response requests a confidential follow-up. Keep group themes in the approved report and send the individual item only through the designated HR channel.",
+    "question": "How are small-group survey results protected?",
+    "answer": "Apply the program’s disclosure and grouping rules and let the owner approve what is shared."
+  },
+  "schedule-coordination": {
+    "heading": "Track a coverage swap through both calendars",
+    "example": "A worker offers to cover a shift after the schedule has been circulated. Check the agreed staffing rule, log the proposed swap and approval, and update both affected schedules after confirmation.",
+    "question": "What if a swap would create a coverage gap?",
+    "answer": "Send the open gap, dates, and existing assignments to the scheduling owner before publishing the change."
+  },
+  "talent-sourcing-support": {
+    "heading": "Keep original source information with a refreshed profile",
+    "example": "A sourced profile appears on two approved channels with different current titles. Record both source dates and the difference, and let the recruiter decide whether the record is ready for approved outreach.",
+    "question": "What makes a sourcing handoff usable?",
+    "answer": "Include the role target, source link and date, and any field that remains unconfirmed."
+  },
+  "training-administration": {
+    "heading": "Track attendance separately from training completion",
+    "example": "An employee attends a course but has an outstanding assessment. Record attendance and assessment status separately, route the follow-up to the training owner, and avoid marking the full requirement complete prematurely.",
+    "question": "Who confirms that a requirement is satisfied?",
+    "answer": "The training owner verifies the applicable completion criteria and approves any exception."
+  },
+  "workforce-planning-support": {
+    "heading": "Show planned capacity separately from confirmed coverage",
+    "example": "A draft roster assumes a new starter will be available at a particular date. Keep that assumption separate from confirmed staffing and show which coverage gaps reappear if the start date moves.",
+    "question": "What records should accompany a staffing scenario?",
+    "answer": "Supply the schedule, current assumptions, effective dates, and named owner for uncertain changes."
+  }
+}
