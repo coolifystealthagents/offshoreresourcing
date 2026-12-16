@@ -1,0 +1,32 @@
+{
+  "policy": "plain-language-humanizer-2026-12-08",
+  "skill_commit": "a32f24407364c74c812b43c15926d638bee1e072",
+  "before_path": "publishing/humanizer/staff-augmentation.before.md",
+  "before_sha256": "fd460cbf62d215081a8f0108ad9c19a16a824f71d2feff40c01f97a644185324",
+  "audit_path": "publishing/humanizer/staff-augmentation.audit.md",
+  "final_sha256": "0e42314bec9234a21e0301de0ff9eb8fc3dc88544b09f3a9439926aecd7e5c55",
+  "passes": [
+    "humanize",
+    "audit",
+    "final_fix"
+  ],
+  "reviewed_sections": [
+    "Staff augmentation",
+    "The short answer",
+    "Definition and overview of staff augmentation",
+    "How staff augmentation works in practice",
+    "Benefits for businesses seeking flexible workforce",
+    "Comparison with other staffing models",
+    "Common use cases and industries",
+    "Considerations for successful staff augmentation",
+    "Questions managers ask",
+    "How does staff augmentation differ from outsourcing?",
+    "Who manages augmented workers?",
+    "What should a staff augmentation contract include?",
+    "How do we check quality?",
+    "References"
+  ],
+  "unreviewed_sections": [],
+  "plain_language_review": true,
+  "facts_preserved": true
+}
