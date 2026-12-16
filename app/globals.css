@@ -141,3 +141,12 @@ html{scroll-behavior:smooth}body{overflow-x:clip}.commercial-page{overflow:hidde
 .prose p{font-size:17px;line-height:1.75;margin-bottom:1.1em}
 @media(max-width:1150px){.article-layout{grid-template-columns:210px minmax(0,1fr) 240px;gap:24px}}
 @media(max-width:950px){.article-layout{grid-template-columns:minmax(0,1fr)}.article-layout>.toc{display:none}.toc-mobile{display:block;position:static;max-height:none;margin-bottom:24px;background:var(--surface);padding:14px 16px;border:0}.toc-mobile summary{cursor:pointer;font-weight:700}.toc-mobile[open] a{margin-top:10px}}
+
+/* Leave the description available to screen readers. */
+html:root:has(link[rel="canonical"][href$="offshoreresourcing.com/services"]) body main figure.directory-photo > figcaption:not(:has(a,button,input,h1,h2,h3,blockquote)){position:absolute!important;inset:auto!important;width:1px!important;height:1px!important;min-height:0!important;min-width:0!important;overflow:hidden!important;clip-path:inset(50%)!important;white-space:nowrap!important;margin:-1px!important;padding:0!important;border:0!important;box-shadow:none!important;pointer-events:none!important}
+
+@media(min-width:960px){
+html:root:has(link[rel="canonical"]:is([href$="offshoreresourcing.com/blog"],[href$="offshoreresourcing.com/blog"],[href$="offshoreresourcing.com/blog/"])) body main DIV.cards:has(> :first-child:nth-last-child(1)){grid-template-columns:minmax(0,1fr)!important;max-width:46rem!important;margin-inline:auto!important;}
+html:root:has(link[rel="canonical"]:is([href$="offshoreresourcing.com/research"],[href$="offshoreresourcing.com/research"],[href$="offshoreresourcing.com/research/"])) body main DIV.research-card-grid:has(> :first-child:nth-last-child(1)){grid-template-columns:minmax(0,1fr)!important;max-width:46rem!important;margin-inline:auto!important;}
+}
+html:root:has(link[rel="canonical"]:is([href$="offshoreresourcing.com/about"],[href$="offshoreresourcing.com/about"],[href$="offshoreresourcing.com/about/"])) body main .about-hero-grid figure > figcaption:not(:has(a,button,h1,h2)){position:absolute!important;clip-path:inset(50%)!important;width:1px!important;height:1px!important;overflow:hidden!important;padding:0!important}
