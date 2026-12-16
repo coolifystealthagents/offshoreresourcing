@@ -17,4 +17,6 @@ export default function RootLayout({children}:{children:React.ReactNode}){return
           data-website-id="dc_x8zdpjg3x5l2lx"
           data-domain="offshoreresourcing.com"
           strategy="afterInteractive"
-        /></body></html>}
+        /><PostCoverAssets /></body></html>}
+
+import PostCoverAssets from "./PostCoverAssets";
