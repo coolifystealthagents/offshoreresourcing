@@ -75,7 +75,7 @@ export function ContentArticle({ document, related, canonicalSlug = document.slu
   const url = `${base}/${document.type}/${canonicalSlug}`;
   const hasPublished = isValidPublicDate(document.publishedAt);
   const hasVerified = isValidPublicDate(document.verifiedAt);
-  const hero = document.image.replace(/\.webp$/, '-hero.webp');
+  const hero = ["/images/thumbnails/offshore-resourcing-alternatives.webp", "/images/thumbnails/content-brief-handoff-checklist.webp", "/images/thumbnails/recruitment-coordinator-alternatives.webp", "/images/thumbnails/talent-sourcing-alternatives.webp", "/images/thumbnails/workforce-planning-alternatives.webp"].includes(document.image) ? document.image : document.image.replace(/\.webp$/, '-hero.webp');
   const relatedItems = related.slice(0, 3);
   const tocItems = [
     ...document.headings,
