@@ -495,6 +495,56 @@ export const commercialServices: ServiceDetail[] = [
     heroImage: '/service-photography/managed-contract-administration-service.webp',
     heroAlt: 'Colleagues checking a contract document at a shared desk',
   },
+  {
+    slug: 'offshore-payroll-support',
+    title: 'Offshore Payroll Administration Support',
+    description: 'Collect approved time records, stage payroll changes, and hand your reviewer a pre-run checklist and a clear list of exceptions.',
+    audience: 'HR and payroll teams that need help preparing recurring payroll inputs and following up on missing records before each cutoff.',
+    problem: 'A payroll register can appear ready while a timesheet is still waiting on a supervisor or an approved change belongs to the next period. Keep the source, approval, effective date, and payroll period together. That lets the reviewer see which entries can proceed and which require a decision before any pay is released.',
+    heroImage: '/service-photography/offshore-payroll-support.webp',
+    heroAlt: 'Two office colleagues comparing paper records and a workstation before a review',
+    scope: [
+      'Collect attendance records and approved timesheets. Track missing approvals, duplicate submissions, and differences between the time system and the payroll input file.',
+      'Stage approved employee record changes with the effective date, source reference, and payroll period. Route unclear or late changes to the payroll owner.',
+      'Prepare the pre-run review packet, log administrative employee questions, and track follow-up to the owner who can resolve each one.',
+    ],
+    inputs: [
+      'Payroll calendar by pay group, input cutoff, and named reviewers for time, employee records, and payroll.',
+      'Approved time and attendance sources, required field definitions, sample records, and instructions for late items and corrections.',
+      'Access to the agreed staging area, plus the escalation channels and record retention rules set by your team.',
+    ],
+    workflow: [
+      {title: 'Collect the period records', body: 'Confirm the pay group and period, compare the expected time records with the files received, and ask the appropriate supervisor for any missing approvals. Keep each response linked to the original record.'},
+      {title: 'Stage approved changes', body: 'Prepare the entries your team has approved, check their effective dates against the period, and reconcile the staging totals with the source. Separate unresolved items from the clean batch and record who owns the next step.'},
+      {title: 'Hand off for payroll review', body: 'Deliver the staged inputs, changes since the previous export, and open exceptions. If the payroll owner requests a correction, record it against the prior version and repeat the affected checks before returning the packet.'},
+    ],
+    deliverables: [
+      'A dated pre-run checklist and staged input file or queue for the agreed pay group.',
+      'An exception register with linked source records, missing approvals, due times, and named owners.',
+      'A reconciliation summary for attendance totals and approved changes, with a record of which version went to the reviewer.',
+      'An employee question log with the approved response or next owner, stored in the agreed system.',
+    ],
+    boundaries: [
+      'Your payroll owner approves pay rates, classifications, deductions, adjustments, and final employee record changes.',
+      'Authorized staff own payroll calculations, filings, payslip release, and payment approval. Access for the support role ends at the approved preparation and follow-up steps.',
+      'Sensitive documents and questions use your designated access and escalation procedures.',
+    ],
+    qualityControls: [
+      'Compare approved time totals with the staged batch by period and pay group. Keep late items and reversals visible in their own status.',
+      'Check that each employee change has a source, effective date, and recorded approval before it enters the review file.',
+      'Keep one current version for review. Record what changed between versions and retain links to source records in the approved system.',
+    ],
+    scenarios: [
+      {title: 'A timesheet arrives after the cutoff', body: 'A supervisor sends approved hours after the first review packet goes out. The coordinator links the time record, notes when approval arrived, and sends the item to the payroll owner. The owner decides which run should include it, then the coordinator updates the exception record and returns the relevant totals.'},
+      {title: 'Two records show different effective dates', body: 'An approved employee update and the draft input file show different start dates. The coordinator holds that entry, records both dates and source references, and asks the designated reviewer to confirm the correct period before the change is staged.'},
+    ],
+    faqs: [
+      {q: 'Can the coordinator work with our existing payroll system?', a: 'The role can use your approved time, HR, and payroll tools within the access you grant. Agree whether the handoff will be a review file or a staged queue in your system before assigning live work.'},
+      {q: 'How are payroll questions from employees handled?', a: 'The coordinator can log the question and send an approved administrative response or route it to payroll or HR. Questions that require interpreting pay rules or changing an employee record go to the authorized owner.'},
+      {q: 'What do we need for the first payroll cycle?', a: 'Supply the calendar, source files, access rules, named reviewers, and one completed example. Include a late change and an exception so you can agree how both should appear in the handoff.'},
+    ],
+    related: ['people-operations-support', 'schedule-coordination', 'compliance-document-administration'],
+  },
 ];
 
 export const serviceBySlug = Object.fromEntries(commercialServices.map((service) => [service.slug, service])) as Record<string, ServiceDetail>;

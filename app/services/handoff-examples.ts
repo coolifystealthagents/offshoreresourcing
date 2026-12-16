@@ -6,6 +6,14 @@ export const handoffExamples: Record<string, {
   answer: string;
   cta: string;
 }> = {
+  'offshore-payroll-support': {
+    title: 'Hand off the pay run with its open decisions visible',
+    body: 'At the close of the input window, two teams have approved all their time records and a third still has an open correction. The coordinator prepares the approved records, marks the outstanding item with its source and owner, and shows the reviewer which totals exclude it. The payroll owner decides how to handle the correction before approving the run.',
+    output: 'Provide the staged file version, control totals by pay group, the time of the last review, and a short list of held items with their next owners and due times.',
+    question: 'Can the coordinator release payroll or payslips?',
+    answer: 'The coordinator prepares and tracks the agreed records. Your authorized payroll team controls approval, payslip release, and payment.',
+    cta: 'Discuss your payroll preparation workflow',
+  },
   'talent-sourcing-support': {
     title: 'Keep a shortlist tied to the role brief',
     body: 'A recruiter opens a bilingual support requisition using two approved sourcing channels. The specialist attaches the channel, source date, and evidence for the recruiter’s stated criteria to each profile. A candidate with unclear schedule availability remains marked for review. The recruiter decides whether that profile should advance.',

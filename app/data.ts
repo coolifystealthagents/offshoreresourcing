@@ -32,6 +32,7 @@ export const services = [
   { slug: "outsourced-employee-grievance-handling", title: "Employee Grievance Intake Support", desc: "Help HR capture grievances in an approved channel, track case deadlines, and hand sensitive records to authorized reviewers." },
   { slug: "document-processing-outsourcing", title: "Document Processing and Data Validation", desc: "Process incoming documents into indexed records and surface incomplete fields, duplicates, and differences before approved filing." },
   { slug: "managed-contract-administration-service", title: "Contract Administration Support", desc: "Track contract intake, review status, signed versions and renewal milestones, with legal and commercial decisions assigned to their owners." },
+  { slug: "offshore-payroll-support", title: "Offshore Payroll Administration Support", desc: "Collect approved time records, stage payroll changes, and hand your reviewer a pre-run checklist and a clear list of exceptions." },
 ] as const;
 
 export const serviceDetails = {

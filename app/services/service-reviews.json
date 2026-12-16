@@ -100,5 +100,11 @@
     "example": "A draft roster assumes a new starter will be available at a particular date. Keep that assumption separate from confirmed staffing and show which coverage gaps reappear if the start date moves.",
     "question": "What records should accompany a staffing scenario?",
     "answer": "Supply the schedule, current assumptions, effective dates, and named owner for uncertain changes."
+  },
+  "offshore-payroll-support": {
+    "heading": "Trace a correction across the cutoff",
+    "example": "A reviewer asks why a previously approved time entry changed after the input file was staged. The coordinator opens the original time record, the corrected approval, and the batch revision side by side. The reviewer can then confirm both the period and the amount without reconstructing the decision from chat messages.",
+    "question": "How do you keep a correction from entering payroll twice?",
+    "answer": "Give each correction one record identifier and link it to the original entry. Before returning a new batch version, compare its change list with the approved source and confirm which version the payroll owner is reviewing."
   }
 }
