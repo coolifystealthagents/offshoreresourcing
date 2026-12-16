@@ -27,7 +27,8 @@ export default function Blog() {
         <section className="editorial-index-library"><div className="container">
           <div className="cards">
             {posts.map((p) => {
-              const image = editorialPhotoFor(`${p.title} ${p.slug}`);
+              const fallback = editorialPhotoFor(`${p.title} ${p.slug}`);
+              const image = ("image" in p && typeof p.image === "string" && p.image) ? { src: p.image, alt: p.title } : fallback;
               return <a className="card" href={`/blog/${p.slug}`} key={p.slug}>
                 <img className="editorial-card-image listing-card-image" src={image.src} width="1200" height="630" alt={image.alt}/>
                 <div className="editorial-card-copy">

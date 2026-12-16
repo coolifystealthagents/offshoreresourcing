@@ -1,0 +1,33 @@
+{
+  "policy": "plain-language-humanizer-2026-12-08",
+  "skill_commit": "a32f24407364c74c812b43c15926d638bee1e072",
+  "before_path": "publishing/humanizer/offshore-staffing-agency.before.md",
+  "before_sha256": "d6d511412ae2a669d87fe6b3a4bb4f8e98d82a7595b01998f8fb24032aba0e17",
+  "audit_path": "publishing/humanizer/offshore-staffing-agency.audit.md",
+  "final_sha256": "616bade868256810aed69cebdf0a3581aaf2704f2ef368c23d1d2842aa304fdc",
+  "passes": [
+    "humanize",
+    "audit",
+    "final_fix"
+  ],
+  "reviewed_sections": [
+    "Offshore Staffing Agency",
+    "The short answer",
+    "Role of offshore staffing agencies in talent acquisition",
+    "Specialization in oil and gas industry recruitment",
+    "Executive search strategies for offshore staffing",
+    "Regional focus: Houston and Lafayette markets",
+    "Benefits of using offshore staffing agencies",
+    "Challenges and best practices",
+    "Example: offshore staffing agency success story in oil and gas sector",
+    "Questions managers ask",
+    "What does an offshore staffing agency do?",
+    "How do I check an agency's oil and gas experience?",
+    "Who controls an offshore worker?",
+    "What should a contract include?",
+    "References"
+  ],
+  "unreviewed_sections": [],
+  "plain_language_review": true,
+  "facts_preserved": true
+}

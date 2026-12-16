@@ -1,7 +1,8 @@
 import type { Metadata } from 'next';
+import { Fragment } from 'react';
 import { notFound } from 'next/navigation';
 import { CTA, JsonLd } from '../../components';
-import { blogDetails, blogPosts, guideBasics, site } from '../../data';
+import { blogDetails, blogPosts, blogSeoTitleOverrides, guideBasics, site } from '../../data';
 import { EditorialToc, type TocItem } from '../../editorial-toc';
 import { editorialText, headingId, resolveContentImage } from '../../../lib/content';
 import { parseInlineMarkdownLinks } from '../../../lib/inline-markdown';
@@ -14,7 +15,7 @@ type Source = { name: string; url: string; note?: string };
 type BlogModel = {
   post: (typeof blogPosts)[number]; image: { src: string; width: number; height: number };
   hero: { src: string; width: number; height: number };
-  publishedAt: string;
+  publishedAt: string; layout: 'sheet-blog' | 'default';
   shortAnswer: readonly string[]; takeaways: readonly string[]; sections: readonly ArticleSection[];
   sources: readonly Source[]; faqs: readonly Faq[]; comparison: readonly { topic: string; weak: string; strong: string }[];
   toc: TocItem[]; ids: { sections: string[]; sources: string; provider: string; questions: string; decision: string; related: string; faqs: string[] };
@@ -27,6 +28,39 @@ function inlineEditorialText(value: string) {
     : token.value);
 }
 
+const sheetBannerCopy = {
+  top: {
+    eyebrow: 'Start with the role',
+    title: 'Write down the work before you hire',
+    body: 'Name the tasks, tools, schedule, and approval steps. Your team keeps the final hiring call.',
+    cta: 'Plan your staffing brief',
+  },
+  middle: {
+    eyebrow: 'Check the handoff',
+    title: 'Set who owns each hiring step',
+    body: 'List who screens, who checks safety proof, and who makes the final pick. Clear owners keep the search honest.',
+    cta: 'Review your hiring steps',
+  },
+  bottom: {
+    eyebrow: 'Before you sign',
+    title: 'Compare the full cost and exit terms',
+    body: 'Ask about fees, trial rules, swaps, and data access. Then choose the setup that fits your team.',
+    cta: 'Talk through your role',
+  },
+} as const;
+
+function SheetBanner({ position }: { position: 'top' | 'middle' | 'bottom' }) {
+  const copy = sheetBannerCopy[position];
+  return <aside className="owner-sheet-banner" data-owner-banner={position} aria-label={`${position} staffing planning offer`}>
+    <div className="owner-sheet-banner-copy">
+      <p className="owner-sheet-banner-eyebrow">{copy.eyebrow}</p>
+      <p className="owner-sheet-banner-heading">{copy.title}</p>
+      <p>{copy.body}</p>
+    </div>
+    <a className="owner-sheet-banner-button" href="/contact-us">{copy.cta}</a>
+  </aside>;
+}
+
 function uniqueHeading(text: string, counts: Map<string, number>) {
   const root = headingId(text); const count = (counts.get(root) ?? 0) + 1; counts.set(root, count);
   return count === 1 ? root : `${root}-${count}`;
@@ -36,10 +70,11 @@ function resolveBlogArticle(slug: string): BlogModel | null {
   const post = blogPosts.find((item) => item.slug === slug);
   if (!post) return null;
   const detail = blogDetails[slug as keyof typeof blogDetails] as AnyRecord | undefined;
+  const sheetBlog = detail?.articleType === 'sheet-blog';
   const basics = guideBasics[slug as keyof typeof guideBasics] as AnyRecord | undefined;
   let sections: readonly ArticleSection[] = detail?.sections ?? [];
   let shortAnswer: readonly string[] = detail?.shortAnswer ?? [post.excerpt];
-  if (detail?.articleType === 'custom' && sections.length) { shortAnswer = sections[0].paragraphs; sections = sections.slice(1); }
+  if ((detail?.articleType === 'custom' || sheetBlog) && sections.length) { shortAnswer = sections[0].paragraphs; sections = sections.slice(1); }
   if (!sections.length && basics) sections = [
     { heading: 'What to prepare', paragraphs: [basics.prepare.join('. ')] },
     { heading: 'Check these points', paragraphs: [basics.checks.join('. ')] },
@@ -69,18 +104,19 @@ function resolveBlogArticle(slug: string): BlogModel | null {
   const comparison = (detail?.comparison ?? []) as readonly { topic: string; weak: string; strong: string }[];
   const imagePath = (post as AnyRecord).image || '';
   const image = resolveContentImage(imagePath, 'alternatives');
-  const hero = resolveContentImage(imagePath.replace(/\.webp$/, '-hero.webp'), 'alternatives');
+  let hero = resolveContentImage(imagePath.replace(/\.webp$/, '-hero.webp'), 'alternatives');
+  if (hero.isFallback && !image.isFallback) hero = image;
   const counts = new Map<string, number>();
   const toc: TocItem[] = []; const add = (text: string, level: 2 | 3 = 2) => { const id = uniqueHeading(text, counts); toc.push({ text: editorialText(text), id, level }); return id; };
   const shortId = add('The short answer');
   const sectionIds = sections.map((section) => add(section.heading));
   const provider = comparison.length ? add('Provider answer check') : '';
-  const sourcesId = sources.length ? add('Sources and further reading') : '';
+  const sourcesId = sources.length ? (sheetBlog ? 'references' : add('Sources and further reading')) : '';
   const questions = faqs.length ? add('Questions managers ask') : '';
   const faqIds = faqs.map((faq) => add(faq.q, 3));
-  const decision = add('A practical decision framework');
-  const related = add('Related content');
-  return { post, image, hero, publishedAt: post.publishedAt || '2026-07-20', shortAnswer, takeaways: detail?.takeaways ?? ['Define the evidence and decision owner.', 'Test routine and exception cases.', 'Expand only after review.'], sections, sources, faqs, comparison, toc, ids: { sections: sectionIds, sources: sourcesId, provider, questions, decision, related, faqs: faqIds }, };
+  const decision = sheetBlog ? '' : add('A practical decision framework');
+  const related = sheetBlog ? '' : add('Related content');
+  return { post, image, hero, layout: sheetBlog ? 'sheet-blog' : 'default', publishedAt: post.publishedAt || '2026-07-20', shortAnswer, takeaways: detail?.takeaways ?? ['Define the evidence and decision owner.', 'Test routine and exception cases.', 'Expand only after review.'], sections, sources, faqs, comparison, toc, ids: { sections: sectionIds, sources: sourcesId, provider, questions, decision, related, faqs: faqIds }, };
 }
 
 export function generateStaticParams() { return blogPosts.map((post) => ({ slug: post.slug })); }
@@ -88,9 +124,10 @@ export function generateStaticParams() { return blogPosts.map((post) => ({ slug:
 export async function generateMetadata({ params }: { params: Promise<{ slug: string }> }): Promise<Metadata> {
   const model = resolveBlogArticle((await params).slug); if (!model) return { title: 'Article not found' };
   const { post, image, hero, publishedAt } = model; const url = `${base}/blog/${post.slug}`;
-  return { title: editorialText(post.title), description: editorialText(post.excerpt), alternates: { canonical: url },
-    openGraph: { title: editorialText(post.title), description: editorialText(post.excerpt), url, type: 'article', images: [{ url: `${base}${hero.src}`, width: hero.width, height: hero.height }], publishedTime: publishedAt },
-    twitter: { card: 'summary_large_image', title: editorialText(post.title), description: editorialText(post.excerpt), images: [`${base}${hero.src}`] } };
+  const metaTitle = blogSeoTitleOverrides[post.slug] || post.title;
+  return { title: editorialText(metaTitle), description: editorialText(post.excerpt), alternates: { canonical: url },
+    openGraph: { title: editorialText(metaTitle), description: editorialText(post.excerpt), url, type: 'article', images: [{ url: `${base}${hero.src}`, width: hero.width, height: hero.height }], publishedTime: publishedAt },
+    twitter: { card: 'summary_large_image', title: editorialText(metaTitle), description: editorialText(post.excerpt), images: [`${base}${hero.src}`] } };
 }
 
 export default async function Post({ params }: { params: Promise<{ slug: string }> }) {
@@ -100,16 +137,22 @@ export default async function Post({ params }: { params: Promise<{ slug: string 
   const graph: AnyRecord[] = [{ '@type': 'Article', headline: editorialText(post.title), description: editorialText(post.excerpt), url, mainEntityOfPage: url, datePublished: publishedAt, image: { '@type': 'ImageObject', url: `${base}${image.src}`, width: image.width, height: image.height }, publisher: { '@type': 'Organization', name: site.brand, url: base }, citation: model.sources.map((source) => source.url) }];
   if (model.faqs.length) graph.push({ '@type': 'FAQPage', mainEntity: model.faqs.map((faq) => ({ '@type': 'Question', name: editorialText(faq.q), acceptedAnswer: { '@type': 'Answer', text: editorialText(faq.a) } })) });
   graph.push({ '@type': 'BreadcrumbList', itemListElement: [{ '@type': 'ListItem', position: 1, name: 'Home', item: base }, { '@type': 'ListItem', position: 2, name: 'Blog', item: `${base}/blog` }, { '@type': 'ListItem', position: 3, name: editorialText(post.title), item: url }] });
+  const sheetBlog = model.layout === 'sheet-blog';
+  const faqSection = model.faqs.length > 0 ? <section className="card faq-card"><h2 id={ids.questions}>Questions managers ask</h2>{model.faqs.map((faq, index) => <div className="faq-item" key={faq.q}><h3 id={ids.faqs[index]}>{editorialText(faq.q)}</h3><p>{inlineEditorialText(faq.a)}</p></div>)}</section> : null;
+  const sourceSection = model.sources.length > 0 ? <section className="article-section numbered-sources"><h2 id={ids.sources}>{sheetBlog ? 'References' : 'Sources and further reading'}</h2><ol>{model.sources.map((source) => <li key={source.url}><a href={source.url} rel="noreferrer">{editorialText(source.name)}</a>{source.note && <span>{editorialText(source.note)}</span>}</li>)}</ol></section> : null;
   return <><main className="section article-page editorial-page"><JsonLd data={{ '@context': 'https://schema.org', '@graph': graph }}/><article className="container content-article">
     <header className="editorial-hero"><div className="editorial-hero-copy"><p className="eyebrow">Philippines staffing guide · {post.minutes} min read · <time dateTime={publishedAt}>{publishedLabel}</time></p><h1>{editorialText(post.title)}</h1><p className="lead">{editorialText(post.excerpt)}</p></div><img className="content-hero" src={hero.src} alt={`${editorialText(post.title)} editorial photograph`} width={hero.width} height={hero.height}/></header>
-    <div className="content-layout"><EditorialToc items={model.toc} family="Blog"/><div className="editorial-body">
+    <div className="content-layout"><EditorialToc items={model.toc} family="Blog"/><div className="editorial-body article-body">
       <section className="card evidence-card"><h2 id={model.toc[0].id}>The short answer</h2>{model.shortAnswer.map((paragraph) => <p key={paragraph}>{inlineEditorialText(paragraph)}</p>)}<ul>{model.takeaways.map((item) => <li key={item}>{inlineEditorialText(item)}</li>)}</ul></section>
-      {model.sections.map((section, index) => <section className="article-section" key={`${section.heading}-${index}`}><h2 id={ids.sections[index]}>{editorialText(section.heading)}</h2>{section.paragraphs.map((paragraph) => <p key={paragraph}>{inlineEditorialText(paragraph)}</p>)}</section>)}
+      {sheetBlog && <SheetBanner position="top" />}
+      {model.sections.map((section, index) => <Fragment key={`${section.heading}-${index}`}><section className="article-section" key={`${section.heading}-${index}`}><h2 id={ids.sections[index]}>{editorialText(section.heading)}</h2>{section.paragraphs.map((paragraph) => <p key={paragraph}>{inlineEditorialText(paragraph)}</p>)}</section>{sheetBlog && index === 3 && <SheetBanner position="middle" />}</Fragment>)}
+      {sheetBlog ? <>{faqSection}{sourceSection}<SheetBanner position="bottom" /></> : <>
       {model.comparison.length > 0 && <section className="card"><h2 id={ids.provider}>Provider answer check</h2><div className="comparison-table">{model.comparison.map((row) => <div className="comparison-row" key={row.topic}><strong>{editorialText(row.topic)}</strong><span>{editorialText(row.weak)}</span><span>{editorialText(row.strong)}</span></div>)}</div></section>}
-      {model.sources.length > 0 && <section className="article-section numbered-sources"><h2 id={ids.sources}>Sources and further reading</h2><ol>{model.sources.map((source) => <li key={source.url}><a href={source.url} rel="noreferrer">{editorialText(source.name)}</a>{source.note && <span>{editorialText(source.note)}</span>}</li>)}</ol></section>}
-      {model.faqs.length > 0 && <section className="card faq-card"><h2 id={ids.questions}>Questions managers ask</h2>{model.faqs.map((faq, index) => <div className="faq-item" key={faq.q}><h3 id={ids.faqs[index]}>{editorialText(faq.q)}</h3><p>{inlineEditorialText(faq.a)}</p></div>)}</section>}
+      {sourceSection}
+      {faqSection}
       <section className="card content-testimonial"><h2 id={ids.decision}>A practical decision framework</h2><p>Define the task, evidence, authority boundary, reviewer, and stop condition before assigning live work. Test a normal case and an exception, then expand access or volume only after the evidence is consistently reviewable.</p></section>
       <section className="article-section"><h2 id={ids.related}>Related content</h2><p>Compare <a href="/services">offshore staffing services</a>, review the <a href="/research">research library</a>, or <a href="/contact-us">request a role plan</a> grounded in your systems and approval boundaries.</p></section>
+      </>}
     </div></div>
   </article><CTA/></main></>;
 }
