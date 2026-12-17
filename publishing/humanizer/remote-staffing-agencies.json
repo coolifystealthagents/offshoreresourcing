@@ -1,0 +1,32 @@
+{
+  "policy": "plain-language-humanizer-2026-12-08",
+  "skill_commit": "a32f24407364c74c812b43c15926d638bee1e072",
+  "before_path": "publishing/humanizer/remote-staffing-agencies.before.md",
+  "before_sha256": "b6ec8731b25707b9b6419a4fe2cc214b27247fb81d6c61fb1d575d2714de6c9a",
+  "audit_path": "publishing/humanizer/remote-staffing-agencies.audit.md",
+  "final_sha256": "3a60af103e877347c30d80befc76b65d07d8be7cdd422e01f3c6cd70518705ef",
+  "passes": [
+    "humanize",
+    "audit",
+    "final_fix"
+  ],
+  "reviewed_sections": [
+    "Remote Staffing Agencies",
+    "The short answer",
+    "Introduction to remote staffing agencies",
+    "Nationwide staffing and workforce solutions",
+    "Top staffing agencies for remote job placements",
+    "Benefits of using remote staffing agencies",
+    "Challenges in remote staffing and mitigation strategies",
+    "Tips for selecting the right agency",
+    "Questions managers ask",
+    "What do remote staffing agencies do?",
+    "Are remote staffing agencies the legal employer?",
+    "How do I check a remote worker?",
+    "How much do remote staffing agencies cost?",
+    "References"
+  ],
+  "unreviewed_sections": [],
+  "plain_language_review": true,
+  "facts_preserved": true
+}
