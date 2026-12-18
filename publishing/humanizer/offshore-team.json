@@ -1,0 +1,33 @@
+{
+  "policy": "plain-language-humanizer-2026-12-08",
+  "skill_commit": "a32f24407364c74c812b43c15926d638bee1e072",
+  "before_path": "publishing/humanizer/offshore-team.before.md",
+  "before_sha256": "6ca234856796338e3f4065e0ec2cc9fb2fcce4af074503d6ba5dea6bd4db976b",
+  "audit_path": "publishing/humanizer/offshore-team.audit.md",
+  "final_sha256": "af9859407072c3c25ac2fb2b3d13626be13355568cd530db087b34e45f799373",
+  "passes": [
+    "humanize",
+    "audit",
+    "final_fix"
+  ],
+  "reviewed_sections": [
+    "Offshore Team",
+    "The short answer",
+    "Steps to building a successful offshore team",
+    "Common challenges with offshore teams",
+    "Best practices for managing offshore collaboration",
+    "Case insights from personal experiences",
+    "Tools and technologies for offshore teams",
+    "Measuring offshore team performance",
+    "Questions managers ask",
+    "How do you address common issues in offshore teams?",
+    "How do we fix missed deadlines?",
+    "How do we fix poor communication?",
+    "How do we fix low trust?",
+    "How do we fix dropped handoffs?",
+    "References"
+  ],
+  "unreviewed_sections": [],
+  "plain_language_review": true,
+  "facts_preserved": true
+}
