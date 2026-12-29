@@ -1,0 +1,933 @@
+Series,Occupation,Question,Answer,Value,N,Period,Lower bound,Upper bound,Source URL
+Occupations (%),Chief Executives,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,10.58,36,08/2023,2.3171,37.1335,https://www.onetonline.org/link/details/11-1011.00
+Occupations (%),Chief Sustainability Officers,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,3.7,27,08/2021,,,https://www.onetonline.org/link/details/11-1011.03
+Occupations (%),General and Operations Managers,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,0.0,22,08/2023,,,https://www.onetonline.org/link/details/11-1021.00
+Occupations (%),Advertising and Promotions Managers,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,0.0,17,08/2026,,,https://www.onetonline.org/link/details/11-2011.00
+Occupations (%),Marketing Managers,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,8.3,19,08/2026,0.9387,46.3918,https://www.onetonline.org/link/details/11-2021.00
+Occupations (%),Sales Managers,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,10.0,20,08/2025,,,https://www.onetonline.org/link/details/11-2022.00
+Occupations (%),Public Relations Managers,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,8.33,36,08/2026,,,https://www.onetonline.org/link/details/11-2032.00
+Occupations (%),Fundraising Managers,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,0.0,16,08/2025,,,https://www.onetonline.org/link/details/11-2033.00
+Occupations (%),Administrative Services Managers,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,4.53,45,07/2017,1.3966,13.7331,https://www.onetonline.org/link/details/11-3012.00
+Occupations (%),Facilities Managers,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,12.54,32,08/2024,2.8091,41.5687,https://www.onetonline.org/link/details/11-3013.00
+Occupations (%),Security Managers,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,15.79,19,08/2025,,,https://www.onetonline.org/link/details/11-3013.01
+Occupations (%),Computer and Information Systems Managers,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,2.17,21,07/2016,0.2736,15.1626,https://www.onetonline.org/link/details/11-3021.00
+Occupations (%),Financial Managers,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,5.84,22,08/2022,0.6682,36.4164,https://www.onetonline.org/link/details/11-3031.00
+Occupations (%),Treasurers and Controllers,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,0.0,24,08/2026,,,https://www.onetonline.org/link/details/11-3031.01
+Occupations (%),Investment Fund Managers,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,8.83,28,07/2014,1.5397,37.4690,https://www.onetonline.org/link/details/11-3031.03
+Occupations (%),Industrial Production Managers,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,9.31,44,08/2021,2.9486,25.7759,https://www.onetonline.org/link/details/11-3051.00
+Occupations (%),Quality Control Systems Managers,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,0.0,21,08/2022,,,https://www.onetonline.org/link/details/11-3051.01
+Occupations (%),Geothermal Production Managers,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,0.0,17,07/2011,,,https://www.onetonline.org/link/details/11-3051.02
+Occupations (%),Biofuels Production Managers,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,7.23,20,07/2016,0.9067,39.9247,https://www.onetonline.org/link/details/11-3051.03
+Occupations (%),Biomass Power Plant Managers,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,0.0,20,08/2020,,,https://www.onetonline.org/link/details/11-3051.04
+Occupations (%),Hydroelectric Production Managers,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,2.1,28,07/2016,0.2611,14.8929,https://www.onetonline.org/link/details/11-3051.06
+Occupations (%),Purchasing Managers,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,5.26,19,08/2023,,,https://www.onetonline.org/link/details/11-3061.00
+Occupations (%),Supply Chain Managers,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,15.0,20,07/2017,,,https://www.onetonline.org/link/details/11-3071.04
+Occupations (%),Compensation and Benefits Managers,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,4.76,21,08/2023,,,https://www.onetonline.org/link/details/11-3111.00
+Occupations (%),Human Resources Managers,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,13.64,22,08/2025,,,https://www.onetonline.org/link/details/11-3121.00
+Occupations (%),Training and Development Managers,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,3.57,28,08/2024,,,https://www.onetonline.org/link/details/11-3131.00
+Occupations (%),Construction Managers,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,0.0,20,08/2025,,,https://www.onetonline.org/link/details/11-9021.00
+Occupations (%),"Education and Childcare Administrators, Preschool and Daycare","Dealing With Unpleasant, Angry, or Discourteous People",Every day,12.5,48,08/2026,,,https://www.onetonline.org/link/details/11-9031.00
+Occupations (%),"Education Administrators, Kindergarten through Secondary","Dealing With Unpleasant, Angry, or Discourteous People",Every day,15.39,42,08/2026,5.0007,38.5970,https://www.onetonline.org/link/details/11-9032.00
+Occupations (%),"Education Administrators, Postsecondary","Dealing With Unpleasant, Angry, or Discourteous People",Every day,5.45,42,08/2018,1.7948,15.3634,https://www.onetonline.org/link/details/11-9033.00
+Occupations (%),Architectural and Engineering Managers,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,0.0,20,08/2020,,,https://www.onetonline.org/link/details/11-9041.00
+Occupations (%),Biofuels/Biodiesel Technology and Product Development Managers,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,10.54,36,07/2014,1.7611,43.6221,https://www.onetonline.org/link/details/11-9041.01
+Occupations (%),Food Service Managers,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,10.38,33,08/2025,2.6059,33.3875,https://www.onetonline.org/link/details/11-9051.00
+Occupations (%),Gambling Managers,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,25.79,28,08/2023,11.2198,48.8735,https://www.onetonline.org/link/details/11-9071.00
+Occupations (%),"Entertainment and Recreation Managers, Except Gambling","Dealing With Unpleasant, Angry, or Discourteous People",Every day,9.04,30,08/2026,2.4964,27.8370,https://www.onetonline.org/link/details/11-9072.00
+Occupations (%),Lodging Managers,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,18.53,15,07/2017,3.1823,61.1521,https://www.onetonline.org/link/details/11-9081.00
+Occupations (%),Medical and Health Services Managers,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,17.86,28,08/2022,,,https://www.onetonline.org/link/details/11-9111.00
+Occupations (%),Natural Sciences Managers,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,0.0,22,08/2021,,,https://www.onetonline.org/link/details/11-9121.00
+Occupations (%),Clinical Research Coordinators,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,2.96,19,08/2021,0.3409,21.3727,https://www.onetonline.org/link/details/11-9121.01
+Occupations (%),Water Resource Specialists,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,5.0,20,08/2020,,,https://www.onetonline.org/link/details/11-9121.02
+Occupations (%),Postmasters and Mail Superintendents,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,42.44,28,07/2016,24.5366,62.5770,https://www.onetonline.org/link/details/11-9131.00
+Occupations (%),"Property, Real Estate, and Community Association Managers","Dealing With Unpleasant, Angry, or Discourteous People",Every day,4.0,25,08/2026,,,https://www.onetonline.org/link/details/11-9141.00
+Occupations (%),Social and Community Service Managers,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,35.3,23,08/2018,16.0321,60.9174,https://www.onetonline.org/link/details/11-9151.00
+Occupations (%),Emergency Management Directors,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,0.0,22,08/2023,,,https://www.onetonline.org/link/details/11-9161.00
+Occupations (%),Funeral Home Managers,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,15.59,20,08/2024,3.1363,51.3099,https://www.onetonline.org/link/details/11-9171.00
+Occupations (%),Fitness and Wellness Coordinators,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,4.0,25,08/2022,,,https://www.onetonline.org/link/details/11-9179.01
+Occupations (%),Spa Managers,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,8.79,13,08/2026,0.7791,54.1969,https://www.onetonline.org/link/details/11-9179.02
+Occupations (%),Regulatory Affairs Managers,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,0.0,22,08/2024,,,https://www.onetonline.org/link/details/11-9199.01
+Occupations (%),Compliance Managers,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,23.36,26,08/2019,7.5278,53.3057,https://www.onetonline.org/link/details/11-9199.02
+Occupations (%),Loss Prevention Managers,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,9.52,21,08/2019,,,https://www.onetonline.org/link/details/11-9199.08
+Occupations (%),Wind Energy Operations Managers,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,0.0,21,08/2021,,,https://www.onetonline.org/link/details/11-9199.09
+Occupations (%),Wind Energy Development Managers,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,3.7,19,07/2016,0.4615,24.1279,https://www.onetonline.org/link/details/11-9199.10
+Occupations (%),Brownfield Redevelopment Specialists and Site Managers,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,0.0,22,08/2021,,,https://www.onetonline.org/link/details/11-9199.11
+Occupations (%),"Agents and Business Managers of Artists, Performers, and Athletes","Dealing With Unpleasant, Angry, or Discourteous People",Every day,5.99,21,08/2020,0.7766,34.1241,https://www.onetonline.org/link/details/13-1011.00
+Occupations (%),"Buyers and Purchasing Agents, Farm Products","Dealing With Unpleasant, Angry, or Discourteous People",Every day,15.76,13,08/2026,3.0474,52.6972,https://www.onetonline.org/link/details/13-1021.00
+Occupations (%),"Wholesale and Retail Buyers, Except Farm Products","Dealing With Unpleasant, Angry, or Discourteous People",Every day,5.15,16,08/2026,0.5799,33.5652,https://www.onetonline.org/link/details/13-1022.00
+Occupations (%),"Purchasing Agents, Except Wholesale, Retail, and Farm Products","Dealing With Unpleasant, Angry, or Discourteous People",Every day,5.26,19,08/2025,,,https://www.onetonline.org/link/details/13-1023.00
+Occupations (%),"Claims Adjusters, Examiners, and Investigators","Dealing With Unpleasant, Angry, or Discourteous People",Every day,37.1,46,08/2022,18.5607,60.4121,https://www.onetonline.org/link/details/13-1031.00
+Occupations (%),"Insurance Appraisers, Auto Damage","Dealing With Unpleasant, Angry, or Discourteous People",Every day,24.27,22,07/2016,10.2656,47.3126,https://www.onetonline.org/link/details/13-1032.00
+Occupations (%),Environmental Compliance Inspectors,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,5.0,20,08/2021,,,https://www.onetonline.org/link/details/13-1041.01
+Occupations (%),Equal Opportunity Representatives and Officers,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,12.28,42,07/2015,4.8371,27.8400,https://www.onetonline.org/link/details/13-1041.03
+Occupations (%),Government Property Inspectors and Investigators,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,11.94,18,07/2016,1.5871,53.2672,https://www.onetonline.org/link/details/13-1041.04
+Occupations (%),Coroners,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,36.84,19,08/2024,,,https://www.onetonline.org/link/details/13-1041.06
+Occupations (%),Regulatory Affairs Specialists,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,0.0,27,08/2026,,,https://www.onetonline.org/link/details/13-1041.07
+Occupations (%),Customs Brokers,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,5.0,20,08/2026,,,https://www.onetonline.org/link/details/13-1041.08
+Occupations (%),Cost Estimators,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,0.0,21,08/2023,,,https://www.onetonline.org/link/details/13-1051.00
+Occupations (%),Human Resources Specialists,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,17.66,38,08/2019,4.7891,47.7752,https://www.onetonline.org/link/details/13-1071.00
+Occupations (%),Farm Labor Contractors,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,5.15,14,08/2026,0.5573,34.4462,https://www.onetonline.org/link/details/13-1074.00
+Occupations (%),Labor Relations Specialists,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,21.05,19,08/2023,,,https://www.onetonline.org/link/details/13-1075.00
+Occupations (%),Logisticians,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,4.17,24,07/2016,,,https://www.onetonline.org/link/details/13-1081.00
+Occupations (%),Logistics Engineers,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,4.35,23,08/2025,,,https://www.onetonline.org/link/details/13-1081.01
+Occupations (%),Logistics Analysts,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,4.55,22,08/2020,,,https://www.onetonline.org/link/details/13-1081.02
+Occupations (%),Project Management Specialists,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,3.03,33,08/2026,,,https://www.onetonline.org/link/details/13-1082.00
+Occupations (%),Management Analysts,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,5.26,19,08/2022,,,https://www.onetonline.org/link/details/13-1111.00
+Occupations (%),"Meeting, Convention, and Event Planners","Dealing With Unpleasant, Angry, or Discourteous People",Every day,5.73,25,07/2016,1.4990,19.5527,https://www.onetonline.org/link/details/13-1121.00
+Occupations (%),Fundraisers,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,0.0,21,08/2021,,,https://www.onetonline.org/link/details/13-1131.00
+Occupations (%),"Compensation, Benefits, and Job Analysis Specialists","Dealing With Unpleasant, Angry, or Discourteous People",Every day,4.76,21,08/2024,,,https://www.onetonline.org/link/details/13-1141.00
+Occupations (%),Training and Development Specialists,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,0.0,23,08/2022,,,https://www.onetonline.org/link/details/13-1151.00
+Occupations (%),Market Research Analysts and Marketing Specialists,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,0.0,20,08/2026,,,https://www.onetonline.org/link/details/13-1161.00
+Occupations (%),Search Marketing Strategists,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,0.0,23,08/2021,,,https://www.onetonline.org/link/details/13-1161.01
+Occupations (%),Business Continuity Planners,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,0.0,21,08/2025,,,https://www.onetonline.org/link/details/13-1199.04
+Occupations (%),Sustainability Specialists,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,0.0,23,08/2020,,,https://www.onetonline.org/link/details/13-1199.05
+Occupations (%),Online Merchants,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,4.93,26,07/2014,1.0483,20.2420,https://www.onetonline.org/link/details/13-1199.06
+Occupations (%),Security Management Specialists,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,5.26,19,08/2025,,,https://www.onetonline.org/link/details/13-1199.07
+Occupations (%),Accountants and Auditors,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,0.0,29,08/2026,,,https://www.onetonline.org/link/details/13-2011.00
+Occupations (%),Appraisers of Personal and Business Property,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,0.0,23,08/2025,,,https://www.onetonline.org/link/details/13-2022.00
+Occupations (%),Appraisers and Assessors of Real Estate,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,0.0,23,08/2025,,,https://www.onetonline.org/link/details/13-2023.00
+Occupations (%),Budget Analysts,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,0.0,16,08/2024,,,https://www.onetonline.org/link/details/13-2031.00
+Occupations (%),Credit Analysts,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,0.0,20,08/2020,,,https://www.onetonline.org/link/details/13-2041.00
+Occupations (%),Personal Financial Advisors,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,0.0,25,08/2024,,,https://www.onetonline.org/link/details/13-2052.00
+Occupations (%),Insurance Underwriters,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,6.67,30,08/2018,,,https://www.onetonline.org/link/details/13-2053.00
+Occupations (%),Financial Examiners,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,0.0,23,08/2020,,,https://www.onetonline.org/link/details/13-2061.00
+Occupations (%),Credit Counselors,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,6.9,29,08/2026,,,https://www.onetonline.org/link/details/13-2071.00
+Occupations (%),Loan Officers,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,13.26,22,08/2020,2.8531,44.3227,https://www.onetonline.org/link/details/13-2072.00
+Occupations (%),"Tax Examiners and Collectors, and Revenue Agents","Dealing With Unpleasant, Angry, or Discourteous People",Every day,32.36,23,08/2022,9.9936,67.3396,https://www.onetonline.org/link/details/13-2081.00
+Occupations (%),Tax Preparers,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,0.0,20,08/2025,,,https://www.onetonline.org/link/details/13-2082.00
+Occupations (%),Financial Quantitative Analysts,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,0.0,18,08/2023,,,https://www.onetonline.org/link/details/13-2099.01
+Occupations (%),"Fraud Examiners, Investigators and Analysts","Dealing With Unpleasant, Angry, or Discourteous People",Every day,0.0,24,08/2026,,,https://www.onetonline.org/link/details/13-2099.04
+Occupations (%),Computer Systems Analysts,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,0.0,21,08/2023,,,https://www.onetonline.org/link/details/15-1211.00
+Occupations (%),Health Informatics Specialists,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,4.76,21,08/2024,,,https://www.onetonline.org/link/details/15-1211.01
+Occupations (%),Information Security Analysts,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,8.33,25,08/2018,1.5030,35.1344,https://www.onetonline.org/link/details/15-1212.00
+Occupations (%),Computer and Information Research Scientists,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,0.0,17,08/2019,,,https://www.onetonline.org/link/details/15-1221.00
+Occupations (%),Computer Network Support Specialists,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,9.39,42,07/2014,2.8562,26.7359,https://www.onetonline.org/link/details/15-1231.00
+Occupations (%),Computer User Support Specialists,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,0.25,24,08/2023,0.0249,2.4855,https://www.onetonline.org/link/details/15-1232.00
+Occupations (%),Computer Network Architects,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,0.0,20,08/2024,,,https://www.onetonline.org/link/details/15-1241.00
+Occupations (%),Telecommunications Engineering Specialists,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,0.0,30,08/2026,,,https://www.onetonline.org/link/details/15-1241.01
+Occupations (%),Database Administrators,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,0.17,20,08/2023,0.0190,1.4816,https://www.onetonline.org/link/details/15-1242.00
+Occupations (%),Database Architects,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,0.0,21,08/2023,,,https://www.onetonline.org/link/details/15-1243.00
+Occupations (%),Data Warehousing Specialists,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,0.0,23,08/2018,,,https://www.onetonline.org/link/details/15-1243.01
+Occupations (%),Network and Computer Systems Administrators,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,0.0,30,08/2026,,,https://www.onetonline.org/link/details/15-1244.00
+Occupations (%),Computer Programmers,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,1.65,23,08/2018,0.1639,14.5951,https://www.onetonline.org/link/details/15-1251.00
+Occupations (%),Software Developers,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,0.0,28,08/2025,,,https://www.onetonline.org/link/details/15-1252.00
+Occupations (%),Software Quality Assurance Analysts and Testers,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,3.03,33,08/2022,,,https://www.onetonline.org/link/details/15-1253.00
+Occupations (%),Web Developers,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,8.33,24,07/2017,,,https://www.onetonline.org/link/details/15-1254.00
+Occupations (%),Web and Digital Interface Designers,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,0.0,21,08/2026,,,https://www.onetonline.org/link/details/15-1255.00
+Occupations (%),Video Game Designers,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,0.0,20,08/2022,,,https://www.onetonline.org/link/details/15-1255.01
+Occupations (%),Web Administrators,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,0.0,20,08/2018,,,https://www.onetonline.org/link/details/15-1299.01
+Occupations (%),Geographic Information Systems Technologists and Technicians,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,0.0,16,08/2026,,,https://www.onetonline.org/link/details/15-1299.02
+Occupations (%),Document Management Specialists,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,5.56,18,08/2021,,,https://www.onetonline.org/link/details/15-1299.03
+Occupations (%),Penetration Testers,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,0.0,19,08/2026,,,https://www.onetonline.org/link/details/15-1299.04
+Occupations (%),Information Security Engineers,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,10.53,19,08/2025,,,https://www.onetonline.org/link/details/15-1299.05
+Occupations (%),Digital Forensics Analysts,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,3.7,27,08/2026,,,https://www.onetonline.org/link/details/15-1299.06
+Occupations (%),Blockchain Engineers,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,0.0,15,08/2026,,,https://www.onetonline.org/link/details/15-1299.07
+Occupations (%),Computer Systems Engineers/Architects,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,0.0,20,08/2024,,,https://www.onetonline.org/link/details/15-1299.08
+Occupations (%),Information Technology Project Managers,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,5.0,20,08/2019,,,https://www.onetonline.org/link/details/15-1299.09
+Occupations (%),Actuaries,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,0.0,33,08/2026,,,https://www.onetonline.org/link/details/15-2011.00
+Occupations (%),Mathematicians,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,5.0,20,08/2025,,,https://www.onetonline.org/link/details/15-2021.00
+Occupations (%),Operations Research Analysts,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,0.0,21,08/2024,,,https://www.onetonline.org/link/details/15-2031.00
+Occupations (%),Statisticians,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,0.0,20,08/2024,,,https://www.onetonline.org/link/details/15-2041.00
+Occupations (%),Biostatisticians,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,0.0,24,08/2021,,,https://www.onetonline.org/link/details/15-2041.01
+Occupations (%),Data Scientists,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,0.0,22,08/2026,,,https://www.onetonline.org/link/details/15-2051.00
+Occupations (%),Business Intelligence Analysts,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,0.0,21,08/2024,,,https://www.onetonline.org/link/details/15-2051.01
+Occupations (%),Clinical Data Managers,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,0.0,19,07/2016,,,https://www.onetonline.org/link/details/15-2051.02
+Occupations (%),Bioinformatics Technicians,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,0.0,22,07/2014,,,https://www.onetonline.org/link/details/15-2099.01
+Occupations (%),"Architects, Except Landscape and Naval","Dealing With Unpleasant, Angry, or Discourteous People",Every day,8.7,23,08/2026,,,https://www.onetonline.org/link/details/17-1011.00
+Occupations (%),Landscape Architects,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,0.0,20,08/2025,,,https://www.onetonline.org/link/details/17-1012.00
+Occupations (%),Cartographers and Photogrammetrists,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,0.0,15,08/2018,,,https://www.onetonline.org/link/details/17-1021.00
+Occupations (%),Surveyors,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,0.0,20,08/2023,,,https://www.onetonline.org/link/details/17-1022.00
+Occupations (%),Geodetic Surveyors,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,0.0,25,08/2022,,,https://www.onetonline.org/link/details/17-1022.01
+Occupations (%),Agricultural Engineers,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,0.0,20,08/2024,,,https://www.onetonline.org/link/details/17-2021.00
+Occupations (%),Bioengineers and Biomedical Engineers,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,0.0,23,08/2024,,,https://www.onetonline.org/link/details/17-2031.00
+Occupations (%),Chemical Engineers,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,0.0,23,08/2025,,,https://www.onetonline.org/link/details/17-2041.00
+Occupations (%),Civil Engineers,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,0.0,21,08/2021,,,https://www.onetonline.org/link/details/17-2051.00
+Occupations (%),Transportation Engineers,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,0.0,21,08/2023,,,https://www.onetonline.org/link/details/17-2051.01
+Occupations (%),Water/Wastewater Engineers,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,0.0,23,08/2020,,,https://www.onetonline.org/link/details/17-2051.02
+Occupations (%),Computer Hardware Engineers,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,0.0,28,08/2021,,,https://www.onetonline.org/link/details/17-2061.00
+Occupations (%),Electrical Engineers,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,4.13,19,08/2023,0.6063,23.3420,https://www.onetonline.org/link/details/17-2071.00
+Occupations (%),"Electronics Engineers, Except Computer","Dealing With Unpleasant, Angry, or Discourteous People",Every day,0.0,19,08/2022,,,https://www.onetonline.org/link/details/17-2072.00
+Occupations (%),Radio Frequency Identification Device Specialists,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,0.0,30,07/2015,,,https://www.onetonline.org/link/details/17-2072.01
+Occupations (%),Environmental Engineers,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,0.0,20,08/2024,,,https://www.onetonline.org/link/details/17-2081.00
+Occupations (%),Fire-Prevention and Protection Engineers,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,0.0,26,08/2025,,,https://www.onetonline.org/link/details/17-2111.02
+Occupations (%),Industrial Engineers,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,2.54,23,08/2020,0.2973,18.6098,https://www.onetonline.org/link/details/17-2112.00
+Occupations (%),Human Factors Engineers and Ergonomists,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,0.0,19,08/2024,,,https://www.onetonline.org/link/details/17-2112.01
+Occupations (%),Validation Engineers,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,5.0,20,08/2018,,,https://www.onetonline.org/link/details/17-2112.02
+Occupations (%),Manufacturing Engineers,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,7.69,26,07/2017,,,https://www.onetonline.org/link/details/17-2112.03
+Occupations (%),Marine Engineers and Naval Architects,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,0.0,17,08/2025,,,https://www.onetonline.org/link/details/17-2121.00
+Occupations (%),Materials Engineers,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,0.0,25,08/2026,,,https://www.onetonline.org/link/details/17-2131.00
+Occupations (%),Mechanical Engineers,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,0.0,28,08/2024,,,https://www.onetonline.org/link/details/17-2141.00
+Occupations (%),Fuel Cell Engineers,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,0.0,21,08/2022,,,https://www.onetonline.org/link/details/17-2141.01
+Occupations (%),Automotive Engineers,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,5.0,20,08/2022,,,https://www.onetonline.org/link/details/17-2141.02
+Occupations (%),"Mining and Geological Engineers, Including Mining Safety Engineers","Dealing With Unpleasant, Angry, or Discourteous People",Every day,0.0,20,08/2018,,,https://www.onetonline.org/link/details/17-2151.00
+Occupations (%),Nuclear Engineers,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,0.0,19,08/2024,,,https://www.onetonline.org/link/details/17-2161.00
+Occupations (%),Petroleum Engineers,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,0.0,19,08/2020,,,https://www.onetonline.org/link/details/17-2171.00
+Occupations (%),"Energy Engineers, Except Wind and Solar","Dealing With Unpleasant, Angry, or Discourteous People",Every day,0.0,19,08/2026,,,https://www.onetonline.org/link/details/17-2199.03
+Occupations (%),Mechatronics Engineers,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,0.0,20,08/2022,,,https://www.onetonline.org/link/details/17-2199.05
+Occupations (%),Microsystems Engineers,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,0.0,18,07/2016,,,https://www.onetonline.org/link/details/17-2199.06
+Occupations (%),Photonics Engineers,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,4.55,22,08/2018,,,https://www.onetonline.org/link/details/17-2199.07
+Occupations (%),Robotics Engineers,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,0.0,30,08/2018,,,https://www.onetonline.org/link/details/17-2199.08
+Occupations (%),Nanosystems Engineers,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,0.0,21,08/2023,,,https://www.onetonline.org/link/details/17-2199.09
+Occupations (%),Wind Energy Engineers,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,0.0,37,07/2012,,,https://www.onetonline.org/link/details/17-2199.10
+Occupations (%),Solar Energy Systems Engineers,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,0.0,28,08/2023,,,https://www.onetonline.org/link/details/17-2199.11
+Occupations (%),Architectural and Civil Drafters,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,0.0,20,08/2026,,,https://www.onetonline.org/link/details/17-3011.00
+Occupations (%),Electrical and Electronics Drafters,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,0.0,70,08/2022,,,https://www.onetonline.org/link/details/17-3012.00
+Occupations (%),Mechanical Drafters,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,1.69,18,08/2026,0.1898,13.4917,https://www.onetonline.org/link/details/17-3013.00
+Occupations (%),Aerospace Engineering and Operations Technologists and Technicians,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,6.8,17,08/2019,0.6627,44.3704,https://www.onetonline.org/link/details/17-3021.00
+Occupations (%),Civil Engineering Technologists and Technicians,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,15.5,31,07/2017,4.9470,39.2553,https://www.onetonline.org/link/details/17-3022.00
+Occupations (%),Electrical and Electronic Engineering Technologists and Technicians,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,0.0,24,08/2026,,,https://www.onetonline.org/link/details/17-3023.00
+Occupations (%),Electro-Mechanical and Mechatronics Technologists and Technicians,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,25.48,41,08/2022,10.1718,50.7924,https://www.onetonline.org/link/details/17-3024.00
+Occupations (%),Robotics Technicians,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,0.0,21,08/2018,,,https://www.onetonline.org/link/details/17-3024.01
+Occupations (%),Environmental Engineering Technologists and Technicians,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,5.19,34,07/2014,0.6163,32.5621,https://www.onetonline.org/link/details/17-3025.00
+Occupations (%),Industrial Engineering Technologists and Technicians,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,19.39,17,08/2026,4.8297,53.2859,https://www.onetonline.org/link/details/17-3026.00
+Occupations (%),Nanotechnology Engineering Technologists and Technicians,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,0.0,20,08/2025,,,https://www.onetonline.org/link/details/17-3026.01
+Occupations (%),Mechanical Engineering Technologists and Technicians,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,6.77,34,08/2022,1.7313,23.0162,https://www.onetonline.org/link/details/17-3027.00
+Occupations (%),Automotive Engineering Technicians,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,7.41,27,07/2016,,,https://www.onetonline.org/link/details/17-3027.01
+Occupations (%),Calibration Technologists and Technicians,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,9.91,15,08/2026,1.1322,51.3814,https://www.onetonline.org/link/details/17-3028.00
+Occupations (%),Non-Destructive Testing Specialists,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,0.0,21,08/2023,,,https://www.onetonline.org/link/details/17-3029.01
+Occupations (%),Photonics Technicians,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,0.0,22,08/2024,,,https://www.onetonline.org/link/details/17-3029.08
+Occupations (%),Surveying and Mapping Technicians,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,0.0,37,08/2026,,,https://www.onetonline.org/link/details/17-3031.00
+Occupations (%),Animal Scientists,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,0.0,23,08/2022,,,https://www.onetonline.org/link/details/19-1011.00
+Occupations (%),Food Scientists and Technologists,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,15.0,20,08/2025,,,https://www.onetonline.org/link/details/19-1012.00
+Occupations (%),Soil and Plant Scientists,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,0.0,20,08/2021,,,https://www.onetonline.org/link/details/19-1013.00
+Occupations (%),Biochemists and Biophysicists,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,0.0,19,08/2020,,,https://www.onetonline.org/link/details/19-1021.00
+Occupations (%),Microbiologists,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,0.0,22,08/2024,,,https://www.onetonline.org/link/details/19-1022.00
+Occupations (%),Zoologists and Wildlife Biologists,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,7.14,28,08/2026,,,https://www.onetonline.org/link/details/19-1023.00
+Occupations (%),Bioinformatics Scientists,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,5.82,14,08/2026,0.5348,41.5504,https://www.onetonline.org/link/details/19-1029.01
+Occupations (%),Molecular and Cellular Biologists,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,0.0,25,08/2021,,,https://www.onetonline.org/link/details/19-1029.02
+Occupations (%),Geneticists,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,0.0,25,08/2021,,,https://www.onetonline.org/link/details/19-1029.03
+Occupations (%),Biologists,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,1.9,16,08/2025,0.1869,16.6471,https://www.onetonline.org/link/details/19-1029.04
+Occupations (%),Conservation Scientists,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,0.0,23,08/2022,,,https://www.onetonline.org/link/details/19-1031.00
+Occupations (%),Range Managers,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,4.17,24,08/2026,,,https://www.onetonline.org/link/details/19-1031.02
+Occupations (%),Park Naturalists,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,0.0,27,08/2026,,,https://www.onetonline.org/link/details/19-1031.03
+Occupations (%),Foresters,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,0.0,49,08/2026,,,https://www.onetonline.org/link/details/19-1032.00
+Occupations (%),Epidemiologists,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,0.0,18,08/2023,,,https://www.onetonline.org/link/details/19-1041.00
+Occupations (%),"Medical Scientists, Except Epidemiologists","Dealing With Unpleasant, Angry, or Discourteous People",Every day,7.75,26,08/2021,1.7787,28.0574,https://www.onetonline.org/link/details/19-1042.00
+Occupations (%),Astronomers,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,0.0,23,08/2024,,,https://www.onetonline.org/link/details/19-2011.00
+Occupations (%),Physicists,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,0.0,30,08/2026,,,https://www.onetonline.org/link/details/19-2012.00
+Occupations (%),Atmospheric and Space Scientists,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,0.0,20,08/2024,,,https://www.onetonline.org/link/details/19-2021.00
+Occupations (%),Chemists,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,0.0,18,08/2023,,,https://www.onetonline.org/link/details/19-2031.00
+Occupations (%),Materials Scientists,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,0.0,21,08/2024,,,https://www.onetonline.org/link/details/19-2032.00
+Occupations (%),"Environmental Scientists and Specialists, Including Health","Dealing With Unpleasant, Angry, or Discourteous People",Every day,0.82,30,08/2023,0.1270,5.0893,https://www.onetonline.org/link/details/19-2041.00
+Occupations (%),Climate Change Policy Analysts,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,0.0,23,08/2021,,,https://www.onetonline.org/link/details/19-2041.01
+Occupations (%),Environmental Restoration Planners,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,0.0,22,08/2021,,,https://www.onetonline.org/link/details/19-2041.02
+Occupations (%),Industrial Ecologists,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,0.0,21,08/2021,,,https://www.onetonline.org/link/details/19-2041.03
+Occupations (%),"Geoscientists, Except Hydrologists and Geographers","Dealing With Unpleasant, Angry, or Discourteous People",Every day,0.0,27,08/2026,,,https://www.onetonline.org/link/details/19-2042.00
+Occupations (%),Hydrologists,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,0.0,21,08/2026,,,https://www.onetonline.org/link/details/19-2043.00
+Occupations (%),Remote Sensing Scientists and Technologists,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,0.0,24,08/2023,,,https://www.onetonline.org/link/details/19-2099.01
+Occupations (%),Economists,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,4.35,23,08/2024,,,https://www.onetonline.org/link/details/19-3011.00
+Occupations (%),Environmental Economists,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,0.0,27,08/2020,,,https://www.onetonline.org/link/details/19-3011.01
+Occupations (%),Survey Researchers,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,4.0,25,08/2025,,,https://www.onetonline.org/link/details/19-3022.00
+Occupations (%),Industrial-Organizational Psychologists,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,0.0,26,08/2023,,,https://www.onetonline.org/link/details/19-3032.00
+Occupations (%),Clinical and Counseling Psychologists,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,4.0,25,08/2024,,,https://www.onetonline.org/link/details/19-3033.00
+Occupations (%),School Psychologists,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,3.85,26,08/2026,,,https://www.onetonline.org/link/details/19-3034.00
+Occupations (%),Neuropsychologists,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,4.0,25,08/2024,,,https://www.onetonline.org/link/details/19-3039.02
+Occupations (%),Clinical Neuropsychologists,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,4.17,24,08/2024,,,https://www.onetonline.org/link/details/19-3039.03
+Occupations (%),Sociologists,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,5.26,19,08/2023,,,https://www.onetonline.org/link/details/19-3041.00
+Occupations (%),Urban and Regional Planners,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,0.0,23,08/2021,,,https://www.onetonline.org/link/details/19-3051.00
+Occupations (%),Anthropologists and Archeologists,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,0.0,19,08/2024,,,https://www.onetonline.org/link/details/19-3091.00
+Occupations (%),Geographers,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,0.0,20,08/2023,,,https://www.onetonline.org/link/details/19-3092.00
+Occupations (%),Historians,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,6.89,20,08/2025,0.8981,37.6992,https://www.onetonline.org/link/details/19-3093.00
+Occupations (%),Political Scientists,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,8.0,25,08/2022,,,https://www.onetonline.org/link/details/19-3094.00
+Occupations (%),Transportation Planners,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,0.0,19,08/2023,,,https://www.onetonline.org/link/details/19-3099.01
+Occupations (%),Agricultural Technicians,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,15.1,18,08/2024,4.7894,38.6150,https://www.onetonline.org/link/details/19-4012.00
+Occupations (%),Precision Agriculture Technicians,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,0.0,23,08/2023,,,https://www.onetonline.org/link/details/19-4012.01
+Occupations (%),Food Science Technicians,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,2.74,17,08/2023,0.2812,21.9403,https://www.onetonline.org/link/details/19-4013.00
+Occupations (%),Biological Technicians,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,1.99,16,08/2026,0.2029,16.8137,https://www.onetonline.org/link/details/19-4021.00
+Occupations (%),Chemical Technicians,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,30.34,17,08/2021,13.4220,55.0364,https://www.onetonline.org/link/details/19-4031.00
+Occupations (%),"Environmental Science and Protection Technicians, Including Health","Dealing With Unpleasant, Angry, or Discourteous People",Every day,0.0,22,08/2023,,,https://www.onetonline.org/link/details/19-4042.00
+Occupations (%),Nuclear Monitoring Technicians,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,3.88,37,07/2014,0.8417,16.0689,https://www.onetonline.org/link/details/19-4051.02
+Occupations (%),Social Science Research Assistants,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,0.0,28,08/2019,,,https://www.onetonline.org/link/details/19-4061.00
+Occupations (%),Forest and Conservation Technicians,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,9.7,31,08/2018,1.6953,40.0949,https://www.onetonline.org/link/details/19-4071.00
+Occupations (%),Forensic Science Technicians,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,15.36,28,08/2023,3.9615,44.3921,https://www.onetonline.org/link/details/19-4092.00
+Occupations (%),Quality Control Analysts,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,17.31,17,08/2020,5.1805,44.5052,https://www.onetonline.org/link/details/19-4099.01
+Occupations (%),Remote Sensing Technicians,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,4.25,19,07/2012,0.5381,26.6601,https://www.onetonline.org/link/details/19-4099.03
+Occupations (%),Occupational Health and Safety Specialists,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,0.0,23,08/2024,,,https://www.onetonline.org/link/details/19-5011.00
+Occupations (%),Occupational Health and Safety Technicians,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,5.0,20,08/2024,,,https://www.onetonline.org/link/details/19-5012.00
+Occupations (%),Substance Abuse and Behavioral Disorder Counselors,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,22.73,22,08/2026,,,https://www.onetonline.org/link/details/21-1011.00
+Occupations (%),"Educational, Guidance, and Career Counselors and Advisors","Dealing With Unpleasant, Angry, or Discourteous People",Every day,33.59,30,08/2024,8.8457,72.4918,https://www.onetonline.org/link/details/21-1012.00
+Occupations (%),Marriage and Family Therapists,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,20.69,29,08/2026,,,https://www.onetonline.org/link/details/21-1013.00
+Occupations (%),Mental Health Counselors,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,17.86,28,08/2025,,,https://www.onetonline.org/link/details/21-1014.00
+Occupations (%),Rehabilitation Counselors,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,6.06,33,08/2026,,,https://www.onetonline.org/link/details/21-1015.00
+Occupations (%),"Child, Family, and School Social Workers","Dealing With Unpleasant, Angry, or Discourteous People",Every day,57.93,21,08/2018,28.7404,82.4607,https://www.onetonline.org/link/details/21-1021.00
+Occupations (%),Healthcare Social Workers,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,22.22,27,08/2021,,,https://www.onetonline.org/link/details/21-1022.00
+Occupations (%),Mental Health and Substance Abuse Social Workers,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,34.01,23,08/2021,14.0804,61.8516,https://www.onetonline.org/link/details/21-1023.00
+Occupations (%),Health Education Specialists,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,11.13,19,08/2019,1.2150,56.0539,https://www.onetonline.org/link/details/21-1091.00
+Occupations (%),Probation Officers and Correctional Treatment Specialists,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,56.67,35,08/2020,34.8459,76.1850,https://www.onetonline.org/link/details/21-1092.00
+Occupations (%),Social and Human Service Assistants,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,20.88,27,08/2020,5.7501,53.3034,https://www.onetonline.org/link/details/21-1093.00
+Occupations (%),Community Health Workers,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,0.37,16,08/2026,0.0385,3.4020,https://www.onetonline.org/link/details/21-1094.00
+Occupations (%),Clergy,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,0.0,23,08/2023,,,https://www.onetonline.org/link/details/21-2011.00
+Occupations (%),"Directors, Religious Activities and Education","Dealing With Unpleasant, Angry, or Discourteous People",Every day,0.0,18,08/2023,,,https://www.onetonline.org/link/details/21-2021.00
+Occupations (%),Lawyers,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,6.8,24,08/2024,0.9115,36.6391,https://www.onetonline.org/link/details/23-1011.00
+Occupations (%),Judicial Law Clerks,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,7.08,16,08/2021,0.7993,41.8668,https://www.onetonline.org/link/details/23-1012.00
+Occupations (%),"Administrative Law Judges, Adjudicators, and Hearing Officers","Dealing With Unpleasant, Angry, or Discourteous People",Every day,8.57,35,08/2026,,,https://www.onetonline.org/link/details/23-1021.00
+Occupations (%),"Arbitrators, Mediators, and Conciliators","Dealing With Unpleasant, Angry, or Discourteous People",Every day,5.0,20,08/2024,,,https://www.onetonline.org/link/details/23-1022.00
+Occupations (%),"Judges, Magistrate Judges, and Magistrates","Dealing With Unpleasant, Angry, or Discourteous People",Every day,42.81,20,08/2020,18.8831,70.6533,https://www.onetonline.org/link/details/23-1023.00
+Occupations (%),Paralegals and Legal Assistants,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,2.71,18,08/2024,0.2755,21.9663,https://www.onetonline.org/link/details/23-2011.00
+Occupations (%),"Title Examiners, Abstractors, and Searchers","Dealing With Unpleasant, Angry, or Discourteous People",Every day,0.0,23,08/2026,,,https://www.onetonline.org/link/details/23-2093.00
+Occupations (%),"Business Teachers, Postsecondary","Dealing With Unpleasant, Angry, or Discourteous People",Every day,9.17,35,08/2019,1.4242,41.3846,https://www.onetonline.org/link/details/25-1011.00
+Occupations (%),"Computer Science Teachers, Postsecondary","Dealing With Unpleasant, Angry, or Discourteous People",Every day,0.0,32,08/2019,,,https://www.onetonline.org/link/details/25-1021.00
+Occupations (%),"Mathematical Science Teachers, Postsecondary","Dealing With Unpleasant, Angry, or Discourteous People",Every day,0.37,40,08/2019,0.0471,2.8712,https://www.onetonline.org/link/details/25-1022.00
+Occupations (%),"Architecture Teachers, Postsecondary","Dealing With Unpleasant, Angry, or Discourteous People",Every day,0.0,26,08/2019,,,https://www.onetonline.org/link/details/25-1031.00
+Occupations (%),"Engineering Teachers, Postsecondary","Dealing With Unpleasant, Angry, or Discourteous People",Every day,0.0,21,08/2019,,,https://www.onetonline.org/link/details/25-1032.00
+Occupations (%),"Agricultural Sciences Teachers, Postsecondary","Dealing With Unpleasant, Angry, or Discourteous People",Every day,1.35,24,08/2019,0.1480,11.2532,https://www.onetonline.org/link/details/25-1041.00
+Occupations (%),"Biological Science Teachers, Postsecondary","Dealing With Unpleasant, Angry, or Discourteous People",Every day,0.18,41,08/2019,0.0222,1.3978,https://www.onetonline.org/link/details/25-1042.00
+Occupations (%),"Forestry and Conservation Science Teachers, Postsecondary","Dealing With Unpleasant, Angry, or Discourteous People",Every day,0.0,19,08/2020,,,https://www.onetonline.org/link/details/25-1043.00
+Occupations (%),"Atmospheric, Earth, Marine, and Space Sciences Teachers, Postsecondary","Dealing With Unpleasant, Angry, or Discourteous People",Every day,6.43,35,08/2019,0.9664,32.6199,https://www.onetonline.org/link/details/25-1051.00
+Occupations (%),"Chemistry Teachers, Postsecondary","Dealing With Unpleasant, Angry, or Discourteous People",Every day,2.69,33,08/2019,0.3350,18.5497,https://www.onetonline.org/link/details/25-1052.00
+Occupations (%),"Environmental Science Teachers, Postsecondary","Dealing With Unpleasant, Angry, or Discourteous People",Every day,0.0,51,08/2019,,,https://www.onetonline.org/link/details/25-1053.00
+Occupations (%),"Physics Teachers, Postsecondary","Dealing With Unpleasant, Angry, or Discourteous People",Every day,1.56,41,08/2019,0.1992,11.1976,https://www.onetonline.org/link/details/25-1054.00
+Occupations (%),"Anthropology and Archeology Teachers, Postsecondary","Dealing With Unpleasant, Angry, or Discourteous People",Every day,4.76,21,08/2025,,,https://www.onetonline.org/link/details/25-1061.00
+Occupations (%),"Area, Ethnic, and Cultural Studies Teachers, Postsecondary","Dealing With Unpleasant, Angry, or Discourteous People",Every day,3.13,41,08/2019,0.4447,18.9010,https://www.onetonline.org/link/details/25-1062.00
+Occupations (%),"Economics Teachers, Postsecondary","Dealing With Unpleasant, Angry, or Discourteous People",Every day,0.0,25,08/2019,,,https://www.onetonline.org/link/details/25-1063.00
+Occupations (%),"Geography Teachers, Postsecondary","Dealing With Unpleasant, Angry, or Discourteous People",Every day,5.3,38,08/2019,0.7821,28.3990,https://www.onetonline.org/link/details/25-1064.00
+Occupations (%),"Political Science Teachers, Postsecondary","Dealing With Unpleasant, Angry, or Discourteous People",Every day,10.68,37,08/2019,2.9151,32.2405,https://www.onetonline.org/link/details/25-1065.00
+Occupations (%),"Psychology Teachers, Postsecondary","Dealing With Unpleasant, Angry, or Discourteous People",Every day,0.24,30,08/2019,0.0287,2.0303,https://www.onetonline.org/link/details/25-1066.00
+Occupations (%),"Sociology Teachers, Postsecondary","Dealing With Unpleasant, Angry, or Discourteous People",Every day,0.0,34,08/2019,,,https://www.onetonline.org/link/details/25-1067.00
+Occupations (%),"Health Specialties Teachers, Postsecondary","Dealing With Unpleasant, Angry, or Discourteous People",Every day,15.87,19,08/2019,2.0159,63.3704,https://www.onetonline.org/link/details/25-1071.00
+Occupations (%),"Nursing Instructors and Teachers, Postsecondary","Dealing With Unpleasant, Angry, or Discourteous People",Every day,0.69,35,08/2019,0.0840,5.4630,https://www.onetonline.org/link/details/25-1072.00
+Occupations (%),"Education Teachers, Postsecondary","Dealing With Unpleasant, Angry, or Discourteous People",Every day,7.41,19,08/2019,0.8081,44.0086,https://www.onetonline.org/link/details/25-1081.00
+Occupations (%),"Library Science Teachers, Postsecondary","Dealing With Unpleasant, Angry, or Discourteous People",Every day,0.0,19,08/2019,,,https://www.onetonline.org/link/details/25-1082.00
+Occupations (%),"Criminal Justice and Law Enforcement Teachers, Postsecondary","Dealing With Unpleasant, Angry, or Discourteous People",Every day,9.45,22,08/2019,2.8279,27.2427,https://www.onetonline.org/link/details/25-1111.00
+Occupations (%),"Law Teachers, Postsecondary","Dealing With Unpleasant, Angry, or Discourteous People",Every day,0.0,24,08/2026,,,https://www.onetonline.org/link/details/25-1112.00
+Occupations (%),"Social Work Teachers, Postsecondary","Dealing With Unpleasant, Angry, or Discourteous People",Every day,1.22,17,08/2021,0.1239,10.9730,https://www.onetonline.org/link/details/25-1113.00
+Occupations (%),"Art, Drama, and Music Teachers, Postsecondary","Dealing With Unpleasant, Angry, or Discourteous People",Every day,0.68,56,08/2019,0.1583,2.8329,https://www.onetonline.org/link/details/25-1121.00
+Occupations (%),"Communications Teachers, Postsecondary","Dealing With Unpleasant, Angry, or Discourteous People",Every day,12.5,24,08/2026,,,https://www.onetonline.org/link/details/25-1122.00
+Occupations (%),"English Language and Literature Teachers, Postsecondary","Dealing With Unpleasant, Angry, or Discourteous People",Every day,0.0,34,08/2019,,,https://www.onetonline.org/link/details/25-1123.00
+Occupations (%),"Foreign Language and Literature Teachers, Postsecondary","Dealing With Unpleasant, Angry, or Discourteous People",Every day,1.4,23,08/2019,0.1586,11.2069,https://www.onetonline.org/link/details/25-1124.00
+Occupations (%),"History Teachers, Postsecondary","Dealing With Unpleasant, Angry, or Discourteous People",Every day,0.0,22,08/2019,,,https://www.onetonline.org/link/details/25-1125.00
+Occupations (%),"Philosophy and Religion Teachers, Postsecondary","Dealing With Unpleasant, Angry, or Discourteous People",Every day,0.0,32,08/2019,,,https://www.onetonline.org/link/details/25-1126.00
+Occupations (%),"Family and Consumer Sciences Teachers, Postsecondary","Dealing With Unpleasant, Angry, or Discourteous People",Every day,0.0,29,08/2019,,,https://www.onetonline.org/link/details/25-1192.00
+Occupations (%),"Recreation and Fitness Studies Teachers, Postsecondary","Dealing With Unpleasant, Angry, or Discourteous People",Every day,3.24,35,08/2019,0.3941,22.1098,https://www.onetonline.org/link/details/25-1193.00
+Occupations (%),"Career/Technical Education Teachers, Postsecondary","Dealing With Unpleasant, Angry, or Discourteous People",Every day,5.74,43,08/2019,1.3480,21.3473,https://www.onetonline.org/link/details/25-1194.00
+Occupations (%),"Preschool Teachers, Except Special Education","Dealing With Unpleasant, Angry, or Discourteous People",Every day,29.52,31,08/2019,10.7030,59.4067,https://www.onetonline.org/link/details/25-2011.00
+Occupations (%),"Kindergarten Teachers, Except Special Education","Dealing With Unpleasant, Angry, or Discourteous People",Every day,8.74,38,08/2018,2.7854,24.2373,https://www.onetonline.org/link/details/25-2012.00
+Occupations (%),"Elementary School Teachers, Except Special Education","Dealing With Unpleasant, Angry, or Discourteous People",Every day,42.06,20,08/2024,24.3411,62.0855,https://www.onetonline.org/link/details/25-2021.00
+Occupations (%),"Middle School Teachers, Except Special and Career/Technical Education","Dealing With Unpleasant, Angry, or Discourteous People",Every day,26.44,21,08/2024,9.2995,55.7530,https://www.onetonline.org/link/details/25-2022.00
+Occupations (%),"Career/Technical Education Teachers, Middle School","Dealing With Unpleasant, Angry, or Discourteous People",Every day,47.36,26,08/2026,22.6764,73.4122,https://www.onetonline.org/link/details/25-2023.00
+Occupations (%),"Secondary School Teachers, Except Special and Career/Technical Education","Dealing With Unpleasant, Angry, or Discourteous People",Every day,25.06,34,08/2025,11.5355,46.1606,https://www.onetonline.org/link/details/25-2031.00
+Occupations (%),"Career/Technical Education Teachers, Secondary School","Dealing With Unpleasant, Angry, or Discourteous People",Every day,22.77,37,08/2025,10.8041,41.7826,https://www.onetonline.org/link/details/25-2032.00
+Occupations (%),"Special Education Teachers, Preschool","Dealing With Unpleasant, Angry, or Discourteous People",Every day,11.99,24,08/2026,3.2200,35.8035,https://www.onetonline.org/link/details/25-2051.00
+Occupations (%),"Special Education Teachers, Kindergarten","Dealing With Unpleasant, Angry, or Discourteous People",Every day,18.27,26,08/2026,4.1316,53.7057,https://www.onetonline.org/link/details/25-2055.00
+Occupations (%),"Special Education Teachers, Elementary School","Dealing With Unpleasant, Angry, or Discourteous People",Every day,12.62,26,08/2025,2.1719,48.4205,https://www.onetonline.org/link/details/25-2056.00
+Occupations (%),"Special Education Teachers, Middle School","Dealing With Unpleasant, Angry, or Discourteous People",Every day,45.25,28,08/2026,22.4472,70.2313,https://www.onetonline.org/link/details/25-2057.00
+Occupations (%),"Special Education Teachers, Secondary School","Dealing With Unpleasant, Angry, or Discourteous People",Every day,25.73,33,08/2025,10.0041,51.9112,https://www.onetonline.org/link/details/25-2058.00
+Occupations (%),Adapted Physical Education Specialists,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,19.05,21,08/2026,,,https://www.onetonline.org/link/details/25-2059.01
+Occupations (%),"Adult Basic Education, Adult Secondary Education, and English as a Second Language Instructors","Dealing With Unpleasant, Angry, or Discourteous People",Every day,11.65,21,08/2018,2.0430,45.4562,https://www.onetonline.org/link/details/25-3011.00
+Occupations (%),Self-Enrichment Teachers,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,0.48,32,08/2019,0.0549,4.0498,https://www.onetonline.org/link/details/25-3021.00
+Occupations (%),"Substitute Teachers, Short-Term","Dealing With Unpleasant, Angry, or Discourteous People",Every day,20.85,33,08/2025,3.5863,65.1057,https://www.onetonline.org/link/details/25-3031.00
+Occupations (%),Tutors,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,0.0,21,08/2022,,,https://www.onetonline.org/link/details/25-3041.00
+Occupations (%),Archivists,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,0.0,28,08/2024,,,https://www.onetonline.org/link/details/25-4011.00
+Occupations (%),Curators,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,3.93,34,08/2018,0.8523,16.3293,https://www.onetonline.org/link/details/25-4012.00
+Occupations (%),Museum Technicians and Conservators,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,0.0,26,08/2026,,,https://www.onetonline.org/link/details/25-4013.00
+Occupations (%),Librarians and Media Collections Specialists,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,3.7,27,08/2026,,,https://www.onetonline.org/link/details/25-4022.00
+Occupations (%),Library Technicians,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,4.87,36,07/2017,1.2801,16.8318,https://www.onetonline.org/link/details/25-4031.00
+Occupations (%),Farm and Home Management Educators,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,0.0,27,08/2022,,,https://www.onetonline.org/link/details/25-9021.00
+Occupations (%),Instructional Coordinators,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,0.47,23,08/2018,0.0950,2.3215,https://www.onetonline.org/link/details/25-9031.00
+Occupations (%),"Teaching Assistants, Preschool, Elementary, Middle, and Secondary School, Except Special Education","Dealing With Unpleasant, Angry, or Discourteous People",Every day,25.45,21,08/2024,5.2888,67.5975,https://www.onetonline.org/link/details/25-9042.00
+Occupations (%),"Teaching Assistants, Special Education","Dealing With Unpleasant, Angry, or Discourteous People",Every day,26.99,29,08/2025,8.0589,60.9146,https://www.onetonline.org/link/details/25-9043.00
+Occupations (%),"Teaching Assistants, Postsecondary","Dealing With Unpleasant, Angry, or Discourteous People",Every day,0.0,32,07/2016,,,https://www.onetonline.org/link/details/25-9044.00
+Occupations (%),Art Directors,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,1.79,16,08/2023,0.2022,14.0944,https://www.onetonline.org/link/details/27-1011.00
+Occupations (%),Craft Artists,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,0.0,23,08/2025,,,https://www.onetonline.org/link/details/27-1012.00
+Occupations (%),"Fine Artists, Including Painters, Sculptors, and Illustrators","Dealing With Unpleasant, Angry, or Discourteous People",Every day,0.0,16,07/2017,,,https://www.onetonline.org/link/details/27-1013.00
+Occupations (%),Special Effects Artists and Animators,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,1.78,21,08/2019,0.2061,13.6544,https://www.onetonline.org/link/details/27-1014.00
+Occupations (%),Commercial and Industrial Designers,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,0.0,18,08/2019,,,https://www.onetonline.org/link/details/27-1021.00
+Occupations (%),Fashion Designers,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,13.61,21,08/2024,3.6884,39.3177,https://www.onetonline.org/link/details/27-1022.00
+Occupations (%),Floral Designers,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,0.0,22,08/2026,,,https://www.onetonline.org/link/details/27-1023.00
+Occupations (%),Graphic Designers,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,0.0,19,08/2023,,,https://www.onetonline.org/link/details/27-1024.00
+Occupations (%),Interior Designers,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,4.17,24,08/2024,,,https://www.onetonline.org/link/details/27-1025.00
+Occupations (%),Merchandise Displayers and Window Trimmers,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,21.96,21,07/2015,7.3685,49.8811,https://www.onetonline.org/link/details/27-1026.00
+Occupations (%),Set and Exhibit Designers,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,0.0,21,08/2021,,,https://www.onetonline.org/link/details/27-1027.00
+Occupations (%),Actors,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,0.0,34,08/2026,,,https://www.onetonline.org/link/details/27-2011.00
+Occupations (%),Producers and Directors,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,25.0,37,08/2022,10.0957,49.7222,https://www.onetonline.org/link/details/27-2012.00
+Occupations (%),Media Programming Directors,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,8.69,19,08/2023,0.9339,49.0013,https://www.onetonline.org/link/details/27-2012.03
+Occupations (%),Talent Directors,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,0.58,20,08/2019,0.0663,4.8917,https://www.onetonline.org/link/details/27-2012.04
+Occupations (%),Media Technical Directors/Managers,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,0.0,17,08/2019,,,https://www.onetonline.org/link/details/27-2012.05
+Occupations (%),Athletes and Sports Competitors,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,0.78,24,07/2016,0.0912,6.3831,https://www.onetonline.org/link/details/27-2021.00
+Occupations (%),Coaches and Scouts,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,9.58,39,08/2019,2.1334,34.0142,https://www.onetonline.org/link/details/27-2022.00
+Occupations (%),"Umpires, Referees, and Other Sports Officials","Dealing With Unpleasant, Angry, or Discourteous People",Every day,4.76,21,08/2021,,,https://www.onetonline.org/link/details/27-2023.00
+Occupations (%),Dancers,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,22.52,18,08/2019,6.0692,56.6565,https://www.onetonline.org/link/details/27-2031.00
+Occupations (%),Choreographers,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,0.0,21,08/2024,,,https://www.onetonline.org/link/details/27-2032.00
+Occupations (%),Music Directors and Composers,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,0.79,43,08/2022,0.0994,5.9286,https://www.onetonline.org/link/details/27-2041.00
+Occupations (%),Musicians and Singers,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,4.65,47,08/2022,0.9786,19.3765,https://www.onetonline.org/link/details/27-2042.00
+Occupations (%),"Disc Jockeys, Except Radio","Dealing With Unpleasant, Angry, or Discourteous People",Every day,0.0,24,08/2026,,,https://www.onetonline.org/link/details/27-2091.00
+Occupations (%),Broadcast Announcers and Radio Disc Jockeys,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,10.28,17,08/2025,1.6547,43.8323,https://www.onetonline.org/link/details/27-3011.00
+Occupations (%),"News Analysts, Reporters, and Journalists","Dealing With Unpleasant, Angry, or Discourteous People",Every day,0.0,20,08/2026,,,https://www.onetonline.org/link/details/27-3023.00
+Occupations (%),Public Relations Specialists,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,13.64,22,08/2022,,,https://www.onetonline.org/link/details/27-3031.00
+Occupations (%),Editors,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,5.66,19,08/2026,0.6531,35.4110,https://www.onetonline.org/link/details/27-3041.00
+Occupations (%),Technical Writers,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,1.3,27,07/2012,0.1520,10.2387,https://www.onetonline.org/link/details/27-3042.00
+Occupations (%),Writers and Authors,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,0.0,19,08/2026,,,https://www.onetonline.org/link/details/27-3043.00
+Occupations (%),"Poets, Lyricists and Creative Writers","Dealing With Unpleasant, Angry, or Discourteous People",Every day,0.0,21,08/2024,,,https://www.onetonline.org/link/details/27-3043.05
+Occupations (%),Interpreters and Translators,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,29.46,20,08/2021,7.9191,66.9768,https://www.onetonline.org/link/details/27-3091.00
+Occupations (%),Court Reporters and Simultaneous Captioners,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,5.0,20,08/2026,,,https://www.onetonline.org/link/details/27-3092.00
+Occupations (%),Audio and Video Technicians,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,0.0,22,08/2018,,,https://www.onetonline.org/link/details/27-4011.00
+Occupations (%),Sound Engineering Technicians,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,17.39,23,08/2025,,,https://www.onetonline.org/link/details/27-4014.00
+Occupations (%),Photographers,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,0.0,22,08/2021,,,https://www.onetonline.org/link/details/27-4021.00
+Occupations (%),"Camera Operators, Television, Video, and Film","Dealing With Unpleasant, Angry, or Discourteous People",Every day,0.73,19,08/2019,0.1401,3.7143,https://www.onetonline.org/link/details/27-4031.00
+Occupations (%),Film and Video Editors,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,2.85,20,08/2020,0.3519,19.6244,https://www.onetonline.org/link/details/27-4032.00
+Occupations (%),Chiropractors,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,0.0,18,08/2026,,,https://www.onetonline.org/link/details/29-1011.00
+Occupations (%),"Dentists, General","Dealing With Unpleasant, Angry, or Discourteous People",Every day,19.41,20,08/2026,4.8687,53.1163,https://www.onetonline.org/link/details/29-1021.00
+Occupations (%),Oral and Maxillofacial Surgeons,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,22.22,27,08/2026,,,https://www.onetonline.org/link/details/29-1022.00
+Occupations (%),Orthodontists,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,6.96,21,08/2023,0.8247,40.2504,https://www.onetonline.org/link/details/29-1023.00
+Occupations (%),Prosthodontists,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,17.43,15,08/2024,4.1996,50.4053,https://www.onetonline.org/link/details/29-1024.00
+Occupations (%),Dietitians and Nutritionists,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,6.67,30,08/2021,,,https://www.onetonline.org/link/details/29-1031.00
+Occupations (%),Optometrists,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,5.0,20,08/2021,,,https://www.onetonline.org/link/details/29-1041.00
+Occupations (%),Pharmacists,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,42.86,28,08/2026,,,https://www.onetonline.org/link/details/29-1051.00
+Occupations (%),Physician Assistants,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,27.78,36,08/2021,,,https://www.onetonline.org/link/details/29-1071.00
+Occupations (%),Anesthesiologist Assistants,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,11.11,27,08/2026,,,https://www.onetonline.org/link/details/29-1071.01
+Occupations (%),Podiatrists,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,23.29,28,08/2022,7.7259,52.4159,https://www.onetonline.org/link/details/29-1081.00
+Occupations (%),Occupational Therapists,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,0.0,22,08/2021,,,https://www.onetonline.org/link/details/29-1122.00
+Occupations (%),"Low Vision Therapists, Orientation and Mobility Specialists, and Vision Rehabilitation Therapists","Dealing With Unpleasant, Angry, or Discourteous People",Every day,0.0,22,08/2021,,,https://www.onetonline.org/link/details/29-1122.01
+Occupations (%),Physical Therapists,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,32.26,25,08/2020,15.8353,54.6613,https://www.onetonline.org/link/details/29-1123.00
+Occupations (%),Radiation Therapists,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,28.74,35,07/2013,9.8794,59.7444,https://www.onetonline.org/link/details/29-1124.00
+Occupations (%),Recreational Therapists,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,16.22,37,08/2022,,,https://www.onetonline.org/link/details/29-1125.00
+Occupations (%),Respiratory Therapists,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,9.51,15,08/2026,0.9824,52.6822,https://www.onetonline.org/link/details/29-1126.00
+Occupations (%),Speech-Language Pathologists,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,0.0,21,08/2022,,,https://www.onetonline.org/link/details/29-1127.00
+Occupations (%),Exercise Physiologists,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,8.0,25,08/2026,,,https://www.onetonline.org/link/details/29-1128.00
+Occupations (%),Art Therapists,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,22.86,35,08/2026,,,https://www.onetonline.org/link/details/29-1129.01
+Occupations (%),Music Therapists,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,12.0,25,08/2021,,,https://www.onetonline.org/link/details/29-1129.02
+Occupations (%),Veterinarians,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,14.55,24,08/2020,4.5540,37.8075,https://www.onetonline.org/link/details/29-1131.00
+Occupations (%),Registered Nurses,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,42.49,33,08/2021,19.9922,68.5933,https://www.onetonline.org/link/details/29-1141.00
+Occupations (%),Acute Care Nurses,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,60.0,20,08/2025,,,https://www.onetonline.org/link/details/29-1141.01
+Occupations (%),Advanced Practice Psychiatric Nurses,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,30.43,23,08/2023,,,https://www.onetonline.org/link/details/29-1141.02
+Occupations (%),Critical Care Nurses,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,46.43,28,08/2021,,,https://www.onetonline.org/link/details/29-1141.03
+Occupations (%),Clinical Nurse Specialists,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,0.0,21,08/2025,,,https://www.onetonline.org/link/details/29-1141.04
+Occupations (%),Nurse Anesthetists,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,23.08,26,08/2021,,,https://www.onetonline.org/link/details/29-1151.00
+Occupations (%),Nurse Midwives,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,9.38,32,08/2021,,,https://www.onetonline.org/link/details/29-1161.00
+Occupations (%),Nurse Practitioners,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,13.04,23,08/2021,,,https://www.onetonline.org/link/details/29-1171.00
+Occupations (%),Audiologists,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,5.0,20,08/2021,,,https://www.onetonline.org/link/details/29-1181.00
+Occupations (%),Anesthesiologists,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,5.91,20,08/2026,1.3572,22.2729,https://www.onetonline.org/link/details/29-1211.00
+Occupations (%),Dermatologists,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,12.38,26,08/2021,2.5458,43.3332,https://www.onetonline.org/link/details/29-1213.00
+Occupations (%),Emergency Medicine Physicians,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,80.0,30,08/2025,,,https://www.onetonline.org/link/details/29-1214.00
+Occupations (%),Family Medicine Physicians,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,7.85,20,08/2020,1.8157,28.1922,https://www.onetonline.org/link/details/29-1215.00
+Occupations (%),General Internal Medicine Physicians,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,8.79,21,08/2021,1.6929,35.0601,https://www.onetonline.org/link/details/29-1216.00
+Occupations (%),Neurologists,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,15.08,20,07/2012,4.5293,39.9260,https://www.onetonline.org/link/details/29-1217.00
+Occupations (%),Obstetricians and Gynecologists,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,12.09,17,08/2023,2.0817,47.0668,https://www.onetonline.org/link/details/29-1218.00
+Occupations (%),"Pediatricians, General","Dealing With Unpleasant, Angry, or Discourteous People",Every day,16.45,21,08/2020,4.0855,47.6397,https://www.onetonline.org/link/details/29-1221.00
+Occupations (%),"Physicians, Pathologists","Dealing With Unpleasant, Angry, or Discourteous People",Every day,0.0,23,08/2020,,,https://www.onetonline.org/link/details/29-1222.00
+Occupations (%),Radiologists,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,17.24,22,08/2023,5.4376,43.0218,https://www.onetonline.org/link/details/29-1224.00
+Occupations (%),Allergists and Immunologists,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,14.7,27,08/2022,3.9507,41.9310,https://www.onetonline.org/link/details/29-1229.01
+Occupations (%),Hospitalists,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,40.0,25,08/2021,,,https://www.onetonline.org/link/details/29-1229.02
+Occupations (%),Physical Medicine and Rehabilitation Physicians,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,0.0,25,08/2026,,,https://www.onetonline.org/link/details/29-1229.04
+Occupations (%),Preventive Medicine Physicians,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,5.56,18,08/2023,,,https://www.onetonline.org/link/details/29-1229.05
+Occupations (%),Sports Medicine Physicians,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,9.38,32,08/2026,,,https://www.onetonline.org/link/details/29-1229.06
+Occupations (%),Acupuncturists,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,0.0,28,08/2025,,,https://www.onetonline.org/link/details/29-1291.00
+Occupations (%),Dental Hygienists,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,7.63,17,08/2021,1.3372,33.5087,https://www.onetonline.org/link/details/29-1292.00
+Occupations (%),Naturopathic Physicians,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,4.0,25,08/2021,,,https://www.onetonline.org/link/details/29-1299.01
+Occupations (%),Orthoptists,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,18.75,32,08/2026,,,https://www.onetonline.org/link/details/29-1299.02
+Occupations (%),Medical and Clinical Laboratory Technologists,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,0.6,32,08/2025,0.0668,5.1999,https://www.onetonline.org/link/details/29-2011.00
+Occupations (%),Cytogenetic Technologists,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,0.0,20,08/2026,,,https://www.onetonline.org/link/details/29-2011.01
+Occupations (%),Cytotechnologists,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,0.0,22,08/2021,,,https://www.onetonline.org/link/details/29-2011.02
+Occupations (%),Histotechnologists,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,4.76,21,08/2024,,,https://www.onetonline.org/link/details/29-2011.04
+Occupations (%),Medical and Clinical Laboratory Technicians,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,15.52,21,08/2026,6.2891,33.4474,https://www.onetonline.org/link/details/29-2012.00
+Occupations (%),Histology Technicians,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,4.0,25,08/2025,,,https://www.onetonline.org/link/details/29-2012.01
+Occupations (%),Cardiovascular Technologists and Technicians,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,18.33,35,07/2014,8.7254,34.5247,https://www.onetonline.org/link/details/29-2031.00
+Occupations (%),Diagnostic Medical Sonographers,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,30.22,23,08/2026,11.5996,58.8340,https://www.onetonline.org/link/details/29-2032.00
+Occupations (%),Nuclear Medicine Technologists,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,19.78,40,07/2013,8.6726,39.0361,https://www.onetonline.org/link/details/29-2033.00
+Occupations (%),Radiologic Technologists and Technicians,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,35.71,28,08/2026,,,https://www.onetonline.org/link/details/29-2034.00
+Occupations (%),Magnetic Resonance Imaging Technologists,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,30.43,23,08/2023,,,https://www.onetonline.org/link/details/29-2035.00
+Occupations (%),Medical Dosimetrists,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,0.0,20,08/2024,,,https://www.onetonline.org/link/details/29-2036.00
+Occupations (%),Paramedics,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,16.67,30,08/2026,,,https://www.onetonline.org/link/details/29-2043.00
+Occupations (%),Dietetic Technicians,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,23.94,16,08/2021,7.8357,53.8194,https://www.onetonline.org/link/details/29-2051.00
+Occupations (%),Pharmacy Technicians,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,50.65,27,08/2021,25.2545,75.7143,https://www.onetonline.org/link/details/29-2052.00
+Occupations (%),Surgical Technologists,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,11.31,20,08/2026,2.3108,40.7567,https://www.onetonline.org/link/details/29-2055.00
+Occupations (%),Veterinary Technologists and Technicians,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,22.06,33,08/2020,11.0095,39.3100,https://www.onetonline.org/link/details/29-2056.00
+Occupations (%),Ophthalmic Medical Technicians,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,13.64,22,08/2020,,,https://www.onetonline.org/link/details/29-2057.00
+Occupations (%),Licensed Practical and Licensed Vocational Nurses,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,31.97,36,08/2021,15.2316,55.1426,https://www.onetonline.org/link/details/29-2061.00
+Occupations (%),Medical Records Specialists,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,5.01,27,08/2026,0.6287,30.5183,https://www.onetonline.org/link/details/29-2072.00
+Occupations (%),"Opticians, Dispensing","Dealing With Unpleasant, Angry, or Discourteous People",Every day,12.5,24,08/2022,,,https://www.onetonline.org/link/details/29-2081.00
+Occupations (%),Orthotists and Prosthetists,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,9.52,21,08/2024,,,https://www.onetonline.org/link/details/29-2091.00
+Occupations (%),Hearing Aid Specialists,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,9.35,17,08/2020,0.9520,52.5213,https://www.onetonline.org/link/details/29-2092.00
+Occupations (%),Neurodiagnostic Technologists,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,12.9,31,08/2022,,,https://www.onetonline.org/link/details/29-2099.01
+Occupations (%),Ophthalmic Medical Technologists,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,20.0,20,08/2020,,,https://www.onetonline.org/link/details/29-2099.05
+Occupations (%),Patient Representatives,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,20.0,25,08/2026,,,https://www.onetonline.org/link/details/29-2099.08
+Occupations (%),Athletic Trainers,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,25.72,19,08/2021,9.3477,53.7646,https://www.onetonline.org/link/details/29-9091.00
+Occupations (%),Genetic Counselors,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,9.52,21,08/2026,,,https://www.onetonline.org/link/details/29-9092.00
+Occupations (%),Surgical Assistants,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,22.99,13,08/2026,6.1304,57.7104,https://www.onetonline.org/link/details/29-9093.00
+Occupations (%),Midwives,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,0.0,22,08/2021,,,https://www.onetonline.org/link/details/29-9099.01
+Occupations (%),Home Health Aides,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,45.95,15,08/2026,17.9089,76.8160,https://www.onetonline.org/link/details/31-1121.00
+Occupations (%),Personal Care Aides,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,13.61,24,08/2023,3.0278,44.2981,https://www.onetonline.org/link/details/31-1122.00
+Occupations (%),Nursing Assistants,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,37.21,28,08/2020,16.6490,63.7518,https://www.onetonline.org/link/details/31-1131.00
+Occupations (%),Orderlies,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,34.47,31,07/2016,15.8894,59.4175,https://www.onetonline.org/link/details/31-1132.00
+Occupations (%),Occupational Therapy Aides,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,33.42,18,08/2020,8.4106,73.2924,https://www.onetonline.org/link/details/31-2012.00
+Occupations (%),Physical Therapist Assistants,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,18.71,20,08/2020,3.7627,57.5513,https://www.onetonline.org/link/details/31-2021.00
+Occupations (%),Physical Therapist Aides,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,18.3,21,08/2023,6.5569,41.6981,https://www.onetonline.org/link/details/31-2022.00
+Occupations (%),Massage Therapists,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,0.0,28,08/2026,,,https://www.onetonline.org/link/details/31-9011.00
+Occupations (%),Dental Assistants,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,30.91,19,08/2021,9.7845,64.8530,https://www.onetonline.org/link/details/31-9091.00
+Occupations (%),Medical Assistants,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,35.3,20,08/2021,9.4297,74.0874,https://www.onetonline.org/link/details/31-9092.00
+Occupations (%),Medical Equipment Preparers,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,6.1,16,08/2026,1.1727,26.2020,https://www.onetonline.org/link/details/31-9093.00
+Occupations (%),Medical Transcriptionists,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,0.0,15,08/2021,,,https://www.onetonline.org/link/details/31-9094.00
+Occupations (%),Veterinary Assistants and Laboratory Animal Caretakers,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,20.63,24,08/2020,3.3373,66.1910,https://www.onetonline.org/link/details/31-9096.00
+Occupations (%),Phlebotomists,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,44.0,25,08/2026,,,https://www.onetonline.org/link/details/31-9097.00
+Occupations (%),Speech-Language Pathology Assistants,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,0.0,17,08/2022,,,https://www.onetonline.org/link/details/31-9099.01
+Occupations (%),Endoscopy Technicians,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,4.0,25,08/2023,,,https://www.onetonline.org/link/details/31-9099.02
+Occupations (%),First-Line Supervisors of Correctional Officers,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,69.76,28,08/2020,48.3748,85.0282,https://www.onetonline.org/link/details/33-1011.00
+Occupations (%),First-Line Supervisors of Police and Detectives,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,46.88,30,08/2024,23.3236,71.9064,https://www.onetonline.org/link/details/33-1012.00
+Occupations (%),First-Line Supervisors of Firefighting and Prevention Workers,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,21.16,17,08/2026,3.6574,65.4784,https://www.onetonline.org/link/details/33-1021.00
+Occupations (%),First-Line Supervisors of Security Workers,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,15.63,20,08/2025,3.3760,49.5657,https://www.onetonline.org/link/details/33-1091.00
+Occupations (%),Firefighters,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,9.65,28,08/2026,1.0923,50.8136,https://www.onetonline.org/link/details/33-2011.00
+Occupations (%),Fire Inspectors and Investigators,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,14.58,45,08/2022,4.8807,36.2035,https://www.onetonline.org/link/details/33-2021.00
+Occupations (%),Forest Fire Inspectors and Prevention Specialists,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,23.5,18,08/2019,5.7189,60.8632,https://www.onetonline.org/link/details/33-2022.00
+Occupations (%),Bailiffs,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,37.48,17,08/2020,12.4166,71.7166,https://www.onetonline.org/link/details/33-3011.00
+Occupations (%),Correctional Officers and Jailers,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,84.31,28,08/2023,61.5979,94.7368,https://www.onetonline.org/link/details/33-3012.00
+Occupations (%),Detectives and Criminal Investigators,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,60.32,21,08/2026,31.8030,83.2050,https://www.onetonline.org/link/details/33-3021.00
+Occupations (%),Police Identification and Records Officers,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,9.12,19,08/2025,2.0130,32.8912,https://www.onetonline.org/link/details/33-3021.02
+Occupations (%),Intelligence Analysts,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,0.0,22,08/2024,,,https://www.onetonline.org/link/details/33-3021.06
+Occupations (%),Parking Enforcement Workers,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,36.48,12,08/2026,12.1530,70.4496,https://www.onetonline.org/link/details/33-3041.00
+Occupations (%),Police and Sheriff's Patrol Officers,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,52.95,40,08/2026,25.0521,79.1181,https://www.onetonline.org/link/details/33-3051.00
+Occupations (%),Customs and Border Protection Officers,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,59.39,27,07/2012,38.8012,77.1348,https://www.onetonline.org/link/details/33-3051.04
+Occupations (%),Animal Control Workers,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,68.0,25,08/2025,,,https://www.onetonline.org/link/details/33-9011.00
+Occupations (%),Private Detectives and Investigators,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,5.41,34,07/2015,0.7146,31.2796,https://www.onetonline.org/link/details/33-9021.00
+Occupations (%),Gambling Surveillance Officers and Gambling Investigators,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,35.74,31,08/2019,19.0005,56.8806,https://www.onetonline.org/link/details/33-9031.00
+Occupations (%),Crossing Guards and Flaggers,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,21.37,32,07/2016,6.7051,50.6781,https://www.onetonline.org/link/details/33-9091.00
+Occupations (%),"Lifeguards, Ski Patrol, and Other Recreational Protective Service Workers","Dealing With Unpleasant, Angry, or Discourteous People",Every day,11.36,33,08/2020,1.9095,45.7484,https://www.onetonline.org/link/details/33-9092.00
+Occupations (%),Transportation Security Screeners,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,74.07,27,06/2009,,,https://www.onetonline.org/link/details/33-9093.00
+Occupations (%),School Bus Monitors,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,20.11,35,08/2026,5.5093,52.0705,https://www.onetonline.org/link/details/33-9094.00
+Occupations (%),Retail Loss Prevention Specialists,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,2.43,31,07/2014,0.8383,6.8322,https://www.onetonline.org/link/details/33-9099.02
+Occupations (%),Chefs and Head Cooks,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,29.17,24,08/2025,,,https://www.onetonline.org/link/details/35-1011.00
+Occupations (%),"Cooks, Fast Food","Dealing With Unpleasant, Angry, or Discourteous People",Every day,23.06,35,08/2026,9.2731,46.7858,https://www.onetonline.org/link/details/35-2011.00
+Occupations (%),"Cooks, Institution and Cafeteria","Dealing With Unpleasant, Angry, or Discourteous People",Every day,18.04,47,08/2019,7.7904,36.4469,https://www.onetonline.org/link/details/35-2012.00
+Occupations (%),"Cooks, Private Household","Dealing With Unpleasant, Angry, or Discourteous People",Every day,0.0,26,08/2023,,,https://www.onetonline.org/link/details/35-2013.00
+Occupations (%),"Cooks, Restaurant","Dealing With Unpleasant, Angry, or Discourteous People",Every day,10.89,23,08/2025,1.0061,59.5028,https://www.onetonline.org/link/details/35-2014.00
+Occupations (%),"Cooks, Short Order","Dealing With Unpleasant, Angry, or Discourteous People",Every day,0.73,24,08/2025,0.1055,4.8340,https://www.onetonline.org/link/details/35-2015.00
+Occupations (%),Food Preparation Workers,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,4.26,22,08/2024,0.4812,29.0492,https://www.onetonline.org/link/details/35-2021.00
+Occupations (%),Bartenders,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,40.05,25,07/2017,18.9684,65.5933,https://www.onetonline.org/link/details/35-3011.00
+Occupations (%),Fast Food and Counter Workers,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,77.89,39,08/2025,50.9438,92.2758,https://www.onetonline.org/link/details/35-3023.00
+Occupations (%),Baristas,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,22.57,21,08/2026,4.7417,63.0643,https://www.onetonline.org/link/details/35-3023.01
+Occupations (%),Waiters and Waitresses,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,6.85,39,08/2025,2.1839,19.5021,https://www.onetonline.org/link/details/35-3031.00
+Occupations (%),"Food Servers, Nonrestaurant","Dealing With Unpleasant, Angry, or Discourteous People",Every day,39.77,28,08/2020,24.6586,57.1189,https://www.onetonline.org/link/details/35-3041.00
+Occupations (%),Dining Room and Cafeteria Attendants and Bartender Helpers,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,13.73,17,08/2021,3.3643,42.1066,https://www.onetonline.org/link/details/35-9011.00
+Occupations (%),Dishwashers,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,1.79,24,08/2025,0.3738,8.1503,https://www.onetonline.org/link/details/35-9021.00
+Occupations (%),"Hosts and Hostesses, Restaurant, Lounge, and Coffee Shop","Dealing With Unpleasant, Angry, or Discourteous People",Every day,6.09,23,08/2025,1.5725,20.8099,https://www.onetonline.org/link/details/35-9031.00
+Occupations (%),First-Line Supervisors of Housekeeping and Janitorial Workers,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,13.5,22,08/2020,4.6770,33.1803,https://www.onetonline.org/link/details/37-1011.00
+Occupations (%),"First-Line Supervisors of Landscaping, Lawn Service, and Groundskeeping Workers","Dealing With Unpleasant, Angry, or Discourteous People",Every day,7.02,17,08/2021,0.9553,37.1616,https://www.onetonline.org/link/details/37-1012.00
+Occupations (%),"Janitors and Cleaners, Except Maids and Housekeeping Cleaners","Dealing With Unpleasant, Angry, or Discourteous People",Every day,19.41,24,08/2023,6.1153,47.1022,https://www.onetonline.org/link/details/37-2011.00
+Occupations (%),Maids and Housekeeping Cleaners,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,14.35,28,08/2020,5.0013,34.7946,https://www.onetonline.org/link/details/37-2012.00
+Occupations (%),Pest Control Workers,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,10.55,43,07/2015,2.8471,32.1683,https://www.onetonline.org/link/details/37-2021.00
+Occupations (%),Landscaping and Groundskeeping Workers,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,4.69,26,08/2026,0.3932,38.0585,https://www.onetonline.org/link/details/37-3011.00
+Occupations (%),Tree Trimmers and Pruners,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,0.0,17,08/2018,,,https://www.onetonline.org/link/details/37-3013.00
+Occupations (%),First-Line Supervisors of Gambling Services Workers,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,54.52,28,08/2022,31.6154,75.6613,https://www.onetonline.org/link/details/39-1013.00
+Occupations (%),"First-Line Supervisors of Entertainment and Recreation Workers, Except Gambling Services","Dealing With Unpleasant, Angry, or Discourteous People",Every day,14.04,36,08/2026,4.5909,35.6572,https://www.onetonline.org/link/details/39-1014.00
+Occupations (%),First-Line Supervisors of Personal Service Workers,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,6.63,16,08/2024,1.2952,27.7746,https://www.onetonline.org/link/details/39-1022.00
+Occupations (%),Animal Trainers,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,9.57,40,07/2014,2.4929,30.4436,https://www.onetonline.org/link/details/39-2011.00
+Occupations (%),Animal Caretakers,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,13.0,35,08/2019,2.9749,42.1309,https://www.onetonline.org/link/details/39-2021.00
+Occupations (%),Gambling Dealers,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,57.77,26,08/2019,36.4830,76.5086,https://www.onetonline.org/link/details/39-3011.00
+Occupations (%),Gambling and Sports Book Writers and Runners,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,9.15,27,07/2014,2.1837,31.2161,https://www.onetonline.org/link/details/39-3012.00
+Occupations (%),Motion Picture Projectionists,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,4.65,26,08/2020,0.8700,21.3301,https://www.onetonline.org/link/details/39-3021.00
+Occupations (%),"Ushers, Lobby Attendants, and Ticket Takers","Dealing With Unpleasant, Angry, or Discourteous People",Every day,4.71,20,08/2026,0.5681,29.9292,https://www.onetonline.org/link/details/39-3031.00
+Occupations (%),Amusement and Recreation Attendants,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,7.81,24,08/2020,2.0294,25.7582,https://www.onetonline.org/link/details/39-3091.00
+Occupations (%),Costume Attendants,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,1.15,35,07/2016,0.1387,8.8266,https://www.onetonline.org/link/details/39-3092.00
+Occupations (%),"Locker Room, Coatroom, and Dressing Room Attendants","Dealing With Unpleasant, Angry, or Discourteous People",Every day,20.14,22,08/2026,5.5203,52.1040,https://www.onetonline.org/link/details/39-3093.00
+Occupations (%),Embalmers,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,13.59,19,08/2021,1.7094,58.7183,https://www.onetonline.org/link/details/39-4011.00
+Occupations (%),Funeral Attendants,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,0.0,21,08/2024,,,https://www.onetonline.org/link/details/39-4021.00
+Occupations (%),"Morticians, Undertakers, and Funeral Arrangers","Dealing With Unpleasant, Angry, or Discourteous People",Every day,1.93,24,08/2024,0.3201,10.7728,https://www.onetonline.org/link/details/39-4031.00
+Occupations (%),Barbers,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,16.13,31,08/2026,,,https://www.onetonline.org/link/details/39-5011.00
+Occupations (%),"Hairdressers, Hairstylists, and Cosmetologists","Dealing With Unpleasant, Angry, or Discourteous People",Every day,3.83,14,08/2026,0.4303,26.8735,https://www.onetonline.org/link/details/39-5012.00
+Occupations (%),"Makeup Artists, Theatrical and Performance","Dealing With Unpleasant, Angry, or Discourteous People",Every day,9.52,21,08/2025,,,https://www.onetonline.org/link/details/39-5091.00
+Occupations (%),Manicurists and Pedicurists,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,1.21,21,07/2015,0.1973,7.0503,https://www.onetonline.org/link/details/39-5092.00
+Occupations (%),Shampooers,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,15.7,35,06/2008,3.2668,50.6666,https://www.onetonline.org/link/details/39-5093.00
+Occupations (%),Skincare Specialists,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,0.0,15,08/2025,,,https://www.onetonline.org/link/details/39-5094.00
+Occupations (%),Baggage Porters and Bellhops,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,27.49,16,08/2018,6.6305,66.9355,https://www.onetonline.org/link/details/39-6011.00
+Occupations (%),Concierges,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,9.09,22,08/2025,,,https://www.onetonline.org/link/details/39-6012.00
+Occupations (%),Tour Guides and Escorts,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,0.0,25,08/2020,,,https://www.onetonline.org/link/details/39-7011.00
+Occupations (%),Travel Guides,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,0.95,20,08/2022,0.1074,7.8388,https://www.onetonline.org/link/details/39-7012.00
+Occupations (%),Childcare Workers,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,9.86,64,08/2018,2.9296,28.4098,https://www.onetonline.org/link/details/39-9011.00
+Occupations (%),Nannies,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,12.5,24,08/2023,,,https://www.onetonline.org/link/details/39-9011.01
+Occupations (%),Exercise Trainers and Group Fitness Instructors,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,0.0,21,08/2025,,,https://www.onetonline.org/link/details/39-9031.00
+Occupations (%),Recreation Workers,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,32.68,24,07/2017,13.1903,60.8023,https://www.onetonline.org/link/details/39-9032.00
+Occupations (%),Residential Advisors,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,8.91,31,08/2019,1.4338,39.6497,https://www.onetonline.org/link/details/39-9041.00
+Occupations (%),First-Line Supervisors of Retail Sales Workers,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,15.14,23,08/2018,2.7837,52.6370,https://www.onetonline.org/link/details/41-1011.00
+Occupations (%),First-Line Supervisors of Non-Retail Sales Workers,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,13.79,34,08/2020,3.3295,42.6359,https://www.onetonline.org/link/details/41-1012.00
+Occupations (%),Cashiers,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,26.17,19,08/2024,7.2400,61.6813,https://www.onetonline.org/link/details/41-2011.00
+Occupations (%),Gambling Change Persons and Booth Cashiers,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,66.83,29,08/2019,48.7931,80.9901,https://www.onetonline.org/link/details/41-2012.00
+Occupations (%),Counter and Rental Clerks,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,33.59,21,08/2019,11.0432,67.3193,https://www.onetonline.org/link/details/41-2021.00
+Occupations (%),Parts Salespersons,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,18.33,18,08/2023,4.9618,49.1017,https://www.onetonline.org/link/details/41-2022.00
+Occupations (%),Retail Salespersons,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,21.67,30,08/2018,7.9570,46.9504,https://www.onetonline.org/link/details/41-2031.00
+Occupations (%),Advertising Sales Agents,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,1.48,24,08/2026,0.3299,6.4010,https://www.onetonline.org/link/details/41-3011.00
+Occupations (%),Insurance Sales Agents,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,13.26,18,08/2018,1.2995,63.9699,https://www.onetonline.org/link/details/41-3021.00
+Occupations (%),"Securities, Commodities, and Financial Services Sales Agents","Dealing With Unpleasant, Angry, or Discourteous People",Every day,3.27,94,08/2022,1.0381,9.8362,https://www.onetonline.org/link/details/41-3031.00
+Occupations (%),Travel Agents,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,1.72,23,07/2016,0.3549,7.8847,https://www.onetonline.org/link/details/41-3041.00
+Occupations (%),"Sales Representatives of Services, Except Advertising, Insurance, Financial Services, and Travel","Dealing With Unpleasant, Angry, or Discourteous People",Every day,6.31,30,08/2026,1.1709,27.6802,https://www.onetonline.org/link/details/41-3091.00
+Occupations (%),"Sales Representatives, Wholesale and Manufacturing, Technical and Scientific Products","Dealing With Unpleasant, Angry, or Discourteous People",Every day,14.82,29,07/2014,3.2781,47.1782,https://www.onetonline.org/link/details/41-4011.00
+Occupations (%),Solar Sales Representatives and Assessors,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,0.0,18,08/2024,,,https://www.onetonline.org/link/details/41-4011.07
+Occupations (%),Models,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,0.0,17,08/2021,,,https://www.onetonline.org/link/details/41-9012.00
+Occupations (%),Real Estate Brokers,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,0.0,15,08/2026,,,https://www.onetonline.org/link/details/41-9021.00
+Occupations (%),Real Estate Sales Agents,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,4.35,23,08/2026,,,https://www.onetonline.org/link/details/41-9022.00
+Occupations (%),Sales Engineers,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,0.0,17,08/2022,,,https://www.onetonline.org/link/details/41-9031.00
+Occupations (%),Telemarketers,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,43.38,15,08/2023,18.9597,71.4986,https://www.onetonline.org/link/details/41-9041.00
+Occupations (%),"Door-to-Door Sales Workers, News and Street Vendors, and Related Workers","Dealing With Unpleasant, Angry, or Discourteous People",Every day,8.33,24,08/2018,,,https://www.onetonline.org/link/details/41-9091.00
+Occupations (%),First-Line Supervisors of Office and Administrative Support Workers,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,8.5,46,07/2015,2.5200,25.0459,https://www.onetonline.org/link/details/43-1011.00
+Occupations (%),"Switchboard Operators, Including Answering Service","Dealing With Unpleasant, Angry, or Discourteous People",Every day,58.24,27,08/2022,24.3855,85.7758,https://www.onetonline.org/link/details/43-2011.00
+Occupations (%),Telephone Operators,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,39.77,17,08/2024,14.9932,71.2056,https://www.onetonline.org/link/details/43-2021.00
+Occupations (%),Bill and Account Collectors,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,77.93,26,08/2018,51.6471,92.1093,https://www.onetonline.org/link/details/43-3011.00
+Occupations (%),Billing and Posting Clerks,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,0.99,30,08/2026,0.1022,8.9390,https://www.onetonline.org/link/details/43-3021.00
+Occupations (%),"Bookkeeping, Accounting, and Auditing Clerks","Dealing With Unpleasant, Angry, or Discourteous People",Every day,18.6,46,07/2017,5.7237,46.2271,https://www.onetonline.org/link/details/43-3031.00
+Occupations (%),Gambling Cage Workers,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,41.28,23,08/2023,20.8773,65.2008,https://www.onetonline.org/link/details/43-3041.00
+Occupations (%),Payroll and Timekeeping Clerks,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,0.21,23,08/2022,0.0243,1.8206,https://www.onetonline.org/link/details/43-3051.00
+Occupations (%),Procurement Clerks,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,0.0,20,08/2022,,,https://www.onetonline.org/link/details/43-3061.00
+Occupations (%),Tellers,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,37.9,24,08/2018,18.4603,62.1874,https://www.onetonline.org/link/details/43-3071.00
+Occupations (%),Brokerage Clerks,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,3.5,19,07/2014,0.3561,26.9603,https://www.onetonline.org/link/details/43-4011.00
+Occupations (%),Correspondence Clerks,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,26.25,17,08/2023,8.0441,59.1455,https://www.onetonline.org/link/details/43-4021.00
+Occupations (%),"Court, Municipal, and License Clerks","Dealing With Unpleasant, Angry, or Discourteous People",Every day,19.06,19,08/2026,6.0275,46.3723,https://www.onetonline.org/link/details/43-4031.00
+Occupations (%),Customer Service Representatives,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,42.47,27,08/2022,15.2002,75.2468,https://www.onetonline.org/link/details/43-4051.00
+Occupations (%),"Eligibility Interviewers, Government Programs","Dealing With Unpleasant, Angry, or Discourteous People",Every day,3.3,27,08/2023,0.5886,16.3965,https://www.onetonline.org/link/details/43-4061.00
+Occupations (%),File Clerks,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,6.81,21,08/2025,1.4687,26.3950,https://www.onetonline.org/link/details/43-4071.00
+Occupations (%),"Hotel, Motel, and Resort Desk Clerks","Dealing With Unpleasant, Angry, or Discourteous People",Every day,40.07,13,08/2026,15.0362,71.6424,https://www.onetonline.org/link/details/43-4081.00
+Occupations (%),"Library Assistants, Clerical","Dealing With Unpleasant, Angry, or Discourteous People",Every day,16.35,29,08/2018,4.6033,44.2034,https://www.onetonline.org/link/details/43-4121.00
+Occupations (%),New Accounts Clerks,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,9.72,17,08/2020,1.8040,38.6604,https://www.onetonline.org/link/details/43-4141.00
+Occupations (%),Order Clerks,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,0.2,20,08/2023,0.0218,1.8153,https://www.onetonline.org/link/details/43-4151.00
+Occupations (%),"Human Resources Assistants, Except Payroll and Timekeeping","Dealing With Unpleasant, Angry, or Discourteous People",Every day,13.64,33,07/2017,3.8675,38.2589,https://www.onetonline.org/link/details/43-4161.00
+Occupations (%),Receptionists and Information Clerks,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,32.05,31,08/2023,11.5034,63.1271,https://www.onetonline.org/link/details/43-4171.00
+Occupations (%),Reservation and Transportation Ticket Agents and Travel Clerks,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,26.32,20,07/2013,10.0777,53.2471,https://www.onetonline.org/link/details/43-4181.00
+Occupations (%),Cargo and Freight Agents,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,16.36,18,08/2021,3.1504,54.0494,https://www.onetonline.org/link/details/43-5011.00
+Occupations (%),Freight Forwarders,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,14.78,17,08/2024,2.0155,59.3902,https://www.onetonline.org/link/details/43-5011.01
+Occupations (%),Couriers and Messengers,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,19.5,20,07/2016,4.1661,57.4410,https://www.onetonline.org/link/details/43-5021.00
+Occupations (%),"Dispatchers, Except Police, Fire, and Ambulance","Dealing With Unpleasant, Angry, or Discourteous People",Every day,68.85,20,08/2021,36.8873,89.3175,https://www.onetonline.org/link/details/43-5032.00
+Occupations (%),"Meter Readers, Utilities","Dealing With Unpleasant, Angry, or Discourteous People",Every day,13.12,18,08/2026,2.2391,49.9136,https://www.onetonline.org/link/details/43-5041.00
+Occupations (%),Postal Service Clerks,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,36.6,35,07/2016,17.3628,61.3300,https://www.onetonline.org/link/details/43-5051.00
+Occupations (%),Postal Service Mail Carriers,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,15.34,43,07/2016,6.1385,33.4194,https://www.onetonline.org/link/details/43-5052.00
+Occupations (%),"Postal Service Mail Sorters, Processors, and Processing Machine Operators","Dealing With Unpleasant, Angry, or Discourteous People",Every day,34.98,42,07/2016,17.8810,57.0624,https://www.onetonline.org/link/details/43-5053.00
+Occupations (%),"Production, Planning, and Expediting Clerks","Dealing With Unpleasant, Angry, or Discourteous People",Every day,10.32,25,08/2022,2.3993,35.0250,https://www.onetonline.org/link/details/43-5061.00
+Occupations (%),"Shipping, Receiving, and Inventory Clerks","Dealing With Unpleasant, Angry, or Discourteous People",Every day,10.68,22,08/2019,2.1698,39.2105,https://www.onetonline.org/link/details/43-5071.00
+Occupations (%),"Weighers, Measurers, Checkers, and Samplers, Recordkeeping","Dealing With Unpleasant, Angry, or Discourteous People",Every day,0.77,31,08/2018,0.1479,3.9461,https://www.onetonline.org/link/details/43-5111.00
+Occupations (%),Executive Secretaries and Executive Administrative Assistants,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,4.62,45,07/2017,1.3027,15.1053,https://www.onetonline.org/link/details/43-6011.00
+Occupations (%),Legal Secretaries and Administrative Assistants,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,8.86,21,08/2024,1.0840,46.3225,https://www.onetonline.org/link/details/43-6012.00
+Occupations (%),Medical Secretaries and Administrative Assistants,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,42.89,30,08/2021,19.3058,70.2117,https://www.onetonline.org/link/details/43-6013.00
+Occupations (%),"Secretaries and Administrative Assistants, Except Legal, Medical, and Executive","Dealing With Unpleasant, Angry, or Discourteous People",Every day,16.61,54,08/2019,4.6386,44.9069,https://www.onetonline.org/link/details/43-6014.00
+Occupations (%),Data Entry Keyers,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,32.03,19,08/2018,9.6184,67.5943,https://www.onetonline.org/link/details/43-9021.00
+Occupations (%),Word Processors and Typists,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,0.0,16,08/2026,,,https://www.onetonline.org/link/details/43-9022.00
+Occupations (%),Desktop Publishers,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,6.68,22,08/2021,0.7951,39.0313,https://www.onetonline.org/link/details/43-9031.00
+Occupations (%),Insurance Claims and Policy Processing Clerks,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,12.43,52,08/2022,4.9296,27.9859,https://www.onetonline.org/link/details/43-9041.00
+Occupations (%),"Mail Clerks and Mail Machine Operators, Except Postal Service","Dealing With Unpleasant, Angry, or Discourteous People",Every day,0.0,31,07/2016,,,https://www.onetonline.org/link/details/43-9051.00
+Occupations (%),"Office Clerks, General","Dealing With Unpleasant, Angry, or Discourteous People",Every day,19.87,81,08/2018,9.6479,36.5405,https://www.onetonline.org/link/details/43-9061.00
+Occupations (%),"Office Machine Operators, Except Computer","Dealing With Unpleasant, Angry, or Discourteous People",Every day,0.0,19,07/2017,,,https://www.onetonline.org/link/details/43-9071.00
+Occupations (%),Proofreaders and Copy Markers,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,14.32,18,07/2016,2.6238,50.8871,https://www.onetonline.org/link/details/43-9081.00
+Occupations (%),Statistical Assistants,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,3.32,37,07/2015,0.4264,21.6353,https://www.onetonline.org/link/details/43-9111.00
+Occupations (%),"First-Line Supervisors of Farming, Fishing, and Forestry Workers","Dealing With Unpleasant, Angry, or Discourteous People",Every day,7.8,98,08/2022,2.5696,21.3291,https://www.onetonline.org/link/details/45-1011.00
+Occupations (%),Agricultural Inspectors,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,16.96,31,07/2013,3.7922,51.4166,https://www.onetonline.org/link/details/45-2011.00
+Occupations (%),Animal Breeders,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,0.0,16,08/2018,,,https://www.onetonline.org/link/details/45-2021.00
+Occupations (%),"Graders and Sorters, Agricultural Products","Dealing With Unpleasant, Angry, or Discourteous People",Every day,28.98,20,07/2017,7.6647,66.7234,https://www.onetonline.org/link/details/45-2041.00
+Occupations (%),Agricultural Equipment Operators,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,11.94,24,08/2019,1.2446,59.3273,https://www.onetonline.org/link/details/45-2091.00
+Occupations (%),"Farmworkers and Laborers, Crop, Nursery, and Greenhouse","Dealing With Unpleasant, Angry, or Discourteous People",Every day,13.72,50,08/2022,3.2462,42.9667,https://www.onetonline.org/link/details/45-2092.00
+Occupations (%),"Farmworkers, Farm, Ranch, and Aquacultural Animals","Dealing With Unpleasant, Angry, or Discourteous People",Every day,0.0,27,08/2019,,,https://www.onetonline.org/link/details/45-2093.00
+Occupations (%),Fishing and Hunting Workers,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,0.0,20,08/2025,,,https://www.onetonline.org/link/details/45-3031.00
+Occupations (%),Forest and Conservation Workers,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,0.0,20,08/2023,,,https://www.onetonline.org/link/details/45-4011.00
+Occupations (%),Logging Equipment Operators,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,21.03,18,07/2017,5.2221,56.2836,https://www.onetonline.org/link/details/45-4022.00
+Occupations (%),Log Graders and Scalers,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,9.99,25,07/2017,1.3364,47.6128,https://www.onetonline.org/link/details/45-4023.00
+Occupations (%),First-Line Supervisors of Construction Trades and Extraction Workers,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,4.63,33,08/2020,0.8066,22.5012,https://www.onetonline.org/link/details/47-1011.00
+Occupations (%),Solar Energy Installation Managers,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,0.36,17,08/2024,0.0415,3.1200,https://www.onetonline.org/link/details/47-1011.03
+Occupations (%),Boilermakers,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,0.0,17,08/2025,,,https://www.onetonline.org/link/details/47-2011.00
+Occupations (%),Brickmasons and Blockmasons,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,0.0,16,08/2018,,,https://www.onetonline.org/link/details/47-2021.00
+Occupations (%),Stonemasons,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,0.0,18,08/2025,,,https://www.onetonline.org/link/details/47-2022.00
+Occupations (%),Carpenters,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,7.8,42,08/2022,2.2255,23.9133,https://www.onetonline.org/link/details/47-2031.00
+Occupations (%),Carpet Installers,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,0.0,22,07/2011,,,https://www.onetonline.org/link/details/47-2041.00
+Occupations (%),"Floor Layers, Except Carpet, Wood, and Hard Tiles","Dealing With Unpleasant, Angry, or Discourteous People",Every day,0.0,15,12/2005,,,https://www.onetonline.org/link/details/47-2042.00
+Occupations (%),Floor Sanders and Finishers,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,9.59,18,08/2021,1.0156,52.3308,https://www.onetonline.org/link/details/47-2043.00
+Occupations (%),Tile and Stone Setters,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,0.0,21,08/2023,,,https://www.onetonline.org/link/details/47-2044.00
+Occupations (%),Cement Masons and Concrete Finishers,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,33.17,18,08/2018,12.3282,63.6706,https://www.onetonline.org/link/details/47-2051.00
+Occupations (%),Terrazzo Workers and Finishers,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,7.28,22,07/2015,0.7793,43.9712,https://www.onetonline.org/link/details/47-2053.00
+Occupations (%),Construction Laborers,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,18.51,21,08/2020,5.7093,45.9942,https://www.onetonline.org/link/details/47-2061.00
+Occupations (%),"Paving, Surfacing, and Tamping Equipment Operators","Dealing With Unpleasant, Angry, or Discourteous People",Every day,8.03,14,08/2020,0.7865,48.9952,https://www.onetonline.org/link/details/47-2071.00
+Occupations (%),Pile Driver Operators,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,7.93,24,08/2018,1.6870,30.1719,https://www.onetonline.org/link/details/47-2072.00
+Occupations (%),Operating Engineers and Other Construction Equipment Operators,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,0.65,22,08/2020,0.0565,7.0286,https://www.onetonline.org/link/details/47-2073.00
+Occupations (%),Tapers,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,0.0,15,08/2026,,,https://www.onetonline.org/link/details/47-2082.00
+Occupations (%),Glaziers,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,11.59,26,08/2023,4.3458,27.4396,https://www.onetonline.org/link/details/47-2121.00
+Occupations (%),"Insulation Workers, Floor, Ceiling, and Wall","Dealing With Unpleasant, Angry, or Discourteous People",Every day,6.08,22,07/2015,0.8163,33.7605,https://www.onetonline.org/link/details/47-2131.00
+Occupations (%),"Insulation Workers, Mechanical","Dealing With Unpleasant, Angry, or Discourteous People",Every day,9.25,32,08/2023,1.5969,39.0472,https://www.onetonline.org/link/details/47-2132.00
+Occupations (%),"Painters, Construction and Maintenance","Dealing With Unpleasant, Angry, or Discourteous People",Every day,16.41,20,08/2025,3.0118,55.3622,https://www.onetonline.org/link/details/47-2141.00
+Occupations (%),Paperhangers,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,0.0,28,06/2008,,,https://www.onetonline.org/link/details/47-2142.00
+Occupations (%),Pipelayers,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,3.67,14,08/2025,0.4439,24.5235,https://www.onetonline.org/link/details/47-2151.00
+Occupations (%),"Plumbers, Pipefitters, and Steamfitters","Dealing With Unpleasant, Angry, or Discourteous People",Every day,0.0,44,08/2022,,,https://www.onetonline.org/link/details/47-2152.00
+Occupations (%),Solar Thermal Installers and Technicians,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,0.0,16,07/2015,,,https://www.onetonline.org/link/details/47-2152.04
+Occupations (%),Plasterers and Stucco Masons,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,12.02,22,07/2015,1.8849,49.2749,https://www.onetonline.org/link/details/47-2161.00
+Occupations (%),Reinforcing Iron and Rebar Workers,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,17.07,21,07/2015,4.3183,48.4304,https://www.onetonline.org/link/details/47-2171.00
+Occupations (%),Roofers,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,3.84,17,08/2026,0.5577,22.1184,https://www.onetonline.org/link/details/47-2181.00
+Occupations (%),Sheet Metal Workers,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,13.03,15,08/2023,2.3668,48.0554,https://www.onetonline.org/link/details/47-2211.00
+Occupations (%),Solar Photovoltaic Installers,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,0.0,24,08/2024,,,https://www.onetonline.org/link/details/47-2231.00
+Occupations (%),"Helpers--Brickmasons, Blockmasons, Stonemasons, and Tile and Marble Setters","Dealing With Unpleasant, Angry, or Discourteous People",Every day,2.08,23,07/2013,0.5263,7.8750,https://www.onetonline.org/link/details/47-3011.00
+Occupations (%),Helpers--Carpenters,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,10.64,21,07/2013,1.2929,52.0011,https://www.onetonline.org/link/details/47-3012.00
+Occupations (%),Helpers--Electricians,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,4.99,24,08/2023,0.8382,24.6296,https://www.onetonline.org/link/details/47-3013.00
+Occupations (%),"Helpers--Painters, Paperhangers, Plasterers, and Stucco Masons","Dealing With Unpleasant, Angry, or Discourteous People",Every day,2.55,29,06/2007,0.4592,12.8793,https://www.onetonline.org/link/details/47-3014.00
+Occupations (%),"Helpers--Pipelayers, Plumbers, Pipefitters, and Steamfitters","Dealing With Unpleasant, Angry, or Discourteous People",Every day,3.85,12,08/2026,0.3831,29.4126,https://www.onetonline.org/link/details/47-3015.00
+Occupations (%),Helpers--Roofers,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,0.0,17,08/2026,,,https://www.onetonline.org/link/details/47-3016.00
+Occupations (%),Construction and Building Inspectors,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,12.0,25,08/2024,,,https://www.onetonline.org/link/details/47-4011.00
+Occupations (%),Energy Auditors,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,0.0,29,08/2022,,,https://www.onetonline.org/link/details/47-4011.01
+Occupations (%),Elevator and Escalator Installers and Repairers,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,33.43,19,08/2023,14.2344,60.3026,https://www.onetonline.org/link/details/47-4021.00
+Occupations (%),Fence Erectors,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,3.39,18,08/2019,0.3909,23.8548,https://www.onetonline.org/link/details/47-4031.00
+Occupations (%),Hazardous Materials Removal Workers,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,10.34,14,08/2026,1.4580,47.3228,https://www.onetonline.org/link/details/47-4041.00
+Occupations (%),Highway Maintenance Workers,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,17.16,28,07/2017,3.3294,55.4694,https://www.onetonline.org/link/details/47-4051.00
+Occupations (%),Rail-Track Laying and Maintenance Equipment Operators,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,1.38,16,08/2026,0.1395,12.2268,https://www.onetonline.org/link/details/47-4061.00
+Occupations (%),Septic Tank Servicers and Sewer Pipe Cleaners,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,8.24,23,07/2017,0.9581,45.4809,https://www.onetonline.org/link/details/47-4071.00
+Occupations (%),Segmental Pavers,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,0.87,19,06/2008,0.0764,9.2435,https://www.onetonline.org/link/details/47-4091.00
+Occupations (%),Weatherization Installers and Technicians,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,0.0,22,08/2020,,,https://www.onetonline.org/link/details/47-4099.03
+Occupations (%),"Derrick Operators, Oil and Gas","Dealing With Unpleasant, Angry, or Discourteous People",Every day,1.95,12,08/2026,0.1728,18.6569,https://www.onetonline.org/link/details/47-5011.00
+Occupations (%),"Rotary Drill Operators, Oil and Gas","Dealing With Unpleasant, Angry, or Discourteous People",Every day,15.55,27,12/2005,3.9749,45.0194,https://www.onetonline.org/link/details/47-5012.00
+Occupations (%),"Service Unit Operators, Oil and Gas","Dealing With Unpleasant, Angry, or Discourteous People",Every day,13.51,18,07/2013,2.4533,49.2549,https://www.onetonline.org/link/details/47-5013.00
+Occupations (%),"Excavating and Loading Machine and Dragline Operators, Surface Mining","Dealing With Unpleasant, Angry, or Discourteous People",Every day,2.85,28,07/2013,0.3528,19.5339,https://www.onetonline.org/link/details/47-5022.00
+Occupations (%),"Earth Drillers, Except Oil and Gas","Dealing With Unpleasant, Angry, or Discourteous People",Every day,9.37,19,07/2017,1.0481,50.2309,https://www.onetonline.org/link/details/47-5023.00
+Occupations (%),"Explosives Workers, Ordnance Handling Experts, and Blasters","Dealing With Unpleasant, Angry, or Discourteous People",Every day,0.0,24,06/2006,,,https://www.onetonline.org/link/details/47-5032.00
+Occupations (%),Continuous Mining Machine Operators,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,28.93,21,07/2016,19.7514,40.2460,https://www.onetonline.org/link/details/47-5041.00
+Occupations (%),"Roof Bolters, Mining","Dealing With Unpleasant, Angry, or Discourteous People",Every day,27.42,15,07/2017,8.1759,61.5741,https://www.onetonline.org/link/details/47-5043.00
+Occupations (%),"Loading and Moving Machine Operators, Underground Mining","Dealing With Unpleasant, Angry, or Discourteous People",Every day,34.24,38,08/2022,17.3797,56.3149,https://www.onetonline.org/link/details/47-5044.00
+Occupations (%),"Roustabouts, Oil and Gas","Dealing With Unpleasant, Angry, or Discourteous People",Every day,0.0,17,08/2023,,,https://www.onetonline.org/link/details/47-5071.00
+Occupations (%),Helpers--Extraction Workers,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,1.73,16,08/2018,0.1784,14.8265,https://www.onetonline.org/link/details/47-5081.00
+Occupations (%),"First-Line Supervisors of Mechanics, Installers, and Repairers","Dealing With Unpleasant, Angry, or Discourteous People",Every day,4.82,44,08/2021,1.0960,18.7860,https://www.onetonline.org/link/details/49-1011.00
+Occupations (%),"Computer, Automated Teller, and Office Machine Repairers","Dealing With Unpleasant, Angry, or Discourteous People",Every day,6.59,24,07/2015,1.6350,23.0343,https://www.onetonline.org/link/details/49-2011.00
+Occupations (%),"Radio, Cellular, and Tower Equipment Installers and Repairers","Dealing With Unpleasant, Angry, or Discourteous People",Every day,4.7,22,08/2022,0.4827,33.3996,https://www.onetonline.org/link/details/49-2021.00
+Occupations (%),"Telecommunications Equipment Installers and Repairers, Except Line Installers","Dealing With Unpleasant, Angry, or Discourteous People",Every day,8.56,21,08/2026,1.1022,44.0273,https://www.onetonline.org/link/details/49-2022.00
+Occupations (%),"Electric Motor, Power Tool, and Related Repairers","Dealing With Unpleasant, Angry, or Discourteous People",Every day,8.72,24,07/2017,1.3172,40.6322,https://www.onetonline.org/link/details/49-2092.00
+Occupations (%),"Electrical and Electronics Installers and Repairers, Transportation Equipment","Dealing With Unpleasant, Angry, or Discourteous People",Every day,14.11,16,08/2019,4.1462,38.4272,https://www.onetonline.org/link/details/49-2093.00
+Occupations (%),"Electrical and Electronics Repairers, Powerhouse, Substation, and Relay","Dealing With Unpleasant, Angry, or Discourteous People",Every day,9.66,28,07/2017,1.6655,40.2759,https://www.onetonline.org/link/details/49-2095.00
+Occupations (%),"Electronic Equipment Installers and Repairers, Motor Vehicles","Dealing With Unpleasant, Angry, or Discourteous People",Every day,13.92,24,07/2016,4.4536,35.9468,https://www.onetonline.org/link/details/49-2096.00
+Occupations (%),Audiovisual Equipment Installers and Repairers,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,0.0,15,08/2023,,,https://www.onetonline.org/link/details/49-2097.00
+Occupations (%),Security and Fire Alarm Systems Installers,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,0.0,23,07/2015,,,https://www.onetonline.org/link/details/49-2098.00
+Occupations (%),Aircraft Mechanics and Service Technicians,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,4.58,21,08/2025,0.7678,22.9320,https://www.onetonline.org/link/details/49-3011.00
+Occupations (%),Automotive Body and Related Repairers,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,0.0,16,08/2019,,,https://www.onetonline.org/link/details/49-3021.00
+Occupations (%),Automotive Glass Installers and Repairers,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,0.0,16,07/2014,,,https://www.onetonline.org/link/details/49-3022.00
+Occupations (%),Automotive Service Technicians and Mechanics,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,9.25,23,08/2026,1.5837,39.2474,https://www.onetonline.org/link/details/49-3023.00
+Occupations (%),Bus and Truck Mechanics and Diesel Engine Specialists,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,10.38,27,08/2022,2.7987,31.7999,https://www.onetonline.org/link/details/49-3031.00
+Occupations (%),Farm Equipment Mechanics and Service Technicians,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,4.63,31,08/2025,0.7331,24.1787,https://www.onetonline.org/link/details/49-3041.00
+Occupations (%),"Mobile Heavy Equipment Mechanics, Except Engines","Dealing With Unpleasant, Angry, or Discourteous People",Every day,0.0,49,07/2017,,,https://www.onetonline.org/link/details/49-3042.00
+Occupations (%),Rail Car Repairers,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,13.78,28,08/2019,3.5569,40.9150,https://www.onetonline.org/link/details/49-3043.00
+Occupations (%),Motorboat Mechanics and Service Technicians,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,16.63,32,07/2015,5.8012,39.2480,https://www.onetonline.org/link/details/49-3051.00
+Occupations (%),Motorcycle Mechanics,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,20.51,16,08/2021,5.0242,55.7170,https://www.onetonline.org/link/details/49-3052.00
+Occupations (%),Outdoor Power Equipment and Other Small Engine Mechanics,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,0.0,17,08/2018,,,https://www.onetonline.org/link/details/49-3053.00
+Occupations (%),Recreational Vehicle Service Technicians,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,0.0,21,08/2025,,,https://www.onetonline.org/link/details/49-3092.00
+Occupations (%),Tire Repairers and Changers,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,2.88,14,08/2026,0.6071,12.5974,https://www.onetonline.org/link/details/49-3093.00
+Occupations (%),Mechanical Door Repairers,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,5.87,17,08/2026,0.4836,44.4700,https://www.onetonline.org/link/details/49-9011.00
+Occupations (%),"Control and Valve Installers and Repairers, Except Mechanical Door","Dealing With Unpleasant, Angry, or Discourteous People",Every day,26.58,33,07/2017,12.8183,47.1224,https://www.onetonline.org/link/details/49-9012.00
+Occupations (%),"Heating, Air Conditioning, and Refrigeration Mechanics and Installers","Dealing With Unpleasant, Angry, or Discourteous People",Every day,0.0,16,08/2026,,,https://www.onetonline.org/link/details/49-9021.00
+Occupations (%),Home Appliance Repairers,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,12.78,26,08/2018,3.7236,35.7028,https://www.onetonline.org/link/details/49-9031.00
+Occupations (%),Industrial Machinery Mechanics,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,5.78,25,08/2021,0.6700,35.8270,https://www.onetonline.org/link/details/49-9041.00
+Occupations (%),"Maintenance Workers, Machinery","Dealing With Unpleasant, Angry, or Discourteous People",Every day,7.25,22,08/2024,0.8195,42.5450,https://www.onetonline.org/link/details/49-9043.00
+Occupations (%),Millwrights,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,0.0,22,08/2024,,,https://www.onetonline.org/link/details/49-9044.00
+Occupations (%),"Refractory Materials Repairers, Except Brickmasons","Dealing With Unpleasant, Angry, or Discourteous People",Every day,14.62,23,06/2007,3.1707,47.2404,https://www.onetonline.org/link/details/49-9045.00
+Occupations (%),Electrical Power-Line Installers and Repairers,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,15.62,23,08/2021,3.1431,51.3606,https://www.onetonline.org/link/details/49-9051.00
+Occupations (%),Telecommunications Line Installers and Repairers,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,0.0,20,08/2026,,,https://www.onetonline.org/link/details/49-9052.00
+Occupations (%),Camera and Photographic Equipment Repairers,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,10.9,19,07/2015,2.4719,37.1260,https://www.onetonline.org/link/details/49-9061.00
+Occupations (%),Medical Equipment Repairers,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,2.26,28,08/2023,0.2896,15.5227,https://www.onetonline.org/link/details/49-9062.00
+Occupations (%),Musical Instrument Repairers and Tuners,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,0.0,21,08/2025,,,https://www.onetonline.org/link/details/49-9063.00
+Occupations (%),Watch and Clock Repairers,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,0.0,18,08/2018,,,https://www.onetonline.org/link/details/49-9064.00
+Occupations (%),"Maintenance and Repair Workers, General","Dealing With Unpleasant, Angry, or Discourteous People",Every day,16.73,54,08/2021,3.3964,53.4634,https://www.onetonline.org/link/details/49-9071.00
+Occupations (%),Wind Turbine Service Technicians,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,44.89,30,08/2021,17.4773,75.7976,https://www.onetonline.org/link/details/49-9081.00
+Occupations (%),"Coin, Vending, and Amusement Machine Servicers and Repairers","Dealing With Unpleasant, Angry, or Discourteous People",Every day,9.89,26,07/2017,2.4051,32.8454,https://www.onetonline.org/link/details/49-9091.00
+Occupations (%),Commercial Divers,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,4.27,19,08/2026,0.5176,27.6322,https://www.onetonline.org/link/details/49-9092.00
+Occupations (%),Locksmiths and Safe Repairers,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,3.85,26,08/2025,,,https://www.onetonline.org/link/details/49-9094.00
+Occupations (%),Manufactured Building and Mobile Home Installers,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,1.04,15,06/2007,0.1116,9.0531,https://www.onetonline.org/link/details/49-9095.00
+Occupations (%),Riggers,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,0.0,15,08/2020,,,https://www.onetonline.org/link/details/49-9096.00
+Occupations (%),Signal and Track Switch Repairers,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,1.33,18,08/2021,0.2787,6.1328,https://www.onetonline.org/link/details/49-9097.00
+Occupations (%),"Helpers--Installation, Maintenance, and Repair Workers","Dealing With Unpleasant, Angry, or Discourteous People",Every day,1.26,32,08/2020,0.1572,9.3920,https://www.onetonline.org/link/details/49-9098.00
+Occupations (%),Geothermal Technicians,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,4.01,21,08/2020,0.6714,20.5313,https://www.onetonline.org/link/details/49-9099.01
+Occupations (%),First-Line Supervisors of Production and Operating Workers,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,29.17,35,08/2020,14.2456,50.5199,https://www.onetonline.org/link/details/51-1011.00
+Occupations (%),"Aircraft Structure, Surfaces, Rigging, and Systems Assemblers","Dealing With Unpleasant, Angry, or Discourteous People",Every day,8.33,33,07/2015,1.1641,41.2382,https://www.onetonline.org/link/details/51-2011.00
+Occupations (%),"Coil Winders, Tapers, and Finishers","Dealing With Unpleasant, Angry, or Discourteous People",Every day,5.03,19,07/2017,0.5289,34.5607,https://www.onetonline.org/link/details/51-2021.00
+Occupations (%),Electrical and Electronic Equipment Assemblers,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,0.0,18,08/2026,,,https://www.onetonline.org/link/details/51-2022.00
+Occupations (%),Electromechanical Equipment Assemblers,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,9.74,22,07/2017,1.0145,53.1699,https://www.onetonline.org/link/details/51-2023.00
+Occupations (%),Engine and Other Machine Assemblers,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,11.23,37,07/2014,2.9297,34.6720,https://www.onetonline.org/link/details/51-2031.00
+Occupations (%),Structural Metal Fabricators and Fitters,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,9.7,32,08/2024,2.0095,36.0223,https://www.onetonline.org/link/details/51-2041.00
+Occupations (%),Fiberglass Laminators and Fabricators,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,7.18,22,08/2020,0.8093,42.3447,https://www.onetonline.org/link/details/51-2051.00
+Occupations (%),Timing Device Assemblers and Adjusters,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,1.36,13,06/2008,0.1234,13.3705,https://www.onetonline.org/link/details/51-2061.00
+Occupations (%),Team Assemblers,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,9.44,33,08/2020,2.6224,28.7502,https://www.onetonline.org/link/details/51-2092.00
+Occupations (%),Bakers,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,1.41,21,08/2026,0.1556,11.6042,https://www.onetonline.org/link/details/51-3011.00
+Occupations (%),Butchers and Meat Cutters,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,28.04,24,07/2016,14.3444,47.5410,https://www.onetonline.org/link/details/51-3021.00
+Occupations (%),"Meat, Poultry, and Fish Cutters and Trimmers","Dealing With Unpleasant, Angry, or Discourteous People",Every day,40.81,17,07/2017,19.0628,66.8753,https://www.onetonline.org/link/details/51-3022.00
+Occupations (%),Slaughterers and Meat Packers,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,10.47,16,07/2017,1.0244,56.9271,https://www.onetonline.org/link/details/51-3023.00
+Occupations (%),"Food and Tobacco Roasting, Baking, and Drying Machine Operators and Tenders","Dealing With Unpleasant, Angry, or Discourteous People",Every day,17.85,27,07/2017,4.8224,48.2285,https://www.onetonline.org/link/details/51-3091.00
+Occupations (%),Food Batchmakers,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,0.0,19,08/2021,,,https://www.onetonline.org/link/details/51-3092.00
+Occupations (%),Food Cooking Machine Operators and Tenders,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,0.0,19,08/2021,,,https://www.onetonline.org/link/details/51-3093.00
+Occupations (%),"Extruding and Drawing Machine Setters, Operators, and Tenders, Metal and Plastic","Dealing With Unpleasant, Angry, or Discourteous People",Every day,2.2,19,08/2026,0.1691,23.0017,https://www.onetonline.org/link/details/51-4021.00
+Occupations (%),"Forging Machine Setters, Operators, and Tenders, Metal and Plastic","Dealing With Unpleasant, Angry, or Discourteous People",Every day,7.86,17,08/2026,1.0315,41.1293,https://www.onetonline.org/link/details/51-4022.00
+Occupations (%),"Rolling Machine Setters, Operators, and Tenders, Metal and Plastic","Dealing With Unpleasant, Angry, or Discourteous People",Every day,9.95,28,08/2018,1.6574,42.0033,https://www.onetonline.org/link/details/51-4023.00
+Occupations (%),"Cutting, Punching, and Press Machine Setters, Operators, and Tenders, Metal and Plastic","Dealing With Unpleasant, Angry, or Discourteous People",Every day,2.02,17,08/2025,0.3263,11.4586,https://www.onetonline.org/link/details/51-4031.00
+Occupations (%),"Drilling and Boring Machine Tool Setters, Operators, and Tenders, Metal and Plastic","Dealing With Unpleasant, Angry, or Discourteous People",Every day,2.56,32,08/2022,0.5223,11.6592,https://www.onetonline.org/link/details/51-4032.00
+Occupations (%),"Grinding, Lapping, Polishing, and Buffing Machine Tool Setters, Operators, and Tenders, Metal and Plastic","Dealing With Unpleasant, Angry, or Discourteous People",Every day,21.31,21,08/2026,7.4013,47.8375,https://www.onetonline.org/link/details/51-4033.00
+Occupations (%),"Lathe and Turning Machine Tool Setters, Operators, and Tenders, Metal and Plastic","Dealing With Unpleasant, Angry, or Discourteous People",Every day,1.62,24,08/2024,0.2970,8.3314,https://www.onetonline.org/link/details/51-4034.00
+Occupations (%),"Milling and Planing Machine Setters, Operators, and Tenders, Metal and Plastic","Dealing With Unpleasant, Angry, or Discourteous People",Every day,34.94,22,08/2023,15.5598,61.0092,https://www.onetonline.org/link/details/51-4035.00
+Occupations (%),Machinists,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,10.31,31,08/2020,3.3172,27.8177,https://www.onetonline.org/link/details/51-4041.00
+Occupations (%),Metal-Refining Furnace Operators and Tenders,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,5.82,22,08/2018,0.9600,28.2535,https://www.onetonline.org/link/details/51-4051.00
+Occupations (%),"Pourers and Casters, Metal","Dealing With Unpleasant, Angry, or Discourteous People",Every day,3.76,21,08/2024,0.4536,25.0934,https://www.onetonline.org/link/details/51-4052.00
+Occupations (%),"Model Makers, Metal and Plastic","Dealing With Unpleasant, Angry, or Discourteous People",Every day,10.07,19,08/2025,0.9720,56.1132,https://www.onetonline.org/link/details/51-4061.00
+Occupations (%),"Patternmakers, Metal and Plastic","Dealing With Unpleasant, Angry, or Discourteous People",Every day,16.9,19,08/2026,3.7202,51.6893,https://www.onetonline.org/link/details/51-4062.00
+Occupations (%),Foundry Mold and Coremakers,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,10.52,21,08/2023,1.9491,41.0004,https://www.onetonline.org/link/details/51-4071.00
+Occupations (%),"Molding, Coremaking, and Casting Machine Setters, Operators, and Tenders, Metal and Plastic","Dealing With Unpleasant, Angry, or Discourteous People",Every day,6.86,32,07/2016,1.1001,32.7788,https://www.onetonline.org/link/details/51-4072.00
+Occupations (%),"Multiple Machine Tool Setters, Operators, and Tenders, Metal and Plastic","Dealing With Unpleasant, Angry, or Discourteous People",Every day,3.45,16,08/2021,0.7146,15.0828,https://www.onetonline.org/link/details/51-4081.00
+Occupations (%),Tool and Die Makers,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,2.26,18,08/2021,0.2148,19.8561,https://www.onetonline.org/link/details/51-4111.00
+Occupations (%),"Welders, Cutters, Solderers, and Brazers","Dealing With Unpleasant, Angry, or Discourteous People",Every day,6.29,42,08/2022,1.6866,20.7794,https://www.onetonline.org/link/details/51-4121.00
+Occupations (%),"Welding, Soldering, and Brazing Machine Setters, Operators, and Tenders","Dealing With Unpleasant, Angry, or Discourteous People",Every day,7.99,25,08/2024,0.8842,45.8131,https://www.onetonline.org/link/details/51-4122.00
+Occupations (%),"Heat Treating Equipment Setters, Operators, and Tenders, Metal and Plastic","Dealing With Unpleasant, Angry, or Discourteous People",Every day,23.34,24,07/2016,6.8946,55.5876,https://www.onetonline.org/link/details/51-4191.00
+Occupations (%),"Layout Workers, Metal and Plastic","Dealing With Unpleasant, Angry, or Discourteous People",Every day,7.51,19,08/2018,1.3440,32.5871,https://www.onetonline.org/link/details/51-4192.00
+Occupations (%),"Plating Machine Setters, Operators, and Tenders, Metal and Plastic","Dealing With Unpleasant, Angry, or Discourteous People",Every day,19.48,28,07/2016,4.9469,52.9382,https://www.onetonline.org/link/details/51-4193.00
+Occupations (%),"Tool Grinders, Filers, and Sharpeners","Dealing With Unpleasant, Angry, or Discourteous People",Every day,6.3,12,08/2026,0.9040,33.1339,https://www.onetonline.org/link/details/51-4194.00
+Occupations (%),Prepress Technicians and Workers,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,13.31,30,07/2016,3.1899,41.6913,https://www.onetonline.org/link/details/51-5111.00
+Occupations (%),Printing Press Operators,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,13.95,21,08/2020,3.9808,38.7819,https://www.onetonline.org/link/details/51-5112.00
+Occupations (%),Print Binding and Finishing Workers,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,0.85,27,07/2015,0.1009,6.7296,https://www.onetonline.org/link/details/51-5113.00
+Occupations (%),Laundry and Dry-Cleaning Workers,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,2.75,29,08/2026,0.5701,12.2415,https://www.onetonline.org/link/details/51-6011.00
+Occupations (%),"Pressers, Textile, Garment, and Related Materials","Dealing With Unpleasant, Angry, or Discourteous People",Every day,3.32,22,07/2017,0.9118,11.3548,https://www.onetonline.org/link/details/51-6021.00
+Occupations (%),Sewing Machine Operators,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,14.45,39,07/2017,6.3079,29.7779,https://www.onetonline.org/link/details/51-6031.00
+Occupations (%),Shoe and Leather Workers and Repairers,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,3.01,17,08/2022,0.6048,13.6653,https://www.onetonline.org/link/details/51-6041.00
+Occupations (%),"Sewers, Hand","Dealing With Unpleasant, Angry, or Discourteous People",Every day,0.44,15,08/2024,0.0362,5.1543,https://www.onetonline.org/link/details/51-6051.00
+Occupations (%),"Tailors, Dressmakers, and Custom Sewers","Dealing With Unpleasant, Angry, or Discourteous People",Every day,0.21,21,08/2020,0.0253,1.7606,https://www.onetonline.org/link/details/51-6052.00
+Occupations (%),Textile Bleaching and Dyeing Machine Operators and Tenders,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,18.38,14,08/2023,4.0995,54.2753,https://www.onetonline.org/link/details/51-6061.00
+Occupations (%),"Textile Cutting Machine Setters, Operators, and Tenders","Dealing With Unpleasant, Angry, or Discourteous People",Every day,14.35,20,08/2019,2.7691,49.6460,https://www.onetonline.org/link/details/51-6062.00
+Occupations (%),"Textile Knitting and Weaving Machine Setters, Operators, and Tenders","Dealing With Unpleasant, Angry, or Discourteous People",Every day,2.55,21,08/2023,0.2835,19.3555,https://www.onetonline.org/link/details/51-6063.00
+Occupations (%),"Textile Winding, Twisting, and Drawing Out Machine Setters, Operators, and Tenders","Dealing With Unpleasant, Angry, or Discourteous People",Every day,16.14,22,08/2019,5.1305,40.6536,https://www.onetonline.org/link/details/51-6064.00
+Occupations (%),"Extruding and Forming Machine Setters, Operators, and Tenders, Synthetic and Glass Fibers","Dealing With Unpleasant, Angry, or Discourteous People",Every day,7.27,18,08/2019,1.5830,27.6632,https://www.onetonline.org/link/details/51-6091.00
+Occupations (%),Fabric and Apparel Patternmakers,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,8.81,20,07/2016,0.9968,48.1316,https://www.onetonline.org/link/details/51-6092.00
+Occupations (%),Upholsterers,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,0.41,18,07/2016,0.1081,1.5344,https://www.onetonline.org/link/details/51-6093.00
+Occupations (%),Cabinetmakers and Bench Carpenters,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,0.0,17,08/2026,,,https://www.onetonline.org/link/details/51-7011.00
+Occupations (%),Furniture Finishers,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,9.56,20,07/2017,1.5421,41.6153,https://www.onetonline.org/link/details/51-7021.00
+Occupations (%),"Model Makers, Wood","Dealing With Unpleasant, Angry, or Discourteous People",Every day,0.0,15,08/2024,,,https://www.onetonline.org/link/details/51-7031.00
+Occupations (%),"Patternmakers, Wood","Dealing With Unpleasant, Angry, or Discourteous People",Every day,0.79,21,08/2021,0.0867,6.8299,https://www.onetonline.org/link/details/51-7032.00
+Occupations (%),"Sawing Machine Setters, Operators, and Tenders, Wood","Dealing With Unpleasant, Angry, or Discourteous People",Every day,5.52,19,07/2013,1.2858,20.7420,https://www.onetonline.org/link/details/51-7041.00
+Occupations (%),"Woodworking Machine Setters, Operators, and Tenders, Except Sawing","Dealing With Unpleasant, Angry, or Discourteous People",Every day,21.77,31,07/2015,9.4631,42.5686,https://www.onetonline.org/link/details/51-7042.00
+Occupations (%),Nuclear Power Reactor Operators,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,17.94,40,07/2014,6.5056,40.7152,https://www.onetonline.org/link/details/51-8011.00
+Occupations (%),Power Distributors and Dispatchers,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,0.0,18,08/2024,,,https://www.onetonline.org/link/details/51-8012.00
+Occupations (%),Power Plant Operators,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,13.72,17,08/2024,1.7579,58.5605,https://www.onetonline.org/link/details/51-8013.00
+Occupations (%),Biomass Plant Technicians,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,16.49,44,08/2020,4.1279,47.5315,https://www.onetonline.org/link/details/51-8013.03
+Occupations (%),Hydroelectric Plant Technicians,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,15.18,31,08/2024,4.5523,40.1678,https://www.onetonline.org/link/details/51-8013.04
+Occupations (%),Stationary Engineers and Boiler Operators,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,28.88,21,08/2023,12.6087,53.3300,https://www.onetonline.org/link/details/51-8021.00
+Occupations (%),Water and Wastewater Treatment Plant and System Operators,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,0.0,23,08/2025,,,https://www.onetonline.org/link/details/51-8031.00
+Occupations (%),Chemical Plant and System Operators,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,27.53,21,08/2026,6.1317,68.8340,https://www.onetonline.org/link/details/51-8091.00
+Occupations (%),Gas Plant Operators,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,3.65,22,08/2023,0.4781,23.0362,https://www.onetonline.org/link/details/51-8092.00
+Occupations (%),"Petroleum Pump System Operators, Refinery Operators, and Gaugers","Dealing With Unpleasant, Angry, or Discourteous People",Every day,8.02,26,08/2023,1.5093,33.1842,https://www.onetonline.org/link/details/51-8093.00
+Occupations (%),Biofuels Processing Technicians,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,8.56,23,07/2016,0.9054,48.9381,https://www.onetonline.org/link/details/51-8099.01
+Occupations (%),"Separating, Filtering, Clarifying, Precipitating, and Still Machine Setters, Operators, and Tenders","Dealing With Unpleasant, Angry, or Discourteous People",Every day,17.98,12,08/2026,3.4971,56.9944,https://www.onetonline.org/link/details/51-9012.00
+Occupations (%),"Crushing, Grinding, and Polishing Machine Setters, Operators, and Tenders","Dealing With Unpleasant, Angry, or Discourteous People",Every day,0.0,16,08/2024,,,https://www.onetonline.org/link/details/51-9021.00
+Occupations (%),"Grinding and Polishing Workers, Hand","Dealing With Unpleasant, Angry, or Discourteous People",Every day,1.9,17,08/2023,0.3930,8.6413,https://www.onetonline.org/link/details/51-9022.00
+Occupations (%),"Mixing and Blending Machine Setters, Operators, and Tenders","Dealing With Unpleasant, Angry, or Discourteous People",Every day,3.15,18,08/2023,0.3277,24.3318,https://www.onetonline.org/link/details/51-9023.00
+Occupations (%),"Cutters and Trimmers, Hand","Dealing With Unpleasant, Angry, or Discourteous People",Every day,0.54,15,08/2019,0.0493,5.7330,https://www.onetonline.org/link/details/51-9031.00
+Occupations (%),"Cutting and Slicing Machine Setters, Operators, and Tenders","Dealing With Unpleasant, Angry, or Discourteous People",Every day,0.0,17,08/2026,,,https://www.onetonline.org/link/details/51-9032.00
+Occupations (%),"Extruding, Forming, Pressing, and Compacting Machine Setters, Operators, and Tenders","Dealing With Unpleasant, Angry, or Discourteous People",Every day,14.86,39,07/2016,5.5501,34.1436,https://www.onetonline.org/link/details/51-9041.00
+Occupations (%),"Furnace, Kiln, Oven, Drier, and Kettle Operators and Tenders","Dealing With Unpleasant, Angry, or Discourteous People",Every day,8.18,23,07/2015,1.4126,35.6161,https://www.onetonline.org/link/details/51-9051.00
+Occupations (%),"Inspectors, Testers, Sorters, Samplers, and Weighers","Dealing With Unpleasant, Angry, or Discourteous People",Every day,2.58,21,08/2020,0.4807,12.6569,https://www.onetonline.org/link/details/51-9061.00
+Occupations (%),Jewelers and Precious Stone and Metal Workers,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,13.45,18,08/2025,1.6044,59.6759,https://www.onetonline.org/link/details/51-9071.00
+Occupations (%),Gem and Diamond Workers,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,0.0,15,08/2026,,,https://www.onetonline.org/link/details/51-9071.06
+Occupations (%),Dental Laboratory Technicians,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,5.33,22,08/2022,0.6692,31.9773,https://www.onetonline.org/link/details/51-9081.00
+Occupations (%),Medical Appliance Technicians,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,0.0,15,08/2026,,,https://www.onetonline.org/link/details/51-9082.00
+Occupations (%),Ophthalmic Laboratory Technicians,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,3.09,27,07/2015,0.3812,20.9390,https://www.onetonline.org/link/details/51-9083.00
+Occupations (%),Packaging and Filling Machine Operators and Tenders,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,24.09,30,07/2017,10.2359,46.8877,https://www.onetonline.org/link/details/51-9111.00
+Occupations (%),"Painting, Coating, and Decorating Workers","Dealing With Unpleasant, Angry, or Discourteous People",Every day,1.11,19,08/2019,0.1099,10.2388,https://www.onetonline.org/link/details/51-9123.00
+Occupations (%),"Coating, Painting, and Spraying Machine Setters, Operators, and Tenders","Dealing With Unpleasant, Angry, or Discourteous People",Every day,20.23,37,08/2022,7.4520,44.4022,https://www.onetonline.org/link/details/51-9124.00
+Occupations (%),Semiconductor Processing Technicians,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,20.46,14,08/2026,3.2190,66.5588,https://www.onetonline.org/link/details/51-9141.00
+Occupations (%),Photographic Process Workers and Processing Machine Operators,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,5.63,19,07/2017,0.6366,35.6905,https://www.onetonline.org/link/details/51-9151.00
+Occupations (%),Computer Numerically Controlled Tool Operators,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,10.16,31,08/2023,2.0630,37.7746,https://www.onetonline.org/link/details/51-9161.00
+Occupations (%),Computer Numerically Controlled Tool Programmers,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,13.06,24,08/2025,2.4459,47.3499,https://www.onetonline.org/link/details/51-9162.00
+Occupations (%),Adhesive Bonding Machine Operators and Tenders,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,27.77,22,07/2015,8.7560,60.6391,https://www.onetonline.org/link/details/51-9191.00
+Occupations (%),"Cleaning, Washing, and Metal Pickling Equipment Operators and Tenders","Dealing With Unpleasant, Angry, or Discourteous People",Every day,2.99,16,07/2017,0.3951,19.3084,https://www.onetonline.org/link/details/51-9192.00
+Occupations (%),Cooling and Freezing Equipment Operators and Tenders,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,0.97,20,07/2017,0.1728,5.2563,https://www.onetonline.org/link/details/51-9193.00
+Occupations (%),Etchers and Engravers,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,7.07,23,07/2017,1.5803,26.4726,https://www.onetonline.org/link/details/51-9194.00
+Occupations (%),"Stone Cutters and Carvers, Manufacturing","Dealing With Unpleasant, Angry, or Discourteous People",Every day,4.54,31,07/2015,0.9097,19.7768,https://www.onetonline.org/link/details/51-9195.03
+Occupations (%),"Glass Blowers, Molders, Benders, and Finishers","Dealing With Unpleasant, Angry, or Discourteous People",Every day,0.0,23,08/2026,,,https://www.onetonline.org/link/details/51-9195.04
+Occupations (%),"Potters, Manufacturing","Dealing With Unpleasant, Angry, or Discourteous People",Every day,0.0,17,08/2020,,,https://www.onetonline.org/link/details/51-9195.05
+Occupations (%),"Paper Goods Machine Setters, Operators, and Tenders","Dealing With Unpleasant, Angry, or Discourteous People",Every day,0.61,27,08/2018,0.0706,5.0772,https://www.onetonline.org/link/details/51-9196.00
+Occupations (%),Tire Builders,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,0.0,17,08/2020,,,https://www.onetonline.org/link/details/51-9197.00
+Occupations (%),Helpers--Production Workers,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,7.13,21,08/2026,1.3517,30.0479,https://www.onetonline.org/link/details/51-9198.00
+Occupations (%),Aircraft Cargo Handling Supervisors,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,25.54,18,07/2016,8.2621,56.6421,https://www.onetonline.org/link/details/53-1041.00
+Occupations (%),"First-Line Supervisors of Helpers, Laborers, and Material Movers, Hand","Dealing With Unpleasant, Angry, or Discourteous People",Every day,0.73,19,08/2024,0.0590,8.4287,https://www.onetonline.org/link/details/53-1042.00
+Occupations (%),Recycling Coordinators,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,1.88,18,07/2014,0.3725,8.9796,https://www.onetonline.org/link/details/53-1042.01
+Occupations (%),First-Line Supervisors of Material-Moving Machine and Vehicle Operators,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,12.27,17,08/2023,1.4601,56.8779,https://www.onetonline.org/link/details/53-1043.00
+Occupations (%),First-Line Supervisors of Passenger Attendants,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,45.99,14,08/2026,20.0958,74.2537,https://www.onetonline.org/link/details/53-1044.00
+Occupations (%),"Airline Pilots, Copilots, and Flight Engineers","Dealing With Unpleasant, Angry, or Discourteous People",Every day,0.0,30,08/2021,,,https://www.onetonline.org/link/details/53-2011.00
+Occupations (%),Commercial Pilots,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,15.37,19,08/2024,4.1169,43.4526,https://www.onetonline.org/link/details/53-2012.00
+Occupations (%),Air Traffic Controllers,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,20.17,53,07/2014,9.0625,39.0523,https://www.onetonline.org/link/details/53-2021.00
+Occupations (%),Airfield Operations Specialists,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,28.96,25,08/2021,16.3972,45.8660,https://www.onetonline.org/link/details/53-2022.00
+Occupations (%),Flight Attendants,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,62.55,23,08/2021,34.2592,84.2592,https://www.onetonline.org/link/details/53-2031.00
+Occupations (%),"Ambulance Drivers and Attendants, Except Emergency Medical Technicians","Dealing With Unpleasant, Angry, or Discourteous People",Every day,15.05,22,08/2026,3.4709,46.6148,https://www.onetonline.org/link/details/53-3011.00
+Occupations (%),Driver/Sales Workers,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,19.07,15,08/2020,5.6896,47.9212,https://www.onetonline.org/link/details/53-3031.00
+Occupations (%),Heavy and Tractor-Trailer Truck Drivers,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,21.75,40,08/2022,8.7137,44.7264,https://www.onetonline.org/link/details/53-3032.00
+Occupations (%),Light Truck Drivers,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,11.22,28,08/2023,2.4227,39.1670,https://www.onetonline.org/link/details/53-3033.00
+Occupations (%),"Bus Drivers, School","Dealing With Unpleasant, Angry, or Discourteous People",Every day,11.98,31,08/2026,3.8211,31.8128,https://www.onetonline.org/link/details/53-3051.00
+Occupations (%),"Bus Drivers, Transit and Intercity","Dealing With Unpleasant, Angry, or Discourteous People",Every day,29.2,33,08/2018,12.4722,54.4249,https://www.onetonline.org/link/details/53-3052.00
+Occupations (%),Shuttle Drivers and Chauffeurs,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,35.38,21,08/2025,12.8117,67.1133,https://www.onetonline.org/link/details/53-3053.00
+Occupations (%),Locomotive Engineers,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,0.0,20,08/2026,,,https://www.onetonline.org/link/details/53-4011.00
+Occupations (%),"Rail Yard Engineers, Dinkey Operators, and Hostlers","Dealing With Unpleasant, Angry, or Discourteous People",Every day,14.67,29,08/2021,4.0086,41.4564,https://www.onetonline.org/link/details/53-4013.00
+Occupations (%),"Railroad Brake, Signal, and Switch Operators and Locomotive Firers","Dealing With Unpleasant, Angry, or Discourteous People",Every day,8.04,16,08/2026,0.9754,43.7218,https://www.onetonline.org/link/details/53-4022.00
+Occupations (%),Subway and Streetcar Operators,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,59.59,29,08/2021,34.7083,80.3579,https://www.onetonline.org/link/details/53-4041.00
+Occupations (%),Sailors and Marine Oilers,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,5.16,15,08/2026,0.4279,40.7574,https://www.onetonline.org/link/details/53-5011.00
+Occupations (%),"Captains, Mates, and Pilots of Water Vessels","Dealing With Unpleasant, Angry, or Discourteous People",Every day,7.17,83,08/2022,2.5928,18.3188,https://www.onetonline.org/link/details/53-5021.00
+Occupations (%),Motorboat Operators,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,25.93,17,08/2023,8.9972,55.3380,https://www.onetonline.org/link/details/53-5022.00
+Occupations (%),Ship Engineers,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,4.44,15,08/2024,0.4481,32.4229,https://www.onetonline.org/link/details/53-5031.00
+Occupations (%),Bridge and Lock Tenders,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,5.26,19,08/2020,,,https://www.onetonline.org/link/details/53-6011.00
+Occupations (%),Parking Attendants,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,14.32,23,07/2015,3.0938,46.6856,https://www.onetonline.org/link/details/53-6021.00
+Occupations (%),Automotive and Watercraft Service Attendants,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,34.33,28,07/2016,9.1987,72.9633,https://www.onetonline.org/link/details/53-6031.00
+Occupations (%),Aircraft Service Attendants,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,18.7,14,08/2026,3.2760,60.9757,https://www.onetonline.org/link/details/53-6032.00
+Occupations (%),Traffic Technicians,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,11.18,12,08/2026,1.5791,49.6768,https://www.onetonline.org/link/details/53-6041.00
+Occupations (%),Aviation Inspectors,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,5.07,16,08/2021,0.6870,29.1548,https://www.onetonline.org/link/details/53-6051.01
+Occupations (%),"Transportation Vehicle, Equipment and Systems Inspectors, Except Aviation","Dealing With Unpleasant, Angry, or Discourteous People",Every day,18.22,13,08/2026,3.5512,57.4197,https://www.onetonline.org/link/details/53-6051.07
+Occupations (%),Dredge Operators,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,0.21,21,06/2008,0.0233,1.8353,https://www.onetonline.org/link/details/53-7031.00
+Occupations (%),Hoist and Winch Operators,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,20.73,13,08/2026,4.4414,59.5393,https://www.onetonline.org/link/details/53-7041.00
+Occupations (%),Industrial Truck and Tractor Operators,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,24.05,17,08/2021,4.7872,66.6115,https://www.onetonline.org/link/details/53-7051.00
+Occupations (%),Cleaners of Vehicles and Equipment,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,0.0,16,08/2022,,,https://www.onetonline.org/link/details/53-7061.00
+Occupations (%),"Laborers and Freight, Stock, and Material Movers, Hand","Dealing With Unpleasant, Angry, or Discourteous People",Every day,29.0,25,08/2024,19.7201,40.4553,https://www.onetonline.org/link/details/53-7062.00
+Occupations (%),Recycling and Reclamation Workers,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,9.32,29,07/2012,2.5752,28.5568,https://www.onetonline.org/link/details/53-7062.04
+Occupations (%),Machine Feeders and Offbearers,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,10.86,38,07/2016,3.1018,31.6664,https://www.onetonline.org/link/details/53-7063.00
+Occupations (%),"Packers and Packagers, Hand","Dealing With Unpleasant, Angry, or Discourteous People",Every day,5.17,21,08/2020,1.0624,21.6691,https://www.onetonline.org/link/details/53-7064.00
+Occupations (%),Stockers and Order Fillers,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,19.32,30,08/2026,4.0297,57.7169,https://www.onetonline.org/link/details/53-7065.00
+Occupations (%),Gas Compressor and Gas Pumping Station Operators,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,0.0,17,07/2017,,,https://www.onetonline.org/link/details/53-7071.00
+Occupations (%),"Pump Operators, Except Wellhead Pumpers","Dealing With Unpleasant, Angry, or Discourteous People",Every day,0.02,29,08/2021,0.0024,0.2418,https://www.onetonline.org/link/details/53-7072.00
+Occupations (%),Wellhead Pumpers,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,0.0,19,08/2019,,,https://www.onetonline.org/link/details/53-7073.00
+Occupations (%),Refuse and Recyclable Material Collectors,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,9.7,18,08/2023,1.4140,44.5606,https://www.onetonline.org/link/details/53-7081.00
+Occupations (%),"Tank Car, Truck, and Ship Loaders","Dealing With Unpleasant, Angry, or Discourteous People",Every day,10.55,32,08/2019,2.2013,38.1942,https://www.onetonline.org/link/details/53-7121.00
+Work context,Customer Service Representatives,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,42.47,27,08/2022,15.2002,75.2468,https://www.onetonline.org/link/details/43-4051.00
+Work context,Receptionists and Information Clerks,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,32.05,31,08/2023,11.5034,63.1271,https://www.onetonline.org/link/details/43-4171.00
+Work context,Customer Service Representatives,Telephone Conversations,Every day,100.0,27,08/2022,,,https://www.onetonline.org/link/details/43-4051.00
+Work context,Receptionists and Information Clerks,Telephone Conversations,Every day,100.0,30,08/2023,,,https://www.onetonline.org/link/details/43-4171.00
+Work context,Customer Service Representatives,Conflict Situations,Every day,20.38,27,08/2022,7.4921,44.7104,https://www.onetonline.org/link/details/43-4051.00
+Work context,Receptionists and Information Clerks,Conflict Situations,Every day,11.6,31,08/2023,2.9500,36.1554,https://www.onetonline.org/link/details/43-4171.00
+Work context,Customer Service Representatives,E-Mail,Every day,83.32,27,08/2022,46.7712,96.5991,https://www.onetonline.org/link/details/43-4051.00
+Work context,Receptionists and Information Clerks,E-Mail,Every day,68.21,32,08/2023,30.7874,91.1883,https://www.onetonline.org/link/details/43-4171.00
+Work context,Customer Service Representatives,Time Pressure,Every day,72.93,27,08/2022,44.2144,90.1550,https://www.onetonline.org/link/details/43-4051.00
+Work context,Receptionists and Information Clerks,Time Pressure,Every day,23.21,31,08/2023,7.2855,53.7614,https://www.onetonline.org/link/details/43-4171.00
+Work context,Customer Service Representatives,Frequency of Decision Making,Every day,68.3,27,08/2022,44.1712,85.4413,https://www.onetonline.org/link/details/43-4051.00
+Work context,Receptionists and Information Clerks,Frequency of Decision Making,Every day,88.26,32,08/2023,66.8338,96.5591,https://www.onetonline.org/link/details/43-4171.00
+Response distribution (%),Customer Service Representatives,"Dealing With Unpleasant, Angry, or Discourteous People",Never,0.0,27,08/2022,,,https://www.onetonline.org/link/details/43-4051.00
+Response distribution (%),Customer Service Representatives,"Dealing With Unpleasant, Angry, or Discourteous People",Once a year or more but not every month,0.0,27,08/2022,,,https://www.onetonline.org/link/details/43-4051.00
+Response distribution (%),Customer Service Representatives,"Dealing With Unpleasant, Angry, or Discourteous People",Once a week or more but not every day,36.0,27,08/2022,18.9518,57.5136,https://www.onetonline.org/link/details/43-4051.00
+Response distribution (%),Customer Service Representatives,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,42.47,27,08/2022,15.2002,75.2468,https://www.onetonline.org/link/details/43-4051.00
+Published study,"Qualtrics XM Institute, Global Contact Center Trends 2025",Resolved on first contact,,62%,,Q3 2024 consumer survey,,,https://www.qualtrics.com/m/www.xminstitute.com/wp-content/uploads/2024/11/Contact-Center-Trends-v3.pdf
+Published study,"Qualtrics XM Institute, Global Contact Center Trends 2025",Satisfied with wait time,,55%,,Q3 2024 consumer survey,,,https://www.qualtrics.com/m/www.xminstitute.com/wp-content/uploads/2024/11/Contact-Center-Trends-v3.pdf
+Published study,"Qualtrics XM Institute, Global Contact Center Trends 2025",Satisfied overall,,63%,,Q3 2024 consumer survey,,,https://www.qualtrics.com/m/www.xminstitute.com/wp-content/uploads/2024/11/Contact-Center-Trends-v3.pdf
+Published study,"Qualtrics XM Institute, Global Contact Center Trends 2025",Consumers surveyed,,"23,730",,Q3 2024 consumer survey,,,https://www.qualtrics.com/m/www.xminstitute.com/wp-content/uploads/2024/11/Contact-Center-Trends-v3.pdf
+Importance (1 to 5),Customer Service Representatives,"Confer with customers by telephone or in person to provide information about products or services, take or enter orders, cancel accounts, or obtain details of complaints.",Incumbent,4.67,70,08/2022,,,https://www.onetonline.org/link/details/43-4051.00
+Importance (1 to 5),Customer Service Representatives,"Keep records of customer interactions or transactions, recording details of inquiries, complaints, or comments, as well as actions taken.",Incumbent,4.53,61,08/2022,,,https://www.onetonline.org/link/details/43-4051.00
+Importance (1 to 5),Customer Service Representatives,Check to ensure that appropriate changes were made to resolve customers' problems.,Incumbent,4.39,65,08/2022,,,https://www.onetonline.org/link/details/43-4051.00
+Importance (1 to 5),Customer Service Representatives,Contact customers to respond to inquiries or to notify them of claim investigation results or any planned adjustments.,Incumbent,4.22,53,08/2022,,,https://www.onetonline.org/link/details/43-4051.00
+BLS,Customer Service Representatives,Employment,,"2,666,000",,2025,,,https://www.onetonline.org/link/summary/43-4051.00
+BLS,Customer Service Representatives,Annual openings,,"289,500",,2025-35,,,https://www.onetonline.org/link/summary/43-4051.00
+BLS,Customer Service Representatives,Annual median,,"$44,770",,2025,,,https://www.onetonline.org/link/summary/43-4051.00
+Annual pay,Customer Service Representatives,Georgia,25th,"$34,460",,2025,,,https://www.onetonline.org/link/localwages/43-4051.00?st=GA
+Annual pay,Customer Service Representatives,Georgia,Median,"$39,630",,2025,,,https://www.onetonline.org/link/localwages/43-4051.00?st=GA
+Annual pay,Customer Service Representatives,Georgia,75th,"$48,120",,2025,,,https://www.onetonline.org/link/localwages/43-4051.00?st=GA
+Annual pay,Customer Service Representatives,North Carolina,25th,"$34,960",,2025,,,https://www.onetonline.org/link/localwages/43-4051.00?st=NC
+Annual pay,Customer Service Representatives,North Carolina,Median,"$40,240",,2025,,,https://www.onetonline.org/link/localwages/43-4051.00?st=NC
+Annual pay,Customer Service Representatives,North Carolina,75th,"$48,590",,2025,,,https://www.onetonline.org/link/localwages/43-4051.00?st=NC
+Annual pay,Customer Service Representatives,Texas,25th,"$35,420",,2025,,,https://www.onetonline.org/link/localwages/43-4051.00?st=TX
+Annual pay,Customer Service Representatives,Texas,Median,"$40,420",,2025,,,https://www.onetonline.org/link/localwages/43-4051.00?st=TX
+Annual pay,Customer Service Representatives,Texas,75th,"$48,300",,2025,,,https://www.onetonline.org/link/localwages/43-4051.00?st=TX
+Annual pay,Customer Service Representatives,Florida,25th,"$36,400",,2025,,,https://www.onetonline.org/link/localwages/43-4051.00?st=FL
+Annual pay,Customer Service Representatives,Florida,Median,"$40,440",,2025,,,https://www.onetonline.org/link/localwages/43-4051.00?st=FL
+Annual pay,Customer Service Representatives,Florida,75th,"$47,860",,2025,,,https://www.onetonline.org/link/localwages/43-4051.00?st=FL
+Annual pay,Customer Service Representatives,Pennsylvania,25th,"$36,760",,2025,,,https://www.onetonline.org/link/localwages/43-4051.00?st=PA
+Annual pay,Customer Service Representatives,Pennsylvania,Median,"$44,630",,2025,,,https://www.onetonline.org/link/localwages/43-4051.00?st=PA
+Annual pay,Customer Service Representatives,Pennsylvania,75th,"$51,750",,2025,,,https://www.onetonline.org/link/localwages/43-4051.00?st=PA
+Annual pay,Customer Service Representatives,Ohio,25th,"$37,440",,2025,,,https://www.onetonline.org/link/localwages/43-4051.00?st=OH
+Annual pay,Customer Service Representatives,Ohio,Median,"$45,610",,2025,,,https://www.onetonline.org/link/localwages/43-4051.00?st=OH
+Annual pay,Customer Service Representatives,Ohio,75th,"$52,510",,2025,,,https://www.onetonline.org/link/localwages/43-4051.00?st=OH
+Annual pay,Customer Service Representatives,Arizona,25th,"$37,880",,2025,,,https://www.onetonline.org/link/localwages/43-4051.00?st=AZ
+Annual pay,Customer Service Representatives,Arizona,Median,"$45,690",,2025,,,https://www.onetonline.org/link/localwages/43-4051.00?st=AZ
+Annual pay,Customer Service Representatives,Arizona,75th,"$51,610",,2025,,,https://www.onetonline.org/link/localwages/43-4051.00?st=AZ
+Annual pay,Customer Service Representatives,Illinois,25th,"$37,680",,2025,,,https://www.onetonline.org/link/localwages/43-4051.00?st=IL
+Annual pay,Customer Service Representatives,Illinois,Median,"$46,130",,2025,,,https://www.onetonline.org/link/localwages/43-4051.00?st=IL
+Annual pay,Customer Service Representatives,Illinois,75th,"$58,050",,2025,,,https://www.onetonline.org/link/localwages/43-4051.00?st=IL
+Annual pay,Customer Service Representatives,Colorado,25th,"$40,380",,2025,,,https://www.onetonline.org/link/localwages/43-4051.00?st=CO
+Annual pay,Customer Service Representatives,Colorado,Median,"$47,540",,2025,,,https://www.onetonline.org/link/localwages/43-4051.00?st=CO
+Annual pay,Customer Service Representatives,Colorado,75th,"$57,420",,2025,,,https://www.onetonline.org/link/localwages/43-4051.00?st=CO
+Annual pay,Customer Service Representatives,New York,25th,"$40,360",,2025,,,https://www.onetonline.org/link/localwages/43-4051.00?st=NY
+Annual pay,Customer Service Representatives,New York,Median,"$48,000",,2025,,,https://www.onetonline.org/link/localwages/43-4051.00?st=NY
+Annual pay,Customer Service Representatives,New York,75th,"$60,280",,2025,,,https://www.onetonline.org/link/localwages/43-4051.00?st=NY
+Annual pay,Customer Service Representatives,California,25th,"$44,200",,2025,,,https://www.onetonline.org/link/localwages/43-4051.00?st=CA
+Annual pay,Customer Service Representatives,California,Median,"$49,560",,2025,,,https://www.onetonline.org/link/localwages/43-4051.00?st=CA
+Annual pay,Customer Service Representatives,California,75th,"$61,510",,2025,,,https://www.onetonline.org/link/localwages/43-4051.00?st=CA
+Annual pay,Customer Service Representatives,Washington,25th,"$44,780",,2025,,,https://www.onetonline.org/link/localwages/43-4051.00?st=WA
+Annual pay,Customer Service Representatives,Washington,Median,"$50,330",,2025,,,https://www.onetonline.org/link/localwages/43-4051.00?st=WA
+Annual pay,Customer Service Representatives,Washington,75th,"$61,330",,2025,,,https://www.onetonline.org/link/localwages/43-4051.00?st=WA
