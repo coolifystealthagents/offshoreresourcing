@@ -1,0 +1,32 @@
+{
+  "policy": "plain-language-humanizer-2026-12-08",
+  "skill_commit": "a32f24407364c74c812b43c15926d638bee1e072",
+  "before_path": "publishing/humanizer/offshore-outsourcing-pros-and-cons.before.md",
+  "before_sha256": "639a84ef53bf45617d1f1e37cd9a022a43db1a617fdf72eefd66940f845ea010",
+  "audit_path": "publishing/humanizer/offshore-outsourcing-pros-and-cons.audit.md",
+  "final_sha256": "dcc83c6d96dd23c4551cff02bf2f2719d2efe7a077f1c80fdb79baa4e6ce5015",
+  "passes": [
+    "humanize",
+    "audit",
+    "final_fix"
+  ],
+  "reviewed_sections": [
+    "Offshore Outsourcing Pros and Cons",
+    "The short answer",
+    "Introduction to Offshore Outsourcing",
+    "Key Advantages of Offshore Outsourcing",
+    "Potential Disadvantages and Risks",
+    "Comparing Outsourcing vs Offshoring",
+    "Making Informed Decisions for Your Business",
+    "Questions managers ask",
+    "Is offshore outsourcing the same as offshoring?",
+    "What is a common risk of offshore outsourcing?",
+    "How can I check quality with an offshore team?",
+    "Does offshore outsourcing always save money?",
+    "What should I ask before signing?",
+    "References"
+  ],
+  "unreviewed_sections": [],
+  "plain_language_review": true,
+  "facts_preserved": true
+}
