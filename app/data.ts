@@ -65,12 +65,13 @@ export const serviceDetails = {
 
 type BlogPost = { slug: string; title: string; seoTitle?: string; excerpt: string; minutes: number; publishedAt?: string; image?: string };
 
-export const blogSeoTitleOverrides: Record<string, string> = { "offshore-staffing-agency": "offshore staffing agency" };
+export const blogSeoTitleOverrides: Record<string, string> = { "offshore-staffing-agency": "offshore staffing agency", "offshore-staffing-company": "offshore staffing company" };
 
 export const blogPosts: readonly BlogPost[] = [
   {
     "slug": "offshore-staffing-company",
     "title": "Offshore Staffing Company",
+    "seoTitle": "offshore staffing company",
     "excerpt": "Learn how offshore staffing companies operate and how they can support your talent acquisition needs.",
     "minutes": 9,
     "publishedAt": "2026-12-30",

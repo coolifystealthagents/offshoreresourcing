@@ -9,7 +9,7 @@ import { parseInlineMarkdownLinks } from '../../../lib/inline-markdown';
 
 const base = `https://${String(site.domain).toLowerCase()}`;
 type AnyRecord = Record<string, any>;
-type ArticleSection = { heading: string; paragraphs: readonly string[] };
+type ArticleSection = { heading: string; paragraphs: readonly string[]; table?: { headers: readonly string[]; rows: readonly (readonly string[])[] } };
 type Faq = { q: string; a: string };
 type Source = { name: string; url: string; note?: string };
 type BlogModel = {
@@ -145,7 +145,7 @@ export default async function Post({ params }: { params: Promise<{ slug: string 
     <div className="content-layout"><EditorialToc items={model.toc} family="Blog"/><div className="editorial-body article-body">
       <section className="card evidence-card"><h2 id={model.toc[0].id}>The short answer</h2>{model.shortAnswer.map((paragraph) => <p key={paragraph}>{inlineEditorialText(paragraph)}</p>)}<ul>{model.takeaways.map((item) => <li key={item}>{inlineEditorialText(item)}</li>)}</ul></section>
       {sheetBlog && <SheetBanner position="top" />}
-      {model.sections.map((section, index) => <Fragment key={`${section.heading}-${index}`}><section className="article-section" key={`${section.heading}-${index}`}><h2 id={ids.sections[index]}>{editorialText(section.heading)}</h2>{section.paragraphs.map((paragraph) => <p key={paragraph}>{inlineEditorialText(paragraph)}</p>)}</section>{sheetBlog && index === 3 && <SheetBanner position="middle" />}</Fragment>)}
+      {model.sections.map((section, index) => <Fragment key={`${section.heading}-${index}`}><section className="article-section" key={`${section.heading}-${index}`}><h2 id={ids.sections[index]}>{editorialText(section.heading)}</h2>{section.paragraphs.map((paragraph) => <p key={paragraph}>{inlineEditorialText(paragraph)}</p>)}{section.table && <div className="content-table-scroll" tabIndex={0} role="region" aria-label="Scrollable article table"><table><thead><tr>{section.table.headers.map((cell, cellIndex) => <th key={`${cell}-${cellIndex}`}>{editorialText(cell)}</th>)}</tr></thead><tbody>{section.table.rows.map((row, rowIndex) => <tr key={rowIndex}>{row.map((cell, cellIndex) => <td key={cellIndex}>{inlineEditorialText(cell)}</td>)}</tr>)}</tbody></table></div>}</section>{sheetBlog && index === 3 && <SheetBanner position="middle" />}</Fragment>)}
       {sheetBlog ? <>{faqSection}{sourceSection}<SheetBanner position="bottom" /></> : <>
       {model.comparison.length > 0 && <section className="card"><h2 id={ids.provider}>Provider answer check</h2><div className="comparison-table">{model.comparison.map((row) => <div className="comparison-row" key={row.topic}><strong>{editorialText(row.topic)}</strong><span>{editorialText(row.weak)}</span><span>{editorialText(row.strong)}</span></div>)}</div></section>}
       {sourceSection}
