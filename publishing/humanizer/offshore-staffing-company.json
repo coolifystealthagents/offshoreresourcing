@@ -1,0 +1,34 @@
+{
+  "policy": "plain-language-humanizer-2026-12-08",
+  "skill_commit": "a32f24407364c74c812b43c15926d638bee1e072",
+  "before_path": "publishing/humanizer/offshore-staffing-company.before.md",
+  "before_sha256": "13012effa54390a9af19a3252d2f778ce080336499e0ab23528aaa4e067e1747",
+  "audit_path": "publishing/humanizer/offshore-staffing-company.audit.md",
+  "final_sha256": "a9b4548cd2d6af2c8ce087e9818b84e530139de7c0b49bddd4d45503bba3bb2d",
+  "passes": [
+    "humanize",
+    "audit",
+    "final_fix"
+  ],
+  "reviewed_sections": [
+    "Offshore Staffing Company",
+    "The short answer",
+    "What is an Offshore Staffing Company?",
+    "Services Offered by Offshore Staffing Companies",
+    "Benefits of Partnering with Offshore Staffing Firms",
+    "How to Choose the Right Offshore Staffing Company",
+    "Case Study: Offshore Staffing in Action",
+    "Questions managers ask",
+    "What is an offshore staffing company?",
+    "How is an offshore staffing company different from a staffing agency?",
+    "What services do offshore staffing companies offer?",
+    "How do I choose an offshore staffing company?",
+    "What risks should I watch for?",
+    "How long does it take to start?",
+    "Do offshore staffing companies work with small teams?",
+    "References"
+  ],
+  "unreviewed_sections": [],
+  "plain_language_review": true,
+  "facts_preserved": true
+}
