@@ -1,0 +1,34 @@
+{
+  "policy": "plain-language-humanizer-2026-12-08",
+  "skill_commit": "a32f24407364c74c812b43c15926d638bee1e072",
+  "before_path": "publishing/humanizer/offshore-dev-team.before.md",
+  "before_sha256": "c75a3bd25a20a72e57d4113b5305448f9f4017a2f9d84cdaa14b9f4fe6f862b7",
+  "audit_path": "publishing/humanizer/offshore-dev-team.audit.md",
+  "final_sha256": "3cb7a717283737336a72e512943e8296efe1fa1253d7baf6a5d448da92ce89ae",
+  "passes": [
+    "humanize",
+    "audit",
+    "final_fix"
+  ],
+  "reviewed_sections": [
+    "Offshore Dev Team",
+    "The short answer",
+    "Understanding Offshore Development Teams",
+    "Challenges in Managing Offshore Teams",
+    "Best Practices for Effective Management",
+    "Tools and Technologies to Support Offshore Collaboration",
+    "Tips for Building Strong Offshore Team Relationships",
+    "Questions managers ask",
+    "How do you manage time zones and communication with offshore teams?",
+    "How should we write requests for an offshore dev team?",
+    "How often should we meet?",
+    "What if someone goes quiet?",
+    "How do we keep quality high?",
+    "What tools do offshore software teams need?",
+    "How do we build trust with an offshore dev team?",
+    "References"
+  ],
+  "unreviewed_sections": [],
+  "plain_language_review": true,
+  "facts_preserved": true
+}
